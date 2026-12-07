@@ -1,5 +1,33 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.1206/0003-0090.486.1.1
+  title: A HYPERDIVERSE ANT FAUNA FROM DOMINICAN AMBER
+  authors:
+  - Gianpiero Fiorentino
+  - Natalia Ladino
+  - "Daniela Mera-Rodr\xEDguez"
+  - Daniela Cubillos
+  - Joshua Pablo Cavalcanti
+  - Rodolfo S. Probst
+  - Bonnie B. Blaimer
+  - Gabriela P. Camacho
+  - "Fernando Fern\xE1ndez"
+  - Rodrigo M. Feitosa
+  - Roberto J. Guerrero
+  - John Lattke
+  - John S. Lapolla
+  - Ted R. Schultz
+  - Jeffrey Sosa-Calvo
+  - Evan P. Economo
+  - Diyael Sosa
+  - Santo Navarro
+  - Phillip Barden
+  publisher: Bulletin of the American Museum of Natural History
+  date: '2026-11-19'
+  link: https://doi.org/hcwbbf
+  orcid: 0000-0002-8792-7719
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.11646/zootaxa.5890.1.11
   title: '<i>Gnamptogenys amazandina</i>, a replacement name for the junior homonym
     <i>Gnamptogenys andina</i> Longino et al. 2026 (Hymenoptera: Formicidae)'

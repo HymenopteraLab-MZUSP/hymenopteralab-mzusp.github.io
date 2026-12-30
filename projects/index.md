@@ -5,6 +5,12 @@ translation: /en/projects/
 
 # Publicações e produtos {#publicacoes}
 
+## Em destaque {#em-destaque}
+
+{% include publicacoes-destaque.html %}
+
+## Todas as publicações {#todas}
+
 Lista atualizada automaticamente a partir do ORCID, com os nomes do laboratório em negrito.
 
 {% include list.html data="citations" component="citation" %}

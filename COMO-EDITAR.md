@@ -398,7 +398,7 @@ Apresentação, "Como citar" e "Visitas, empréstimos e envio de material" ficam
 
 ## 10. Produtos: publicações e repositórios
 
-Página Publicações e produtos: `projects/index.md` (e `en/projects/index.md`, em inglês). Tem duas partes: a lista de publicações e, logo abaixo, "Protocolos, códigos e dados" (`#produtos`), com os repositórios da organização.
+Página Publicações e produtos: `projects/index.md` (e `en/projects/index.md`, em inglês). Tem três partes: os artigos em destaque, a lista de publicações e "Protocolos, códigos e dados" (`#produtos`), com os repositórios da organização.
 
 ### 10.1 Publicações (automáticas, pelo ORCID)
 
@@ -474,23 +474,13 @@ Para resolver na origem, também dá para corrigir, juntar ou apagar obras diret
 - **Destaque indevido** (um coautor de fora com o mesmo sobrenome e a mesma inicial): acrescente `highlight: false` no arquivo do membro com aquele nome. A pessoa deixa de ser destacada.
 - Código responsável: `_plugins/highlight.rb` (não precisa ser editado).
 
-### 10.4 Em destaque (fora de uso)
+### 10.4 Em destaque (`_data/publicacoes_destaque.yaml`)
 
-O site não mostra mais os cartões "Em destaque". O arquivo `_data/projects.yaml` foi mantido; para voltar a mostrá-los, acrescente `{% include list.html data="projects" component="card" filter="group == 'featured'" style="small" %}` em `projects/index.md`. Formato de cada bloco:
+Os artigos no alto da página Publicações vêm de `_data/publicacoes_destaque.yaml`, em português e inglês. Para trocar um artigo, copie um bloco e altere os campos. Três ou quatro artigos bastam.
 
-```yaml
-- title: POPs da Coleção de Hymenoptera
-  subtitle: Procedimentos Operacionais Padrão
-  group: featured
-  image: https://opengraph.githubassets.com/1/HymenopteraLab-MZUSP/pops-hymenoptera-mzusp
-  link: https://github.com/HymenopteraLab-MZUSP/pops-hymenoptera-mzusp
-  description: Vinte procedimentos para recebimento, empréstimo, tombamento...
-  repo: HymenopteraLab-MZUSP/pops-hymenoptera-mzusp
-  tags:
-    - protocolo
-```
-
-Para a imagem de um repositório, use `https://opengraph.githubassets.com/1/HymenopteraLab-MZUSP/<nome-do-repositório>`, que gera o cartão do GitHub automaticamente.
+- Cada artigo mostra uma **imagem** (`imagem`, `alt`, `alt_en`) ou, se não houver, um **número grande** (`numero`, `unidade`).
+- Use só figuras com licença aberta, com `licenca` e `licenca_link`, ou fotos do próprio laboratório, com `credito: "Foto: Nome"`. Figuras CC BY-NC-ND entram inteiras, sem recorte.
+- `texto` é uma explicação curta, para quem não é da área.
 
 ### 10.5 Todos os repositórios (automático)
 
@@ -634,7 +624,7 @@ Não apague o arquivo. Troque o `role` para a categoria de egresso (por exemplo,
 
 ### 11.6 Textos da seção
 
-A introdução, o título "Fotos do grupo" e o convite ficam na página Equipe: `team/index.md` (e `en/team/index.md`, em inglês). Os cartões não abrem página própria: mostram foto, nome, função, descrição e os botões de Lattes, ORCID etc.
+A introdução, a seção "Venha trabalhar conosco" (um bloco por nível, com o que mandar no e-mail e as bolsas) e o título "Fotos do grupo" ficam na página Equipe: `team/index.md` (e `en/team/index.md`, em inglês). Os cartões não abrem página própria: mostram foto, nome, função, descrição e os botões de Lattes, ORCID etc.
 
 ---
 
@@ -810,6 +800,8 @@ Os topics de financiamento viram etiquetas na lista de repositórios do site: cl
 18. **Pesquisa (dez/2026):** temas amplos no lugar dos projetos específicos, com imagens, e a seção "Como trabalhamos: visão e políticas".
 19. **Links da equipe (dez/2026):** e-mail, Lattes, ORCID, Google Scholar, Scopus, ResearcherID, ResearchGate e BV FAPESP com o nome de cada base (`_includes/member-links.html`).
 20. **Fichas da equipe (dez/2026):** duas por linha, com foto grande, projeto, bolsa, coorientação e grupo estudado; estilos em `_styles/equipe.scss`.
+21. **Publicações em destaque (dez/2026):** quatro artigos no alto da página Publicações, com explicação para o público geral.
+22. **Venha trabalhar conosco (dez/2026):** seção na página Equipe, com um bloco para cada nível.
 
 ---
 

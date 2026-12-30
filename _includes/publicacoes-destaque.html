@@ -1,0 +1,18 @@
+{%- comment -%} Artigos em destaque da página Publicações. Dados em _data/publicacoes_destaque.yaml {%- endcomment -%}
+{%- assign pd_lang = page.lang | default: site.lang -%}
+<div class="blocos blocos-valores">
+{%- for p in site.data.publicacoes_destaque -%}
+{%- assign pd_tit = p.titulo -%}{%- assign pd_txt = p.texto -%}{%- assign pd_alt = p.alt -%}{%- assign pd_uni = p.unidade -%}{%- assign pd_num = p.numero -%}{%- assign pd_fig = "Figura" -%}
+{%- if pd_lang == "en" -%}{%- assign pd_tit = p.titulo_en -%}{%- assign pd_txt = p.texto_en -%}{%- assign pd_alt = p.alt_en -%}{%- assign pd_uni = p.unidade_en -%}{%- assign pd_num = p.numero_en | default: p.numero -%}{%- assign pd_fig = "Figure" -%}{%- endif -%}
+<div class="bloco">
+{%- if p.imagem -%}
+<figure class="bloco-figura"><a href="https://doi.org/{{ p.doi }}"><img src="{{ p.imagem | relative_url }}" alt="{{ pd_alt | xml_escape }}" loading="lazy"></a>{% if p.licenca or p.credito %}<figcaption>{{ pd_fig }}: {% if p.credito %}{{ p.credito }}{% else %}{{ p.fonte }}{% if p.figura %}, {{ p.figura }}{% endif %}{% endif %}{% if p.licenca %}, <a href="{{ p.licenca_link }}">{{ p.licenca }}</a>{% endif %}.</figcaption>{% endif %}</figure>
+{%- else -%}
+<div class="bloco-numero"><strong>{{ pd_num }}</strong><span>{{ pd_uni }}</span></div>
+{%- endif -%}
+<h3>{{ pd_tit }}</h3>
+{{ pd_txt | markdownify }}
+<p class="bloco-fonte"><a href="https://doi.org/{{ p.doi }}">{{ p.fonte }}</a></p>
+</div>
+{%- endfor -%}
+</div>

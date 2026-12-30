@@ -6,6 +6,12 @@ translation: /projects/
 
 # Publications and outputs {#publications}
 
+## Highlights {#highlights}
+
+{% include publicacoes-destaque.html %}
+
+## All publications {#all}
+
 Updated automatically from ORCID, with lab members' names in bold.
 
 {% include list.html data="citations" component="citation" %}

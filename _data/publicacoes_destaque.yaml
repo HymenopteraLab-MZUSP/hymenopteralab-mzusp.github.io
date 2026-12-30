@@ -1,0 +1,50 @@
+# "Em destaque", no alto da página Publicações (PT e EN). A ordem aqui é a ordem na página.
+# Cada artigo leva uma imagem OU um número grande (numero + unidade), usado quando não há figura de uso livre.
+# imagem: figura com licença aberta (com licenca e licenca_link; CC BY-NC-ND sempre inteira) ou foto do próprio laboratório (com credito).
+# Se houver imagem, ela aparece no lugar do número.
+
+- titulo: A formiga mais antiga conhecida
+  titulo_en: The oldest known ant
+  numero: "113"
+  unidade: milhões de anos
+  unidade_en: million years old
+  texto: Um fóssil do Ceará, guardado na coleção do museu, é a formiga mais antiga conhecida. *Vulcanidris cratensis* é uma "formiga-infernal", grupo que só existiu no Cretáceo, e mostra que essas formigas já estavam espalhadas pelo mundo no tempo dos dinossauros.
+  texto_en: A fossil from Ceará, Brazil, kept in the museum collection, is the oldest known ant. *Vulcanidris cratensis* is a "hell ant", a group that lived only in the Cretaceous, and it shows that these ants were already widespread in the age of dinosaurs.
+  fonte: Lepeco et al. 2025, Current Biology
+  doi: 10.1016/j.cub.2025.03.023
+
+- titulo: Como as formigas Ponerinae ocuparam o mundo
+  titulo_en: How ponerine ants spread across the world
+  imagem: images/pesquisa/biogeografia.jpg
+  alt: Mapas-múndi com a riqueza de espécies, a rede de dispersão, as taxas de diversificação e a idade de imigração das formigas Ponerinae.
+  alt_en: World maps of species richness, dispersal network, diversification rates and immigration ages of ponerine ants.
+  texto: Este grupo de formigas surgiu no antigo continente Gondwana e se espalhou pelas regiões tropicais. A época em que cada região foi ocupada é o que melhor explica quantas espécies vivem nela hoje.
+  texto_en: This group of ants arose on the ancient continent of Gondwana and spread across the tropics. When each region was colonized is what best explains how many species live there today.
+  fonte: Doré et al. 2025, Nature Communications
+  figura: fig. 2
+  doi: 10.1038/s41467-025-63709-3
+  licenca: CC BY-NC-ND 4.0
+  licenca_link: https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+- titulo: Uma nova classificação para as Ponerinae
+  titulo_en: A new classification for ponerine ants
+  imagem: images/pesquisa/taxonomia.jpg
+  alt: Desenho a traço da cabeça de duas formigas, com letras que indicam os caracteres usados na chave.
+  alt_en: Line drawings of two ant heads, with letters marking the characters used in the key.
+  texto: Com DNA de 1.170 exemplares, o estudo reorganizou o grupo em 54 gêneros, quatro deles novos para a ciência, e traz uma chave ilustrada para identificá-los.
+  texto_en: Using DNA from 1,170 specimens, the study reorganized the group into 54 genera, four of them new to science, and provides an illustrated key to identify them.
+  fonte: Fisher et al. 2025, ZooKeys
+  doi: 10.3897/zookeys.1264.173399
+  licenca: CC0
+  licenca_link: https://creativecommons.org/publicdomain/zero/1.0/
+
+- titulo: O catálogo dos tipos de formigas do museu
+  titulo_en: The catalogue of the museum's ant types
+  numero: "5.765"
+  numero_en: "5,765"
+  unidade: exemplares-tipo
+  unidade_en: type specimens
+  texto: Tipos são os exemplares que fixam o nome de cada espécie. O catálogo reúne os dados de todos os tipos de formigas do museu e localizou dez que eram dados como perdidos, destruídos ou de paradeiro desconhecido.
+  texto_en: Types are the specimens that anchor the name of each species. The catalogue brings together the data on all ant types in the museum and located ten that were believed lost, destroyed or held in unknown collections.
+  fonte: Ulysséa et al. 2025, Biological Journal of the Linnean Society
+  doi: 10.1093/biolinnean/blaf034

@@ -1,7 +1,7 @@
 ---
 name: Weslly Franco
 image: images/equipe/weslly-franco.jpg
-role: egresso-doutorado
+role: egresso-anterior
 description: Doutorado, 2018 — coorientação, UFPR
 description_en: PhD, 2018 — co-supervised, UFPR
 bio: 'Tese: *Revisão taxonômica e biogeografia do grupo striatula de* Gnamptogenys *Roger* (Ciências Biológicas — Entomologia, UFPR; bolsa CNPq).'

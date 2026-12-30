@@ -1,7 +1,7 @@
 ---
 name: Brianna Santamaria
 image: images/equipe/brianna-santamaria.jpg
-role: egresso-ic
+role: egresso-anterior
 description: Iniciação científica, 2018 — North Carolina State University
 description_en: Undergraduate research, 2018 — North Carolina State University
 bio: '*Are Madagascar ants morphologically adapted to their habitats?*'

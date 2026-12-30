@@ -606,6 +606,8 @@ bio_en: The same profile in English.
 
 Não apague o arquivo. Troque o `role` para a categoria de egresso (por exemplo, `mestrado` → `egresso-mestrado`) e ajuste `description` (por exemplo, `Mestrado, 2026 — MZUSP`). Assim a pessoa continua no histórico e os nomes dela seguem em negrito nas publicações.
 
+O site mostra só egressos de 2022 em diante. Os anteriores (Brianna Santamaria, Júlio Chaul e Weslly Franco) ficam com `role: egresso-anterior`, que não aparece na página.
+
 ### 11.4 Pessoa nova
 
 1. Envie a foto para `images/equipe/` como `nome-sobrenome.jpg`.

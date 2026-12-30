@@ -6,9 +6,9 @@ translation: /colecao/
 
 # Collection {#collection}
 
-The MZUSP Hymenoptera Collection holds wasps, bees and ants, including type material of many species. The dashboard below gives an overview of the holdings.
+The MZUSP Hymenoptera Collection holds wasps, bees and ants, including type material of many species.
 
-{% include powerbi.html src=site.data.colecao.painel title="MZUSP Hymenoptera Collection dashboard" open="Open the dashboard full screen" %}
+{% include colecao-destaques.html %}
 
 **Data.** The records are published in open databases, where they can be searched, downloaded and cited.
 

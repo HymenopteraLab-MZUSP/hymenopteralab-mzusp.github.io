@@ -1,7 +1,88 @@
 # Dados da página Coleção / Collection.
 
-# Painel do Power BI (link de "Publicar na Web")
-painel: https://app.powerbi.com/view?r=eyJrIjoiMDlhZmI4ZTEtMTU1OC00ODI3LWE3MTctMWE3Y2NmNjNjNzkxIiwidCI6IjdlOTNlMjg2LWIyOWEtNDQ1NC1hNDFhLWU4NDE5ZWM5ZGViNSJ9
+# Fotos do alto da página: envie para images/colecao/. Fotos que não existem não aparecem.
+fotos:
+  - arquivo: images/colecao/gavetas.jpg
+    legenda: Gavetas da coleção de Hymenoptera
+    legenda_en: Drawers of the Hymenoptera collection
+  - arquivo: images/colecao/exemplar.jpg
+    legenda: Exemplar-tipo da coleção
+    legenda_en: Type specimen in the collection
+
+# Números em destaque
+# Fontes: página da coleção no site do MZUSP (formigas); banco de dados da coleção (registros, famílias, países);
+# soma dos cinco catálogos de tipos listados no fim deste arquivo (exemplares-tipo).
+numeros:
+  - {valor: "~1 milhão", valor_en: "~1 million", nome: "formigas montadas", nome_en: "pinned ants"}
+  - {valor: "~149 mil", valor_en: "~149,000", nome: "registros digitalizados", nome_en: "digitized records"}
+  - {valor: "~5.900", valor_en: "~5,900", nome: "exemplares-tipo", nome_en: "type specimens"}
+  - {valor: "84", valor_en: "84", nome: "famílias de Hymenoptera", nome_en: "Hymenoptera families"}
+  - {valor: "63", valor_en: "63", nome: "países representados", nome_en: "countries represented"}
+
+# Destaques do acervo. "foto" é opcional (images/colecao/...).
+destaques:
+  - titulo: A formiga mais antiga do mundo
+    titulo_en: The oldest known ant
+    foto: images/colecao/vulcanidris.jpg
+    texto: "O fóssil de *Vulcanidris cratensis*, uma formiga-infernal de cerca de 113 milhões de anos da Formação Crato, foi reconhecido no acervo e descrito em 2025."
+    texto_en: "The fossil of *Vulcanidris cratensis*, a hell ant about 113 million years old from the Crato Formation, was recognized in the collection and described in 2025."
+  - titulo: Coleções Borgmeier e Kempf
+    titulo_en: The Borgmeier and Kempf collections
+    foto: images/colecao/borgmeier-kempf.jpg
+    texto: "Incorporadas nos anos 1980, são a base do acervo de formigas, um dos mais representativos da região Neotropical."
+    texto_en: "Incorporated in the 1980s, they are the foundation of the ant holdings, among the most representative for the Neotropics."
+  - titulo: Tipos de 892 espécies de formigas
+    titulo_en: Types of 892 ant species
+    foto: images/colecao/tipos-formigas.jpg
+    texto: "São 4.741 exemplares-tipo, em digitalização para acesso online."
+    texto_en: "The 4,741 type specimens are being digitized for online access."
+  - titulo: Vespas descritas por Ducke
+    titulo_en: Wasps described by Ducke
+    foto: images/colecao/vespas.jpg
+    texto: "O acervo de vespas guarda material descrito por Adolpho Ducke entre 1900 e 1920, com boa representação de Crabronidae, Vespidae e Pompilidae."
+    texto_en: "The wasp holdings include material described by Adolpho Ducke between 1900 and 1920, with strong representation of Crabronidae, Vespidae and Pompilidae."
+  - titulo: Abelhas
+    titulo_en: Bees
+    foto: images/colecao/abelhas.jpg
+    texto: "Uma das três maiores coleções de abelhas do país, com tipos de 257 espécies, inclusive os depositados por Curt Schrottky."
+    texto_en: "One of the three largest bee collections in Brazil, with types of 257 species, including those deposited by Curt Schrottky."
+  - titulo: Vespas parasitoides
+    titulo_en: Parasitoid wasps
+    foto: images/colecao/parasitoides.jpg
+    texto: "Cerca de 50 mil exemplares montados, de 22 estados brasileiros e outros 15 países."
+    texto_en: "About 50,000 pinned specimens from 22 Brazilian states and 15 other countries."
+
+# Gráficos. O tamanho das barras é calculado a partir de "n".
+graficos:
+  tipos:
+    - {nome: Formigas, nome_en: Ants, n: 4741}
+    - {nome: Abelhas, nome_en: Bees, n: 473}
+    - {nome: Parasitoides e outros não aculeados, nome_en: Parasitoids and other non-aculeates, n: 332}
+    - {nome: "Vespas (Pompiloidea, Thynnoidea e Vespoidea)", nome_en: "Wasps (Pompiloidea, Thynnoidea and Vespoidea)", n: 301}
+    - {nome: "Vespas (Crabronidae e Sphecidae)", nome_en: "Wasps (Crabronidae and Sphecidae)", n: 83}
+  familias:
+    - {nome: Formicidae, n: 67756}
+    - {nome: Ichneumonidae, n: 14569}
+    - {nome: Apidae, n: 8393}
+    - {nome: Vespidae, n: 6465}
+    - {nome: Ceraphronidae, n: 6132}
+    - {nome: Diapriidae, n: 5652}
+    - {nome: Bethylidae, n: 4786}
+  decadas:
+    - {ano: "antes de 1900", ano_en: "before 1900", n: 193}
+    - {ano: "1900", n: 2737}
+    - {ano: "1910", n: 1465}
+    - {ano: "1920", n: 1599}
+    - {ano: "1930", n: 1175}
+    - {ano: "1940", n: 1120}
+    - {ano: "1950", n: 6737}
+    - {ano: "1960", n: 20328}
+    - {ano: "1970", n: 5490}
+    - {ano: "1980", n: 5430}
+    - {ano: "1990", n: 16499}
+    - {ano: "2000", n: 55162}
+    - {ano: "2010", n: 9348}
+    - {ano: "2020", n: 1628}
 
 # Onde baixar os registros. Preencha "link" quando o conjunto de dados
 # estiver publicado; botões sem link não aparecem no site.
@@ -30,3 +111,9 @@ catalogos:
   - titulo: "Crabronidae and Sphecidae (Hymenoptera: Apoidea) type specimens deposited in the Museu de Zoologia da Universidade de São Paulo, Brazil"
     ref: "Papéis Avulsos de Zoologia 59, 2019"
     link: https://www.gbif.org/dataset/3d3253e0-dfb5-462a-a27a-32809ade47fd
+  - titulo: "Type specimens of Pompiloidea, Thynnoidea and Vespoidea (Hymenoptera) deposited in the Museu de Zoologia da Universidade de São Paulo, Brazil"
+    ref: "Andrade, Ramos, Onody, Santos & Brandão. Papéis Avulsos de Zoologia"
+    link: https://revistas.usp.br/paz/article/view/144141
+  - titulo: "A catalogue of type specimens for three ant subfamilies (Dolichoderinae, Formicinae, and Martialinae) held at the Museu de Zoologia, Universidade de São Paulo, Brazil"
+    ref: "Ulysséa, Prado & Brandão. Papéis Avulsos de Zoologia"
+    link: https://revistas.usp.br/paz/article/view/125647

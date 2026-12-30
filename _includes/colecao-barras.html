@@ -1,0 +1,10 @@
+{%- comment -%} Barras horizontais. Parâmetros: itens (lista com nome, nome_en, n) e en. {%- endcomment -%}
+{%- assign cb_max = 0 -%}{%- for b in include.itens -%}{%- if b.n > cb_max -%}{%- assign cb_max = b.n -%}{%- endif -%}{%- endfor -%}
+<div class="col-barras">
+{%- for b in include.itens -%}
+{%- if include.en -%}{%- assign nome = b.nome_en | default: b.nome -%}{%- assign sep = "," -%}{%- else -%}{%- assign nome = b.nome -%}{%- assign sep = "." -%}{%- endif -%}
+{%- assign mil = b.n | divided_by: 1000 -%}{%- assign resto = b.n | modulo: 1000 | append: "" -%}
+{%- if mil > 0 -%}{%- if resto.size == 1 -%}{%- assign resto = "00" | append: resto -%}{%- elsif resto.size == 2 -%}{%- assign resto = "0" | append: resto -%}{%- endif -%}{%- assign num = mil | append: sep | append: resto -%}{%- else -%}{%- assign num = b.n -%}{%- endif -%}
+<div class="col-barra"><span class="col-barra-nome">{{ nome }}</span><span class="col-barra-n">{{ num }}</span><span class="col-barra-trilho"><span style="width: {{ b.n | times: 100.0 | divided_by: cb_max | round: 2 }}%"></span></span></div>
+{%- endfor -%}
+</div>

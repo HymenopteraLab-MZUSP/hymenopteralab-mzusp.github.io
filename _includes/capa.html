@@ -1,0 +1,11 @@
+{%- comment -%} Capa da página inicial: foto do topo em destaque, logo e nome do laboratório. Aparece nas páginas com "capa:" no cabeçalho. {%- endcomment -%}
+{%- assign cp_lang = page.lang | default: site.lang -%}
+{%- assign cp_t = site.data.strings[cp_lang] -%}
+{%- assign cp_img = page.header | default: site.header -%}
+<div class="capa" data-capa="{{ page.capa }}">
+<img class="capa-foto" src="{{ cp_img | relative_url | uri_escape }}" alt="">
+<div class="capa-texto">
+<img class="capa-logo" src="{{ 'images/logo.png' | relative_url }}" alt="Logo HymenopteraLab MZUSP">
+<div><h1>{{ page.capa_titulo }}</h1><p>{{ cp_t.subtitle }}</p></div>
+</div>
+</div>

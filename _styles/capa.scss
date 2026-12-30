@@ -1,0 +1,41 @@
+---
+---
+
+/* capa da página inicial */
+
+body:has(.capa) header.background:before { display: none; }
+body:has(.capa) header.background:after { background: #1d1a15; }
+body:has(.capa) header .logo,
+body:has(.capa) header .subtitle { display: none; }
+body:has(.capa) header { padding: 12px 20px; }
+
+.capa { position: relative; overflow: hidden; color: #26271f; }
+.capa img { display: block; max-width: none; border-radius: 0; margin: 0; }
+.capa-foto { width: 100%; height: clamp(420px, 46vw, 680px); object-fit: cover; object-position: 50% 12%; }
+.capa-texto { display: flex; align-items: center; }
+.capa h1 { margin: 0; font-size: clamp(1.6rem, 2.6vw, 2.5rem); line-height: 1.2; text-transform: none; letter-spacing: 0; text-align: left; color: #4b2906; }
+.capa h1 .icon { display: none; }
+.capa p { margin: 10px 0 0; line-height: 1.5; text-align: left; }
+
+.capa[data-capa="foto"] .capa-texto { position: absolute; top: 7%; right: 4%; width: 31%; flex-direction: column; align-items: flex-start; gap: 16px; }
+.capa[data-capa="foto"] .capa-logo { width: clamp(96px, 11vw, 160px); height: auto; }
+.capa[data-capa="foto"] h1 { font-size: clamp(1.4rem, 2.2vw, 2.2rem); }
+
+.capa[data-capa="logo"] .capa-texto { position: absolute; inset: 0; flex-direction: column; justify-content: center; gap: 22px; background: #1d1a1599; }
+.capa[data-capa="logo"] .capa-logo { width: clamp(180px, 21vw, 290px); height: auto; }
+.capa[data-capa="logo"] h1, .capa[data-capa="logo"] p { color: #fff; text-align: center; }
+
+.capa[data-capa="dividida"] { display: grid; grid-template-columns: 2fr 3fr; background: #edefe4; }
+.capa[data-capa="dividida"] .capa-foto { order: 2; }
+.capa[data-capa="dividida"] .capa-texto { flex-direction: column; justify-content: center; align-items: flex-start; gap: 24px; padding: 30px 8%; }
+.capa[data-capa="dividida"] .capa-logo { width: clamp(150px, 18vw, 250px); height: auto; }
+
+@media (max-width: 700px) {
+  .capa .capa-foto { height: 270px; }
+  .capa[data-capa="foto"] .capa-texto { position: static; width: auto; flex-direction: row; align-items: center; padding: 20px; background: #edefe4; }
+  .capa[data-capa="logo"] .capa-foto { height: 430px; }
+  .capa[data-capa="logo"] .capa-texto { padding: 20px; }
+  .capa[data-capa="dividida"] { display: block; }
+  .capa[data-capa="dividida"] .capa-texto { padding: 24px 20px; flex-direction: row; justify-content: flex-start; align-items: center; }
+  .capa[data-capa="dividida"] .capa-logo { width: 120px; }
+}

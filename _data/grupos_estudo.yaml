@@ -1,0 +1,6 @@
+# Etiqueta do grupo ou tema estudado (campo "grupo" em _members/*.md)
+formigas: { pt: Formigas, en: Ants }
+vespas: { pt: Vespas, en: Wasps }
+abelhas: { pt: Abelhas, en: Bees }
+colecao: { pt: Coleção, en: Collection }
+genomica: { pt: Genômica, en: Genomics }

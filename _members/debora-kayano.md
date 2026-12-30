@@ -12,6 +12,11 @@ links:
   google-scholar: B1J89gUAAAAJ
   bv-fapesp: 739200/debora-yumi-kayano
   orcid: 0000-0003-2353-6441
+grupo: genomica
+projeto: 'Geração, processamento e análise bioinformática de DNA de formigas da Mata Atlântica.'
+projeto_en: 'Generation, processing and bioinformatic analysis of DNA from Atlantic Forest ants.'
+bolsa: 'Treinamento Técnico FAPESP vinculada ao projeto Jovem Pesquisador, processo [2026/21213-2](https://bv.fapesp.br/pt/bolsas/249814/).'
+bolsa_en: 'FAPESP Technical Training fellowship linked to the Young Investigator project, grant [2026/21213-2](https://bv.fapesp.br/en/bolsas/249814/).'
 ---
 
 **Projeto:** Geração, processamento e análise bioinformática de DNA de formigas da Mata Atlântica.

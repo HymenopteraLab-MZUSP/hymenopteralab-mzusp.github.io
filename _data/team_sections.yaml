@@ -2,14 +2,12 @@
 # Cada pessoa aparece na categoria do "role" definido no arquivo dela em _members/.
 # Categorias sem ninguém não aparecem. "sub: true" = subcategoria (dentro de Egressos);
 # "list: true" = lista simples (nome, função e links), sem foto e sem caixa;
-# "compact: true" = cartão sem foto.
+# "with: outro-role" = junta na mesma categoria as pessoas de outro role.
 
 - role: principal-investigator
-  pt: Pesquisadora principal
-  en: Principal Investigator
-- role: gerente
-  pt: Gerente de coleções
-  en: Collection Manager
+  with: gerente
+  pt: Coordenação e curadoria
+  en: Leadership and curation
 - role: pesquisador
   pt: Pesquisadores
   en: Researchers

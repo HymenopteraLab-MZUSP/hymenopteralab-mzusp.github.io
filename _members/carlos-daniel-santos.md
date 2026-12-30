@@ -1,6 +1,7 @@
 ---
 name: Carlos Daniel Assis dos Santos
 image: images/equipe/carlos-daniel-santos.jpg
+foto_posicao: 72% 30%
 role: phd
 affiliation: Museu de Zoologia da USP
 aliases:
@@ -15,6 +16,11 @@ links:
   orcid: 0009-0002-2816-8828
   lattes: '4363279540758014'
   google-scholar: 1BwdSJIAAAAJ
+grupo: formigas
+projeto: 'Revelando caminhos evolutivos em formigas cultivadoras de fungos: um estudo filogenômico do gênero *Mycetomoellerius* Solomon et al., 2019 (Hymenoptera: Formicidae).'
+projeto_en: 'Revealing evolutionary pathways in fungus-farming ants: a phylogenomic study of the genus *Mycetomoellerius* Solomon et al., 2019 (Hymenoptera: Formicidae).'
+bolsa: 'doutorado FAPESP, processo [2024/20819-9](https://bv.fapesp.br/pt/bolsas/230748/).'
+bolsa_en: 'FAPESP PhD fellowship, grant [2024/20819-9](https://bv.fapesp.br/en/bolsas/230748/).'
 ---
 
 **Projeto:** Revelando caminhos evolutivos em formigas cultivadoras de fungos: um estudo filogenômico do gênero *Mycetomoellerius* Solomon et al., 2019 (Hymenoptera: Formicidae).

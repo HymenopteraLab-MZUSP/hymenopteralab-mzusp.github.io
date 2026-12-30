@@ -11,6 +11,11 @@ links:
   lattes: '5317456440032187'
   orcid: 0009-0004-6256-0131
   bv-fapesp: 731838/gabriela-chagas-silva
+grupo: formigas
+projeto: 'mestrado sobre *Megalomyrmex foreli*.'
+projeto_en: 'MSc on *Megalomyrmex foreli*.'
+bolsa: 'mestrado CAPES.'
+bolsa_en: 'CAPES MSc fellowship.'
 ---
 
 **Projeto:** mestrado sobre *Megalomyrmex foreli*.

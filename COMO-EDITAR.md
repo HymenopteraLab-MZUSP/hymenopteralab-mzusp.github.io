@@ -527,7 +527,13 @@ links:
   researcherid: X-0000-0000
   researchgate: Nome-Sobrenome
   bv-fapesp: 000000/nome-sobrenome
-bio: Uma ou duas frases de perfil, que aparecem no cartão da seção Equipe.
+grupo: formigas
+projeto: 'Título do projeto, com *gêneros* em itálico.'
+projeto_en: 'Project title in English.'
+bolsa: 'mestrado FAPESP, processo [0000/00000-0](https://bv.fapesp.br/pt/bolsas/000000/).'
+bolsa_en: 'FAPESP MSc fellowship, grant [0000/00000-0](https://bv.fapesp.br/en/bolsas/000000/).'
+coorientador: Nome Sobrenome
+bio: Uma ou duas frases de perfil.
 bio_en: The same profile in English.
 ---
 
@@ -555,11 +561,15 @@ bio_en: The same profile in English.
 | `affiliation` | Instituição (guardada no arquivo; não aparece no cartão) |
 | `aliases` | Outras formas do nome nas publicações (para o negrito automático) |
 | `links` | E-mail, Lattes (só os números, entre aspas), ORCID, Google Scholar (o código `user=` do endereço do perfil), Scopus (o número `authorId=`), ResearcherID, ResearchGate (o final do endereço, depois de `/profile/`) e BV FAPESP (o final do endereço, depois de `/pesquisador/`). Também se pode colar o endereço inteiro (`https://...`). Aparecem nesta ordem, só os preenchidos. E-mail: publique só com a concordância da pessoa |
-| `bio` / `bio_en` | Perfil curto do cartão. Use `*itálico*` para gêneros |
+| `grupo` | Etiqueta da ficha: `formigas`, `vespas`, `abelhas`, `colecao` ou `genomica` (lista em `_data/grupos_estudo.yaml`) |
+| `projeto`, `bolsa` / `_en` | Projeto e bolsa, mostrados na ficha. Escreva entre aspas simples |
+| `coorientador` | Opcional |
+| `foto_posicao` | Opcional: ajusta o recorte da foto, por exemplo `72% 30%` (horizontal e vertical) |
+| `bio` / `bio_en` | Perfil curto, mostrado só para quem não tem `projeto`. Use `*itálico*` para gêneros |
 | `highlight: false` | Opcional: não destacar a pessoa nas publicações |
 
-- Não há mais página individual: o que aparece no site é o cartão (foto, nome, `description`, `bio` e links). O texto abaixo do cabeçalho do arquivo fica guardado, mas não é mostrado; pode ficar como registro.
-- **Fotos:** quadradas de preferência, rosto centralizado ou um pouco acima do centro, com cerca de 600 × 600 px. Nos cartões aparecem em círculo de 120 px. O nome do arquivo deve ser exatamente o do campo `image:` (atenção a maiúsculas e à extensão `.jpg` × `.jpeg`). Sem foto, aparece um avatar neutro.
+- Não há mais página individual: o que aparece no site é a ficha (foto, nome, função, grupo, projeto, bolsa, coorientação e links). O texto abaixo do cabeçalho do arquivo fica guardado, mas não é mostrado; pode ficar como registro.
+- **Fotos:** em pé ou quadradas, rosto centralizado ou um pouco acima do centro, com pelo menos 800 px no lado maior (e no máximo uns 1200, para a página abrir rápido). Na ficha, a foto ocupa toda a coluna da esquerda; no celular, a largura toda. O nome do arquivo deve ser exatamente o do campo `image:` (atenção a maiúsculas e à extensão `.jpg` × `.jpeg`). Sem foto, aparece um avatar neutro.
 
 ### 11.2 Categorias (`role`)
 
@@ -799,6 +809,7 @@ Os topics de financiamento viram etiquetas na lista de repositórios do site: cl
 17. **Capa (dez/2026):** foto de Guilherme Ide em destaque na página inicial, com o logo e o nome do laboratório.
 18. **Pesquisa (dez/2026):** temas amplos no lugar dos projetos específicos, com imagens, e a seção "Como trabalhamos: visão e políticas".
 19. **Links da equipe (dez/2026):** e-mail, Lattes, ORCID, Google Scholar, Scopus, ResearcherID, ResearchGate e BV FAPESP com o nome de cada base (`_includes/member-links.html`).
+20. **Fichas da equipe (dez/2026):** duas por linha, com foto grande, projeto, bolsa, coorientação e grupo estudado; estilos em `_styles/equipe.scss`.
 
 ---
 

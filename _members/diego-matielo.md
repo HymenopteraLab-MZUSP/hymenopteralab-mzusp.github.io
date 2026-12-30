@@ -13,6 +13,12 @@ links:
   bv-fapesp: 749698/diego-mussolini-matielo
   orcid: 0009-0009-7236-0340
   lattes: '4018013206795165'
+grupo: formigas
+projeto: 'Revisão taxonômica de *Ectatomma* Smith, 1858, integrando morfologia e genômica.'
+projeto_en: 'Taxonomic revision of *Ectatomma* Smith, 1858, integrating morphology and genomics.'
+bolsa: 'mestrado FAPESP vinculada ao projeto Jovem Pesquisador, processo [2025/19385-7](https://bv.fapesp.br/pt/bolsas/238385/).'
+bolsa_en: 'FAPESP MSc fellowship linked to the Young Investigator project, grant [2025/19385-7](https://bv.fapesp.br/en/bolsas/238385/).'
+coorientador: 'Rodrigo Machado Feitosa'
 ---
 
 **Projeto:** Revisão taxonômica de *Ectatomma* Smith, 1858, integrando morfologia e genômica.

@@ -11,6 +11,11 @@ links:
   bv-fapesp: 748349/davi-vilaca-carvalho
   orcid: 0000-0002-8246-2449
   lattes: '3653611729946455'
+grupo: formigas
+projeto: 'Modelagem de nicho e padrões de diversidade de formigas na Mata Atlântica.'
+projeto_en: 'Niche modelling and diversity patterns of ants in the Atlantic Forest.'
+bolsa: 'mestrado FAPESP vinculada ao projeto Jovem Pesquisador, processo [2025/26484-1](https://bv.fapesp.br/pt/bolsas/236854/).'
+bolsa_en: 'FAPESP MSc fellowship linked to the Young Investigator project, grant [2025/26484-1](https://bv.fapesp.br/en/bolsas/236854/).'
 ---
 
 **Projeto:** Modelagem de nicho e padrões de diversidade de formigas na Mata Atlântica.

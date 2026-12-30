@@ -13,6 +13,12 @@ links:
   bv-fapesp: 745570/antonio-moraes-simoes
   orcid: 0009-0009-0526-130X
   lattes: '6853005931483782'
+grupo: vespas
+projeto: 'Filogenia e biogeografia do gênero *Priochilus* Banks, 1944 (Hymenoptera: Pompilidae).'
+projeto_en: 'Phylogeny and biogeography of the genus *Priochilus* Banks, 1944 (Hymenoptera: Pompilidae).'
+bolsa: 'mestrado FAPESP, processo [2025/15702-8](https://bv.fapesp.br/pt/bolsas/233624/).'
+bolsa_en: 'FAPESP MSc fellowship, grant [2025/15702-8](https://bv.fapesp.br/en/bolsas/233624/).'
+coorientador: 'Cecilia Waichert'
 ---
 
 **Projeto:** Filogenia e biogeografia do gênero *Priochilus* Banks, 1944 (Hymenoptera: Pompilidae).

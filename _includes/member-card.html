@@ -1,31 +1,48 @@
 {%- comment -%}
-  Cartão de um membro na página Equipe: foto, nome, função, perfil (bio / bio_en)
-  e links acadêmicos (Lattes, ORCID, Google Scholar), quando existirem.
+  Ficha de um membro atual na página Equipe: foto grande, nome, função, grupo estudado,
+  projeto, bolsa e coorientação (campos do arquivo em _members/) e links acadêmicos.
+  Quem não tem "projeto" mostra o perfil curto (bio).
 {%- endcomment -%}
 {%- assign card_lang = page.lang | default: site.lang -%}
 {%- assign m = include.member -%}
 {%- assign m_type = site.data.types[m.role] -%}
+{%- assign m_grupo = site.data.grupos_estudo[m.grupo] -%}
 {%- if card_lang == "en" -%}
 {%- assign m_role = m.description_en | default: m_type.description_en | default: m.description | default: m_type.description -%}
 {%- assign m_bio = m.bio_en | default: m.bio -%}
+{%- assign m_projeto = m.projeto_en | default: m.projeto -%}
+{%- assign m_bolsa = m.bolsa_en | default: m.bolsa -%}
+{%- assign m_tag = m_grupo.en -%}
+{%- assign l_projeto = "Project" -%}{%- assign l_bolsa = "Fellowship" -%}{%- assign l_co = "Co-advisor" -%}
 {%- else -%}
 {%- assign m_role = m.description | default: m_type.description -%}
 {%- assign m_bio = m.bio -%}
+{%- assign m_projeto = m.projeto -%}
+{%- assign m_bolsa = m.bolsa -%}
+{%- assign m_tag = m_grupo.pt -%}
+{%- assign l_projeto = "Projeto" -%}{%- assign l_bolsa = "Bolsa" -%}{%- assign l_co = "Coorientação" -%}
 {%- endif -%}
 <div class="member-card">
-{%- unless include.compact %}
-<span class="member-card-photo">
-<img src="{{ m.image | relative_url | uri_escape }}" alt="{{ m.name }}" loading="lazy" {% include fallback.html %}>
-</span>
-{%- endunless %}
+<div class="member-card-photo"><img src="{{ m.image | relative_url | uri_escape }}" alt="{{ m.name }}" loading="lazy"{% if m.foto_posicao %} style="object-position: {{ m.foto_posicao }}"{% endif %} {% include fallback.html %}></div>
 <div class="member-card-text">
-<span class="member-card-name">{{ m.name }}</span>
-<span class="member-card-role">{{ m_role }}</span>
-{%- if m_bio %}
+<div class="member-card-name">{{ m.name }}</div>
+<div class="member-card-role">{{ m_role }}</div>
+{%- if m_tag %}
+<div><span class="member-card-tag">{{ m_tag }}</span></div>
+{%- endif %}
+{%- if m_projeto %}
+<dl class="member-card-dados">
+<div><dt>{{ l_projeto }}:</dt> <dd>{{ m_projeto | markdownify | remove: "<p>" | remove: "</p>" | strip }}</dd></div>
+{%- if m_bolsa %}
+<div><dt>{{ l_bolsa }}:</dt> <dd>{{ m_bolsa | markdownify | remove: "<p>" | remove: "</p>" | strip }}</dd></div>
+{%- endif %}
+{%- if m.coorientador %}
+<div><dt>{{ l_co }}:</dt> <dd>{{ m.coorientador }}</dd></div>
+{%- endif %}
+</dl>
+{%- elsif m_bio %}
 <div class="member-card-bio">{{ m_bio | markdownify }}</div>
 {%- endif %}
-<div class="member-card-links">
-{% include member-links.html member=m %}
-</div>
+<div class="member-card-links">{% include member-links.html member=m %}</div>
 </div>
 </div>

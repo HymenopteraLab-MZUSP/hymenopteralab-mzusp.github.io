@@ -335,6 +335,7 @@ Um bloco por expedição, com os textos nas duas línguas:
 
 - Envie para `images/expedicoes/<nome>/` uma foto chamada **`capa.jpg`**. Sem ela, a capa é a primeira foto da pasta em ordem alfabética; sem nenhuma foto, aparece uma imagem neutra.
 - Reduza antes de enviar: cerca de 1600 px no lado maior e menos de 500 KB.
+- **Crédito:** `credito: Nome de quem fotografou` no bloco da expedição. Aparece abaixo da foto como "Foto: Nome". É opcional.
 - Para mostrar mais fotos de uma expedição, publique uma notícia (seção 13) com as fotos no texto.
 
 ---
@@ -655,6 +656,7 @@ Página Notícias: `blog/index.md` (e `en/news/index.md`, em inglês). As notíc
 ---
 title: "Defesa de mestrado de Nome Sobrenome"
 image: images/noticias/titulo-curto.jpg
+credito: Nome de quem fotografou   # opcional
 ---
 
 Texto da notícia. Aparece inteiro no site, então prefira textos curtos (um ou dois parágrafos).

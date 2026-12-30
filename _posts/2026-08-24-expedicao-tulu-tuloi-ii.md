@@ -1,6 +1,7 @@
 ---
 title: "Expedição Tulu-Tuloi II à Serra do Aracá"
-image: images/noticias/expedicao-tulu-tuloi-ii.jpg
+image: images/expedicoes/tulu-tuloi-ii/capa.jpg
+credito: André Dib
 author: gabriela-camacho
 tags:
   - expedição

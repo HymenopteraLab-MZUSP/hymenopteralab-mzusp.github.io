@@ -9,6 +9,10 @@ The Hymenoptera Laboratory at the [Museum of Zoology of the University of São P
 
 {% include colecao-destaques.html %}
 
+## Where the ants come from {#map}
+
+{% include colecao-mapa.html %}
+
 More about the holdings, type catalogs and visits on the [Collection](/en/collection/) page.
 
 ## Latest news

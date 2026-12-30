@@ -1,0 +1,14 @@
+{%- comment -%} Mapa e origem das formigas do MZSP no AntWeb. Usado na página inicial e na Coleção. {%- endcomment -%}
+{%- assign cm_en = false -%}{%- if page.lang == "en" -%}{%- assign cm_en = true -%}{%- endif -%}
+{%- assign cm_g = site.data.colecao.graficos -%}
+<div class="col-origem">
+<div>{% include colecao-mapa-svg.html %}</div>
+<div>
+<p>{% if cm_en %}The collection has 4,740 ants from 44 countries on AntWeb. Each circle gathers specimens collected close to one another: the larger the circle, the more specimens.{% else %}No AntWeb, a coleção tem 4.740 formigas de 44 países. Cada círculo reúne exemplares coletados perto uns dos outros: quanto maior, mais exemplares.{% endif %}</p>
+<h3>{% if cm_en %}Countries with most specimens{% else %}Países com mais exemplares{% endif %}</h3>
+{% include colecao-barras.html itens=cm_g.antweb_paises en=cm_en %}
+<h3>{% if cm_en %}Brazilian states with most specimens{% else %}Estados brasileiros com mais exemplares{% endif %}</h3>
+{% include colecao-barras.html itens=cm_g.antweb_estados en=cm_en %}
+<p class="col-nota">{% if cm_en %}Source: MZSP records on <a href="https://www.antweb.org/">AntWeb</a>, accessed through GBIF on 28 December 2026. The map shows the 2,222 records from the Americas that have coordinates.{% else %}Fonte: registros do MZSP no <a href="https://www.antweb.org/">AntWeb</a>, consultados pelo GBIF em 28 de dezembro de 2026. O mapa mostra os 2.222 registros das Américas que têm coordenadas.{% endif %}</p>
+</div>
+</div>

@@ -1,0 +1,9 @@
+{%- comment -%} Galeria de fotos do AntWeb, na página Coleção. Dados: _data/colecao.yaml (galeria_antweb). {%- endcomment -%}
+<div class="col-galeria">
+{%- for f in site.data.colecao.galeria_antweb -%}
+{%- if page.lang == "en" -%}{%- assign ga_n = f.nota_en -%}{%- assign ga_f = "Photo" -%}{%- else -%}{%- assign ga_n = f.nota -%}{%- assign ga_f = "Foto" -%}{%- endif -%}
+{%- capture ga_img -%}images/colecao/antweb/{{ f.codigo }}.jpg{%- endcapture -%}
+<figure><a href="https://www.antweb.org/specimenImages.do?name={{ f.codigo }}"><img src="{{ ga_img | relative_url }}" alt="{{ f.especie }}, {{ ga_n }}" loading="lazy"></a><figcaption><strong><em>{{ f.especie }}</em></strong><br>{{ ga_n }}<br><small>{{ ga_f }}: {{ f.autor }}, {{ f.codigo | upcase }}</small></figcaption></figure>
+{%- endfor -%}
+</div>
+<p class="col-mais"><a href="https://www.antweb.org/museum.do?museumCode=MZSP">{% if page.lang == "en" %}See all MZSP ants on AntWeb{% else %}Ver todas as formigas do MZSP no AntWeb{% endif %}</a></p>

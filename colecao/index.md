@@ -9,6 +9,16 @@ A Coleção de Hymenoptera do MZUSP reúne vespas, abelhas e formigas, incluindo
 
 {% include colecao-fotos.html %}
 
+## Formigas da coleção no AntWeb {#antweb}
+
+O [AntWeb](https://www.antweb.org/), da Academia de Ciências da Califórnia, reúne fotos de formigas do mundo todo. Estas são da nossa coleção: clique em uma foto para ver o exemplar. As imagens têm licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+{% include colecao-antweb.html %}
+
+## De onde vêm as formigas {#mapa}
+
+{% include colecao-mapa.html %}
+
 {% include colecao-graficos.html %}
 
 **Dados.** Os registros são publicados em bases de dados abertas, onde podem ser consultados, baixados e citados.

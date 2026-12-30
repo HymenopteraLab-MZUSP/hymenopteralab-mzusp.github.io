@@ -12,7 +12,8 @@
 {%- if cd_en -%}{%- assign tit = d.titulo_en -%}{%- assign txt = d.texto_en -%}{%- else -%}{%- assign tit = d.titulo -%}{%- assign txt = d.texto -%}{%- endif -%}
 {%- assign img = nil -%}{%- if d.foto -%}{%- assign img = d.foto | file_exists -%}{%- endif -%}
 <div class="col-cartao">
-{%- if img -%}<img src="{{ img | relative_url }}" alt="{{ tit | xml_escape }}" loading="lazy">{%- endif -%}
+{%- if img -%}{%- if cd_en -%}{%- assign leg = d.foto_legenda_en -%}{%- assign cd_foto = "Photo" -%}{%- else -%}{%- assign leg = d.foto_legenda -%}{%- assign cd_foto = "Foto" -%}{%- endif -%}
+<figure><img src="{{ img | relative_url }}" alt="{{ leg | default: tit | remove: "*" | xml_escape }}" loading="lazy">{%- if d.foto_autor -%}<figcaption>{% if leg %}{{ leg | markdownify | remove: "<p>" | remove: "</p>" | strip }}. {% endif %}{{ cd_foto }}: {{ d.foto_autor }}{% if d.foto_codigo %}, <a href="https://www.antweb.org/specimenImages.do?name={{ d.foto_codigo }}">AntWeb</a>, CC BY 4.0{% endif %}.</figcaption>{%- endif -%}</figure>{%- endif -%}
 <div class="col-cartao-texto"><h3>{{ tit }}</h3>{{ txt | markdownify }}</div></div>
 {%- endfor -%}
 </div>

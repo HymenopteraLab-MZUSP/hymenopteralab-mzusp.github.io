@@ -10,12 +10,12 @@ fotos:
     legenda_en: Type specimen in the collection
 
 # Números em destaque
-# Fontes: página da coleção no site do MZUSP (formigas); banco de dados da coleção (registros, famílias, países);
-# soma dos cinco catálogos de tipos listados no fim deste arquivo (exemplares-tipo).
+# Fontes: banco de dados da coleção (registros, famílias, países); exemplares-tipo: soma do gráfico "tipos" abaixo
+# (5.765 formigas no catálogo de Ulysséa et al. 2025, mais os catálogos de abelhas, vespas e não aculeados).
+# O total de exemplares montados não é conhecido: não incluir.
 numeros:
-  - {valor: "~1 milhão", valor_en: "~1 million", nome: "formigas montadas", nome_en: "pinned ants"}
   - {valor: "~149 mil", valor_en: "~149,000", nome: "registros digitalizados", nome_en: "digitized records"}
-  - {valor: "~5.900", valor_en: "~5,900", nome: "exemplares-tipo", nome_en: "type specimens"}
+  - {valor: "~6.950", valor_en: "~6,950", nome: "exemplares-tipo", nome_en: "type specimens"}
   - {valor: "84", valor_en: "84", nome: "famílias de Hymenoptera", nome_en: "Hymenoptera families"}
   - {valor: "63", valor_en: "63", nome: "países representados", nome_en: "countries represented"}
 
@@ -24,18 +24,28 @@ destaques:
   - titulo: A formiga mais antiga do mundo
     titulo_en: The oldest known ant
     foto: images/colecao/vulcanidris.jpg
+    foto_autor: Anderson Lepeco
+    foto_codigo: fantweb00183
     texto: "O fóssil de *Vulcanidris cratensis*, uma formiga-infernal de cerca de 113 milhões de anos da Formação Crato, foi reconhecido no acervo e descrito em 2025."
     texto_en: "The fossil of *Vulcanidris cratensis*, a hell ant about 113 million years old from the Crato Formation, was recognized in the collection and described in 2025."
   - titulo: Coleções Borgmeier e Kempf
     titulo_en: The Borgmeier and Kempf collections
     foto: images/colecao/borgmeier-kempf.jpg
+    foto_legenda: "*Heteroponera flava*, holótipo da coleção Kempf"
+    foto_legenda_en: "*Heteroponera flava*, holotype from the Kempf collection"
+    foto_autor: June Ferreira Rezende
+    foto_codigo: mzsp0083676
     texto: "Incorporadas nos anos 1980, são a base do acervo de formigas, um dos mais representativos da região Neotropical."
     texto_en: "Incorporated in the 1980s, they are the foundation of the ant holdings, among the most representative for the Neotropics."
-  - titulo: Tipos de 892 espécies de formigas
-    titulo_en: Types of 892 ant species
+  - titulo: Tipos de 641 espécies de formigas
+    titulo_en: Types of 641 ant species
     foto: images/colecao/tipos-formigas.jpg
-    texto: "São 4.741 exemplares-tipo, em digitalização para acesso online."
-    texto_en: "The 4,741 type specimens are being digitized for online access."
+    foto_legenda: "*Mycetomoellerius atlanticus*, parátipo"
+    foto_legenda_en: "*Mycetomoellerius atlanticus*, paratype"
+    foto_autor: Samyra Paixão
+    foto_codigo: mzsp0088834
+    texto: "São 5.765 exemplares-tipo de 641 espécies e subespécies válidas, reunidos no [catálogo de 2025](https://doi.org/10.1093/biolinnean/blaf034)."
+    texto_en: "The 5,765 type specimens represent 641 valid species and subspecies, brought together in the [2025 catalogue](https://doi.org/10.1093/biolinnean/blaf034)."
   - titulo: Vespas descritas por Ducke
     titulo_en: Wasps described by Ducke
     foto: images/colecao/vespas.jpg
@@ -49,13 +59,13 @@ destaques:
   - titulo: Vespas parasitoides
     titulo_en: Parasitoid wasps
     foto: images/colecao/parasitoides.jpg
-    texto: "Cerca de 50 mil exemplares montados, de 22 estados brasileiros e outros 15 países."
-    texto_en: "About 50,000 pinned specimens from 22 Brazilian states and 15 other countries."
+    texto: "Exemplares de 22 estados brasileiros e outros 15 países."
+    texto_en: "Specimens from 22 Brazilian states and 15 other countries."
 
 # Gráficos. O tamanho das barras é calculado a partir de "n".
 graficos:
   tipos:
-    - {nome: Formigas, nome_en: Ants, n: 4741}
+    - {nome: Formigas, nome_en: Ants, n: 5765}
     - {nome: Abelhas, nome_en: Bees, n: 473}
     - {nome: Parasitoides e outros não aculeados, nome_en: Parasitoids and other non-aculeates, n: 332}
     - {nome: "Vespas (Pompiloidea, Thynnoidea e Vespoidea)", nome_en: "Wasps (Pompiloidea, Thynnoidea and Vespoidea)", n: 301}
@@ -84,6 +94,32 @@ graficos:
     - {ano: "2010", n: 9348}
     - {ano: "2020", n: 1628}
 
+  # Registros do MZSP no AntWeb, consultados pelo GBIF em 28/12/2026 (4.740 formigas de 44 países).
+  antweb_paises:
+    - {nome: Brasil, nome_en: Brazil, n: 3371}
+    - {nome: Costa Rica, n: 177}
+    - {nome: Colômbia, nome_en: Colombia, n: 148}
+    - {nome: Argentina, n: 132}
+    - {nome: México, nome_en: Mexico, n: 108}
+  antweb_estados:
+    - {nome: São Paulo, n: 1137}
+    - {nome: Santa Catarina, n: 366}
+    - {nome: Rio de Janeiro, n: 278}
+    - {nome: Minas Gerais, n: 221}
+    - {nome: Bahia, n: 204}
+
+# Galeria "Formigas da coleção no AntWeb", na página Coleção. Fotos em images/colecao/antweb/<codigo>.jpg.
+# Licença das fotos do AntWeb: CC BY 4.0 (crédito ao fotógrafo, ao AntWeb e ao código do exemplar).
+galeria_antweb:
+  - {codigo: casent0106181, especie: Martialis heureka, nota: "holótipo, Manaus, 2003", nota_en: "holotype, Manaus, 2003", autor: Michael Branstetter}
+  - {codigo: casent0178489, especie: Daceton armigerum, nota: "Roraima, 1985", nota_en: "Roraima, 1985", autor: April Nobile}
+  - {codigo: usnment00758173, especie: Cyatta abscondita, nota: "holótipo, Brasília, 2011", nota_en: "holotype, Brasília, 2011", autor: Jeffrey Sosa-Calvo}
+  - {codigo: casent0179596, especie: Phalacromyrmex fugax, nota: "Santa Catarina, 2004", nota_en: "Santa Catarina, 2004", autor: Erin Prado}
+  - {codigo: mzsp0082249, especie: Acanthostichus brevinodis, nota: "holótipo, Mato Grosso, 1914", nota_en: "holotype, Mato Grosso, 1914", autor: Enzo Bodani}
+  - {codigo: mzsp0066933, especie: Leptanilloides anae, nota: "holótipo, São Paulo, 1979", nota_en: "holotype, São Paulo, 1979", autor: Gabriela Camacho}
+  - {codigo: mzsphym0135890, especie: Kalathomyrmex emeryi, nota: "macho, Piauí, 1991", nota_en: "male, Piauí, 1991", autor: Carlos Daniel Santos}
+  - {codigo: casent0178478, especie: Mycetagroicus cerradensis, nota: "parátipo, 1969", nota_en: "paratype, 1969", autor: April Nobile}
+
 # Onde baixar os registros. Preencha "link" quando o conjunto de dados
 # estiver publicado; botões sem link não aparecem no site.
 dados:
@@ -102,6 +138,9 @@ dados:
 
 # Catálogos de material-tipo da coleção
 catalogos:
+  - titulo: "The MZSP Ant Type Collection: a complete catalogue and digital resource for global access"
+    ref: "Ulysséa, Santos, Moleiro, Brandão & Camacho. Biological Journal of the Linnean Society, 2025"
+    link: https://doi.org/10.1093/biolinnean/blaf034
   - titulo: "Type specimens of bees (Hymenoptera, Apidae) deposited in the Museu de Zoologia da Universidade de São Paulo, Brazil"
     ref: "Ramos, Kawada & Brandão. Papéis Avulsos de Zoologia 55(24), 2015"
     link: https://revistas.usp.br/paz/article/view/106386

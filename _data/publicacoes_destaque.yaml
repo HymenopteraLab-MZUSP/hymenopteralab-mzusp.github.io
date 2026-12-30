@@ -5,9 +5,12 @@
 
 - titulo: A formiga mais antiga conhecida
   titulo_en: The oldest known ant
-  numero: "113"
-  unidade: milhões de anos
-  unidade_en: million years old
+  imagem: images/colecao/vulcanidris.jpg
+  alt: Fóssil de formiga com asas abertas, preservado em rocha amarelada.
+  alt_en: Fossil ant with outspread wings, preserved in yellowish rock.
+  credito: Anderson Lepeco, AntWeb (FANTWEB00183)
+  licenca: CC BY 4.0
+  licenca_link: https://creativecommons.org/licenses/by/4.0/
   texto: Um fóssil do Ceará, guardado na coleção do museu, é a formiga mais antiga conhecida. *Vulcanidris cratensis* é uma "formiga-infernal", grupo que só existiu no Cretáceo, e mostra que essas formigas já estavam espalhadas pelo mundo no tempo dos dinossauros.
   texto_en: A fossil from Ceará, Brazil, kept in the museum collection, is the oldest known ant. *Vulcanidris cratensis* is a "hell ant", a group that lived only in the Cretaceous, and it shows that these ants were already widespread in the age of dinosaurs.
   fonte: Lepeco et al. 2025, Current Biology
@@ -40,11 +43,13 @@
 
 - titulo: O catálogo dos tipos de formigas do museu
   titulo_en: The catalogue of the museum's ant types
-  numero: "5.765"
-  numero_en: "5,765"
-  unidade: exemplares-tipo
-  unidade_en: type specimens
-  texto: Tipos são os exemplares que fixam o nome de cada espécie. O catálogo reúne os dados de todos os tipos de formigas do museu e localizou dez que eram dados como perdidos, destruídos ou de paradeiro desconhecido.
-  texto_en: Types are the specimens that anchor the name of each species. The catalogue brings together the data on all ant types in the museum and located ten that were believed lost, destroyed or held in unknown collections.
+  imagem: images/colecao/tipos-formigas.jpg
+  alt: Formiga coberta de espinhos, vista de lado.
+  alt_en: Ant covered in spines, in side view.
+  credito: Samyra Paixão, AntWeb (MZSP0088834)
+  licenca: CC BY 4.0
+  licenca_link: https://creativecommons.org/licenses/by/4.0/
+  texto: Tipos são os exemplares que fixam o nome de cada espécie. O catálogo reúne os dados dos 5.765 tipos de formigas do museu e localizou dez que eram dados como perdidos, destruídos ou de paradeiro desconhecido.
+  texto_en: Types are the specimens that anchor the name of each species. The catalogue brings together the data on the 5,765 ant types in the museum and located ten that were believed lost, destroyed or held in unknown collections.
   fonte: Ulysséa et al. 2025, Biological Journal of the Linnean Society
   doi: 10.1093/biolinnean/blaf034

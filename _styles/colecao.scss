@@ -16,7 +16,7 @@
 .col-numeros dt { margin: 0; font-weight: var(--regular); font-size: 0.9em; line-height: 1.4; color: var(--gray); }
 .col-cartoes { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr)); gap: 20px; margin: 20px 0; }
 .col-cartao { border: 1px solid var(--light-gray); border-radius: var(--rounded); overflow: hidden; background: var(--background); }
-.col-cartao img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; border-radius: 0; }
+.col-cartao img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-radius: 0; }
 .col-cartao-texto { padding: 14px 18px 18px; }
 .col-cartao h3 { margin: 0 0 6px; font-size: 1.15rem; letter-spacing: 0; }
 .col-cartao p { margin: 0; line-height: 1.6; text-align: left; }
@@ -36,6 +36,29 @@
 .noticias-recentes li { margin-bottom: 8px; line-height: 1.6; text-align: left; }
 .noticias-recentes span { color: var(--gray); font-size: 0.9em; margin-right: 10px; }
 
+.col-cartao figure { margin: 0; }
+.col-cartao figcaption, .col-galeria figcaption { font-size: 0.8em; line-height: 1.5; color: var(--gray); text-align: left; font-style: normal; }
+.col-cartao figcaption { padding: 8px 18px 0; }
+.col-galeria { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px 16px; margin: 20px 0; }
+.col-galeria figure { margin: 0; }
+.col-galeria img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-radius: var(--rounded); }
+.col-galeria figcaption { margin-top: 6px; }
+.col-mais { text-align: left; }
+.col-origem { display: grid; grid-template-columns: 1.1fr 1fr; gap: 20px 40px; align-items: center; margin: 20px 0; }
+.col-origem h3 { font-size: 1.05rem; letter-spacing: 0; margin: 18px 0 8px; }
+.col-origem p { text-align: left; }
+.col-mapa { display: block; width: 100%; height: auto; }
+.mapa-terra { fill: var(--background-alt); }
+.mapa-brasil { fill: var(--light-gray); }
+.mapa-divisa { fill: none; stroke: var(--background); stroke-width: 1; }
+.mapa-pontos circle, .mapa-legenda circle { fill: var(--dado); fill-opacity: 0.6; stroke: var(--background); stroke-width: 0.6; }
+.mapa-pontos circle:hover { fill-opacity: 1; }
+.mapa-legenda text { fill: var(--gray); font-size: 13px; }
+
+@media (max-width: 900px) {
+  .col-galeria { grid-template-columns: 1fr 1fr; }
+  .col-origem { grid-template-columns: 1fr; }
+}
 @media (max-width: 600px) {
   .col-fotos { grid-template-columns: 1fr; }
   .col-fotos img { height: 240px; }

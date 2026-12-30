@@ -351,7 +351,7 @@ Um bloco por expedição, com os textos nas duas línguas:
 
 Página Coleção: `colecao/index.md` (e `en/collection/index.md`, em inglês), mais `_data/colecao.yaml`.
 
-A página tem: apresentação, fotos, três gráficos, acesso aos dados, como citar, catálogos de material-tipo e informações sobre visitas e empréstimos.
+A página tem: apresentação, fotos, galeria do AntWeb, mapa, três gráficos, acesso aos dados, como citar, catálogos de material-tipo e informações sobre visitas e empréstimos.
 
 ### Números, destaques e gráficos
 
@@ -360,7 +360,14 @@ Tudo fica em `_data/colecao.yaml`, com os textos nas duas línguas. Os números 
 - `numeros:` os números grandes da página inicial (`valor`, `valor_en`, `nome`, `nome_en`).
 - `destaques:` os cartões (`titulo`, `texto` e as versões `_en`). Para acrescentar, copie um bloco inteiro. Itálico: `*Vulcanidris*`.
 - `graficos:` os dados dos três gráficos (`tipos`, `familias`, `decadas`). Mude só o número depois de `n:`, sem ponto de milhar; o tamanho das barras se ajusta sozinho.
+- O total de exemplares montados não é conhecido e não deve aparecer. O número de tipos de formigas (5.765) vem do catálogo de 2025.
 - Os números não se atualizam sozinhos. As fontes estão anotadas no próprio arquivo.
+
+### Fotos do AntWeb e mapa
+
+- Galeria da página Coleção: lista `galeria_antweb:` em `_data/colecao.yaml`. Para trocar uma foto, envie `images/colecao/antweb/<codigo>.jpg` (código do exemplar em minúsculas) e altere a linha.
+- Fotos do AntWeb têm licença CC BY 4.0: mantenha sempre o fotógrafo, o AntWeb e o código. Nos cartões da página inicial, use `foto_autor`, `foto_codigo` e, se quiser, `foto_legenda`.
+- O mapa ("De onde vêm as formigas") é um desenho pronto, `_includes/colecao-mapa-svg.html`, feito com os registros do MZSP no AntWeb consultados pelo GBIF em 28/12/2026. Ele não se atualiza sozinho. As barras ao lado ficam em `antweb_paises` e `antweb_estados`.
 
 ### Fotos da coleção
 
@@ -802,6 +809,7 @@ Os topics de financiamento viram etiquetas na lista de repositórios do site: cl
 20. **Fichas da equipe (dez/2026):** duas por linha, com foto grande, projeto, bolsa, coorientação e grupo estudado; estilos em `_styles/equipe.scss`.
 21. **Publicações em destaque (dez/2026):** quatro artigos no alto da página Publicações, com explicação para o público geral.
 22. **Venha trabalhar conosco (dez/2026):** seção na página Equipe, com um bloco para cada nível.
+23. **Coleção mais visual (dez/2026):** fotos do AntWeb e mapa de origem das formigas na página inicial e na Coleção; número de tipos corrigido e total de montados retirado.
 
 ---
 

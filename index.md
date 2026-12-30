@@ -8,6 +8,10 @@ O Laboratório de Hymenoptera do [Museu de Zoologia da Universidade de São Paul
 
 {% include colecao-destaques.html %}
 
+## De onde vêm as formigas {#mapa}
+
+{% include colecao-mapa.html %}
+
 Mais sobre o acervo, os catálogos de tipos e as visitas na página [Coleção](/colecao/).
 
 ## Últimas notícias

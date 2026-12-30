@@ -1,0 +1,7 @@
+{%- comment -%} Imagem de um tema da Pesquisa. Uso: include pesquisa-imagem.html tema="taxonomia". Dados em _data/pesquisa_imagens.yaml {%- endcomment -%}
+{%- assign pi = site.data.pesquisa_imagens[include.tema] -%}
+{%- if pi -%}
+{%- assign pi_lang = page.lang | default: site.lang -%}
+{%- if pi_lang == "en" -%}{%- assign pi_alt = pi.alt_en -%}{%- assign pi_leg = pi.legenda_en -%}{%- assign pi_fonte = pi.fonte_en | default: pi.fonte -%}{%- else -%}{%- assign pi_alt = pi.alt -%}{%- assign pi_leg = pi.legenda -%}{%- assign pi_fonte = pi.fonte -%}{%- endif -%}
+<figure class="bloco-figura"><a href="https://doi.org/{{ pi.doi }}"><img src="{{ pi.imagem | relative_url }}" alt="{{ pi_alt | xml_escape }}" loading="lazy"></a><figcaption>{{ pi_leg }} <a href="https://doi.org/{{ pi.doi }}">{{ pi_fonte }}</a>, <a href="{{ pi.licenca_link }}">{{ pi.licenca }}</a>.</figcaption></figure>
+{%- endif -%}

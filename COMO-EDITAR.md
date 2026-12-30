@@ -303,6 +303,8 @@ Uma ou duas frases sobre a linha.
 
 - **Nova linha:** copie um bloco inteiro (do `<div` ao `</div>`) e cole antes do `</div>` final do grupo.
 - **Remover:** apague o bloco inteiro.
+- **Imagem do tema:** a linha `{% include pesquisa-imagem.html tema="taxonomia" %}` no início do bloco mostra a figura descrita em `_data/pesquisa_imagens.yaml` (arquivo em `images/pesquisa/`, legenda, fonte, DOI e licença, nas duas línguas). Se o tema não estiver nesse arquivo, a caixa aparece sem imagem.
+- **Licença das figuras:** use só figuras de artigos com licença que permita (CC BY, CC0 ou CC BY-NC-ND) e mantenha a fonte e a licença na legenda. Com CC BY-NC-ND a figura tem de aparecer inteira, sem recorte. Nas demais, peça autorização à revista.
 - As caixas se ajustam sozinhas em colunas (uma coluna no celular).
 
 ---

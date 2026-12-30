@@ -573,6 +573,7 @@ bio_en: The same profile in English.
 | `egresso-ic` | Egressos → Iniciação científica |
 | `egresso-estagio` | Egressos → Estágio e outras orientações |
 | `ex-membro` | Egressos → Outros |
+| `egresso-colaborador` | Egressos → Colaboradores |
 
 - **Coorientações e egressos** aparecem como lista simples, um abaixo do outro: nome, função (`description`) e ícones dos links acadêmicos, sem foto e sem caixa.
 - **Formato de cada categoria**, em `_data/team_sections.yaml`:
@@ -803,7 +804,7 @@ Os topics de financiamento viram etiquetas na lista de repositórios do site: cl
   - título do projeto de pós-doutorado de Otávio Guilherme Morais da Silva;
   - conferir o título do mestrado de Henrique Pereira Moleiro com o Lattes;
   - Lattes, ORCID ou Google Scholar de quem ainda não tem;
-  - conferir os perfis de Anderson Lepeco e Rafael Woloski, montados a partir de fontes públicas.
+  - conferir o perfil de Anderson Lepeco, montado a partir de fontes públicas.
 - **Na mídia:** conferir os links do El País e do El Debate, que não puderam ser verificados.
 - **Financiamento:** número do processo do projeto PRPI-USP (deixado sem número).
 - **Repositório:** os exemplos do modelo original (`_members/jane-smith.md`, `john-doe.md`, `sarah-johnson.md` e os três `_posts/…example-post…`) estão escondidos do site e podem ser apagados.

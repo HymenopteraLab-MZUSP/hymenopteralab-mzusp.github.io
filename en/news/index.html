@@ -396,7 +396,7 @@
 
 
 
-<header class="background" style="--image: url('/images/background.jpg?v=1798596893')" data-dark="true">
+<header class="background" style="--image: url('/images/background.jpg?v=1798597097')" data-dark="true">
   <a href="/en/" class="home">
     
       <span class="logo">
@@ -485,6 +485,10 @@ A lista completa de produtos, atualizada automaticamente, está em <a href="/pro
 </div>
 </article>
 <article class="noticia">
+<div class="noticia-foto">
+<img class="noticia-img" src="/images/expedicoes/tulu-tuloi-ii/capa.jpg" alt="" loading="lazy">
+<span class="foto-credito">Photo: André Dib</span>
+</div>
 <div class="noticia-text">
 <p class="noticia-data">24 Aug 2026</p>
 <h3 class="noticia-titulo">Expedição Tulu-Tuloi II à Serra do Aracá</h3>
@@ -573,12 +577,14 @@ A lista completa de produtos, atualizada automaticamente, está em <a href="/pro
 <style>
 .noticias { display: flex; flex-direction: column; gap: 24px; margin: 20px 0; }
 .noticia { display: flex; gap: 20px; align-items: flex-start; padding-bottom: 20px; border-bottom: 1px solid var(--light-gray, #ddd); }
-.noticia-img { width: 200px; max-width: 35%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--rounded, 6px); flex: 0 0 auto; }
+.noticia-foto { width: 200px; max-width: 35%; flex: 0 0 auto; }
+.noticia-img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--rounded, 6px); }
+.noticia-foto .foto-credito { display: block; margin-top: 4px; text-align: right; font-size: 0.8em; color: var(--gray); }
 .noticia-text { min-width: 0; }
 .noticia-data { margin: 0; color: var(--gray); font-size: 0.9em; }
 .noticia-titulo { margin: 4px 0 8px; }
 .noticia-text p { margin: 8px 0; }
-@media (max-width: 600px) { .noticia { flex-direction: column; } .noticia-img { width: 100%; max-width: 100%; } }
+@media (max-width: 600px) { .noticia { flex-direction: column; } .noticia-foto { width: 100%; max-width: 100%; } }
 </style>
 
 <details class="na-midia" id="in-the-media">
@@ -661,7 +667,7 @@ A lista completa de produtos, atualizada automaticamente, está em <a href="/pro
 
 
 
-<footer class="background" style="--image: url('/images/background.jpg?v=1798596893')" data-dark="true" data-size="wide">
+<footer class="background" style="--image: url('/images/background.jpg?v=1798597097')" data-dark="true" data-size="wide">
   <!--
     <div>
       Extra details like contact info or address

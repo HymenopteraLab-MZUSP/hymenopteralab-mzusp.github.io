@@ -1,4 +1,4 @@
 ---
-redirect_to: /#expedicoes
+redirect_to: /expedicoes/
 sitemap: false
 ---

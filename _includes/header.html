@@ -42,7 +42,7 @@
     {% assign current_lang = lang %}
     {% assign translation = page.translation %}
     {% for item in site.data.menu[current_lang] %}
-      <a href="{{ t.home_url | relative_url }}#{{ item.id }}">{{ item.label }}</a>
+      <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} class="active" aria-current="page"{% endif %}>{{ item.label }}</a>
     {% endfor %}
     {% if translation %}
       <a

@@ -34,7 +34,7 @@ defaults:
       layout: post
 
 collections:
-  # site em página única: membros e notícias aparecem só na página inicial, sem páginas próprias
+  # membros e notícias aparecem só nas páginas Equipe e Notícias, sem páginas próprias
   members:
     output: false
   posts:

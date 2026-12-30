@@ -1,37 +1,38 @@
-# Itens do menu do topo. "id" é a âncora da seção na página (ex.: ## Pesquisa {#pesquisa}).
+# Itens do menu do topo. "url" é o endereço da página (a pasta onde está o index.md dela).
 # A ordem aqui é a ordem no menu.
 
 pt-BR:
-- id: pesquisa
+- url: /research/
   label: Pesquisa
-- id: expedicoes
+- url: /expedicoes/
   label: Expedições
-- id: colecao
+- url: /colecao/
   label: Coleção
-- id: financiamento
+- url: /funding/
   label: Financiamento
-- id: equipe
+- url: /team/
   label: Equipe
-- id: publicacoes
+- url: /projects/
   label: Publicações
-- id: noticias
+- url: /blog/
   label: Notícias
-- id: contato
+- url: /contact/
   label: Contato
+
 en:
-- id: research
+- url: /en/research/
   label: Research
-- id: expeditions
+- url: /en/expeditions/
   label: Expeditions
-- id: collection
+- url: /en/collection/
   label: Collection
-- id: funding
+- url: /en/funding/
   label: Funding
-- id: team
+- url: /en/team/
   label: Team
-- id: publications
+- url: /en/projects/
   label: Publications
-- id: news
+- url: /en/news/
   label: News
-- id: contact
+- url: /en/contact/
   label: Contact

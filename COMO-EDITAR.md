@@ -44,7 +44,7 @@ Este manual reúne tudo o que foi montado no GitHub do laboratório e explica, p
 
 O site foi feito com o modelo [Lab Website Template](https://github.com/greenelab/lab-website-template) (Greene Lab), adaptado para o laboratório: textos em português e inglês, equipe por categorias, coleção, expedições, publicações automáticas pelo ORCID, cores e logo do laboratório.
 
-**Desde dezembro de 2026 o site é uma página única** em cada língua, como o site do [MASTO](https://masto-mzusp.github.io/): todo o conteúdo fica em `index.md` (português) e `en/index.md` (inglês), e o menu leva às seções da mesma página. Não há mais páginas separadas para pessoas, notícias ou expedições. Os endereços antigos (`/team/`, `/funding/`, `/expedicoes/...` etc.) continuam funcionando: redirecionam para a seção correspondente.
+**Cada item do menu tem a sua própria página**, em português e em inglês, e essas páginas não abrem outras: pessoas, notícias e expedições aparecem inteiras na página do seu tópico. A página inicial traz só a apresentação do laboratório. Os endereços antigos das expedições redirecionam para a página Expedições.
 
 ---
 
@@ -140,25 +140,29 @@ Trechos entre `{% ... %}` são comandos do site (botões, seções, galerias). C
 
 ## 4. Mapa do site: qual arquivo edita cada seção
 
-Todas as seções estão em `index.md` (português) e `en/index.md` (inglês), nesta ordem. Cada título de seção tem uma âncora, como `## Equipe {#equipe}`, usada pelo menu. Não mude o que está entre `{# }`.
+Cada página é um arquivo `index.md` dentro de uma pasta. O nome da pasta é o endereço da página: `team/index.md` aparece em `/team/`.
 
-| Seção (âncora PT / EN) | Texto | Dados e imagens |
-| --- | --- | --- |
-| Apresentação (`#inicio` / `#home`) | `index.md`, `en/index.md` | |
-| Pesquisa (`#pesquisa` / `#research`) | idem, blocos `<div class="bloco">` | |
-| Expedições (`#expedicoes` / `#expeditions`) | idem (introdução) | `_data/expedicoes.yaml`, `images/expedicoes/<nome>/` |
-| Coleção (`#colecao` / `#collection`) | idem | `_data/colecao.yaml` |
-| Financiamento (`#financiamento` / `#funding`) | idem (três tabelas) | |
-| Equipe (`#equipe` / `#team`) | idem (introdução e convite) | `_members/`, `_data/team_sections.yaml`, `_data/types.yaml`, `_data/group_photos.yaml`, `images/equipe/`, `images/grupo/` |
-| Publicações e produtos (`#publicacoes`, `#produtos` / `#publications`, `#outputs`) | idem | `_data/orcid.yaml`, `_data/sources.yaml` |
-| Notícias e Na mídia (`#noticias`, `#na-midia` / `#news`, `#in-the-media`) | idem | `_posts/`, `images/noticias/`, `_data/midia.yaml` |
-| Contato (`#contato` / `#contact`) | idem | |
-| Menu | `_data/menu.yaml` | |
-| Subtítulo, botões fixos | `_data/strings.yaml` | |
-| Título, descrição, links do rodapé | `_config.yaml` | |
-| Cores e fontes | `_styles/-theme.scss` | |
+| Página | Texto em português | Texto em inglês | Dados e imagens |
+| --- | --- | --- | --- |
+| Apresentação (página inicial) | `index.md` | `en/index.md` |  |
+| Pesquisa | `research/index.md` | `en/research/index.md` | blocos `<div class="bloco">` no próprio arquivo |
+| Expedições | `expedicoes/index.md` | `en/expeditions/index.md` | `_data/expedicoes.yaml`, `images/expedicoes/<nome>/` |
+| Coleção | `colecao/index.md` | `en/collection/index.md` | `_data/colecao.yaml` |
+| Financiamento | `funding/index.md` | `en/funding/index.md` | três listas no próprio arquivo |
+| Equipe | `team/index.md` | `en/team/index.md` | `_members/`, `_data/team_sections.yaml`, `_data/types.yaml`, `_data/group_photos.yaml`, `images/equipe/`, `images/grupo/` |
+| Publicações e produtos | `projects/index.md` | `en/projects/index.md` | `_data/orcid.yaml`, `_data/sources.yaml` |
+| Notícias e Na mídia | `blog/index.md` | `en/news/index.md` | `_posts/`, `images/noticias/`, `_data/midia.yaml` |
+| Contato | `contact/index.md` | `en/contact/index.md` |  |
 
-As pastas antigas (`research/`, `projects/`, `team/`, `funding/`, `colecao/`, `blog/`, `contact/`, `expedicoes/` e as de `en/`) só guardam redirecionamentos de três linhas (`redirect_to:`). Não acrescente conteúdo nelas.
+| Outros | Onde |
+| --- | --- |
+| Menu | `_data/menu.yaml` |
+| Subtítulo, botões fixos | `_data/strings.yaml` |
+| Título, descrição, links do rodapé | `_config.yaml` |
+| Cores e fontes | `_styles/-theme.scss` |
+| Caixas de Pesquisa, colunas de Contato, item ativo do menu | `_styles/paginas.scss` |
+
+As pastas `expedicoes/<nome>/` e `en/expeditions/<nome>/` só guardam redirecionamentos de endereços antigos. Não acrescente conteúdo nelas.
 
 Arquivos que **não** devem ser editados à mão: `_data/citations.yaml` (gerado pelo ORCID), a pasta `_cite/`, a pasta `.github/workflows/` e os arquivos `Gemfile`/`Gemfile.lock`.
 
@@ -238,11 +242,20 @@ Em `_styles/-theme.scss`, no bloco `:root`:
 ### 5.7 Menu
 
 - O menu fica em `_data/menu.yaml`, com uma lista para `pt-BR:` e outra para `en:`. Cada item tem:
-  - `id:` a âncora da seção (o que está em `{#...}` no título da seção);
+  - `url:` o endereço da página, entre barras (por exemplo, `/team/`);
   - `label:` o texto que aparece no menu.
-- A ordem do arquivo é a ordem do menu.
-- Para tirar um item do menu, apague as duas linhas dele (a seção continua na página).
-- Para uma seção nova no menu, crie o título com âncora em `index.md` (por exemplo `## Eventos {#eventos}`) e acrescente o item em `_data/menu.yaml`. Faça o mesmo na versão em inglês.
+- A ordem do arquivo é a ordem do menu. A página aberta aparece sublinhada.
+- Para tirar um item do menu, apague as duas linhas dele (a página continua existindo no endereço dela).
+- Para uma página nova, crie `eventos/index.md` com o cabeçalho abaixo e acrescente o item em `_data/menu.yaml`. Faça o mesmo na versão em inglês (`en/events/index.md`, com `lang: en` e `translation: /eventos/`).
+
+```yaml
+---
+title: Eventos
+translation: /en/events/
+---
+
+# Eventos
+```
 
 ### 5.8 Botão de idioma
 
@@ -270,7 +283,7 @@ O primeiro parágrafo de `index.md` e de `en/index.md`, logo abaixo do título, 
 
 ## 7. Pesquisa
 
-Seção `## Pesquisa {#pesquisa}` de `index.md` (e `## Research {#research}` de `en/index.md`). Cada linha de pesquisa é uma caixa só de texto:
+Página Pesquisa: `research/index.md` (e `en/research/index.md`, em inglês). Cada linha de pesquisa é uma caixa só de texto:
 
 ```markdown
 <div class="bloco" markdown="1">
@@ -288,7 +301,7 @@ Uma ou duas frases sobre a linha.
 
 ## 8. Expedições de campo
 
-As expedições aparecem em cartões na seção Expedições: foto de capa, título, local, período e resumo. Os cartões não abrem outra página. As mais recentes aparecem primeiro.
+As expedições aparecem em cartões na página Expedições (`expedicoes/index.md` e `en/expeditions/index.md`): foto de capa, título, local, período e resumo. Os cartões não abrem outra página. As mais recentes aparecem primeiro.
 
 ### Dados: `_data/expedicoes.yaml`
 
@@ -320,7 +333,7 @@ Um bloco por expedição, com os textos nas duas línguas:
 
 ## 9. Coleção
 
-Seção `## Coleção {#colecao}` de `index.md` (e `## Collection {#collection}` de `en/index.md`), mais `_data/colecao.yaml`.
+Página Coleção: `colecao/index.md` (e `en/collection/index.md`, em inglês), mais `_data/colecao.yaml`.
 
 A página tem: apresentação, painel do Power BI, acesso aos dados, como citar, catálogos de material-tipo e informações sobre visitas e empréstimos.
 
@@ -352,13 +365,13 @@ Também em `_data/colecao.yaml`, na lista `catalogos:`, com `titulo`, `ref` (aut
 
 ### Textos
 
-Apresentação, "Como citar" e "Visitas, empréstimos e envio de material" ficam na seção Coleção de `index.md` (e de `en/index.md`).
+Apresentação, "Como citar" e "Visitas, empréstimos e envio de material" ficam em `colecao/index.md` (e em `en/collection/index.md`).
 
 ---
 
 ## 10. Produtos: publicações e repositórios
 
-Seção `## Publicações e produtos {#publicacoes}` de `index.md` (e `## Publications and outputs {#publications}` de `en/index.md`). Tem duas partes: a lista de publicações e, logo abaixo, "Protocolos, códigos e dados" (`#produtos`), com os repositórios da organização.
+Página Publicações e produtos: `projects/index.md` (e `en/projects/index.md`, em inglês). Tem duas partes: a lista de publicações e, logo abaixo, "Protocolos, códigos e dados" (`#produtos`), com os repositórios da organização.
 
 ### 10.1 Publicações (automáticas, pelo ORCID)
 
@@ -436,7 +449,7 @@ Para resolver na origem, também dá para corrigir, juntar ou apagar obras diret
 
 ### 10.4 Em destaque (fora de uso)
 
-A página única não mostra mais os cartões "Em destaque". O arquivo `_data/projects.yaml` foi mantido; para voltar a mostrá-los, acrescente `{% include list.html data="projects" component="card" filter="group == 'featured'" style="small" %}` na seção Publicações. Formato de cada bloco:
+O site não mostra mais os cartões "Em destaque". O arquivo `_data/projects.yaml` foi mantido; para voltar a mostrá-los, acrescente `{% include list.html data="projects" component="card" filter="group == 'featured'" style="small" %}` em `projects/index.md`. Formato de cada bloco:
 
 ```yaml
 - title: POPs da Coleção de Hymenoptera
@@ -462,7 +475,7 @@ Para a imagem de um repositório, use `https://opengraph.githubassets.com/1/Hyme
 
 ## 11. Equipe
 
-Seção `## Equipe {#equipe}` de `index.md` (e `## Team {#team}` de `en/index.md`), uma pessoa por arquivo em `_members/` e as categorias em `_data/team_sections.yaml`.
+Página Equipe: `team/index.md` (e `en/team/index.md`, em inglês), uma pessoa por arquivo em `_members/` e as categorias em `_data/team_sections.yaml`.
 
 ### 11.1 O arquivo de cada pessoa
 
@@ -581,13 +594,13 @@ Não apague o arquivo. Troque o `role` para a categoria de egresso (por exemplo,
 
 ### 11.6 Textos da seção
 
-A introdução, o título "Fotos do grupo" e o convite ficam na seção `## Equipe {#equipe}` de `index.md` (e `## Team {#team}` de `en/index.md`). Os cartões não abrem página própria: mostram foto, nome, função, descrição e os botões de Lattes, ORCID etc.
+A introdução, o título "Fotos do grupo" e o convite ficam na página Equipe: `team/index.md` (e `en/team/index.md`, em inglês). Os cartões não abrem página própria: mostram foto, nome, função, descrição e os botões de Lattes, ORCID etc.
 
 ---
 
 ## 12. Financiamento
 
-Seção `## Financiamento {#financiamento}` de `index.md` (e `## Funding {#funding}` de `en/index.md`). São três listas, cada uma com um subtítulo `###`. Cada item é uma linha do arquivo, começando com `- `; o `<br>` quebra a linha no site.
+Página Financiamento: `funding/index.md` (e `en/funding/index.md`, em inglês). São três listas, cada uma com um subtítulo `###`. Cada item é uma linha do arquivo, começando com `- `; o `<br>` quebra a linha no site.
 
 1. **Projetos coordenados:**
    `- **Título do projeto**<br>FAPESP — Jovem Pesquisador · Coordenação: Nome · Processo [2023/12809-0](https://bv.fapesp.br/pt/auxilios/116201/)`
@@ -610,7 +623,7 @@ Seção `## Financiamento {#financiamento}` de `index.md` (e `## Funding {#fundi
 
 ## 13. Notícias, "Na mídia" e Instagram
 
-Seção `## Notícias {#noticias}` de `index.md` (e `## News {#news}` de `en/index.md`). As notícias aparecem inteiras, uma abaixo da outra, da mais recente para a mais antiga, sem página própria. Abaixo delas fica "Na mídia", que abre ao clicar.
+Página Notícias: `blog/index.md` (e `en/news/index.md`, em inglês). As notícias aparecem inteiras, uma abaixo da outra, da mais recente para a mais antiga, sem página própria. Abaixo delas fica "Na mídia", que abre ao clicar.
 
 ### 13.1 Nova notícia
 
@@ -629,7 +642,7 @@ Texto da notícia. Aparece inteiro no site, então prefira textos curtos (um ou 
 
 - `image:` é opcional.
 - As notícias podem ser escritas só em português: a versão em inglês mostra a mesma lista.
-- Links dentro da notícia devem ser externos (outros sites) ou para seções da página, como `[Publicações](#publicacoes)`.
+- Links dentro da notícia devem ser externos (outros sites) ou para páginas do site, como `[Publicações](/projects/)`.
 - Para mostrar só as notícias mais recentes, troque `{% include noticias-lista.html %}` por `{% include noticias-lista.html limit=5 %}`.
 
 ### 13.2 "Na mídia": `_data/midia.yaml`
@@ -655,7 +668,7 @@ O link para o perfil [@hymenopteralab](https://www.instagram.com/hymenopteralab/
 
 ## 14. Contato
 
-Seção `## Contato {#contato}` de `index.md` (e `## Contact {#contact}` de `en/index.md`): e-mail, endereço e mapa, em duas colunas (uma no celular).
+Página Contato: `contact/index.md` (e `en/contact/index.md`, em inglês): e-mail, endereço e mapa, em duas colunas (uma no celular).
 
 - **Mapa:** `{% include map.html query="Museu de Zoologia da USP, Avenida Nazaré, 481, Ipiranga, São Paulo" title="..." %}`. O `query` é o que se digitaria na busca do Google Maps.
 
@@ -663,8 +676,8 @@ Seção `## Contato {#contato}` de `index.md` (e `## Contact {#contact}` de `en/
 
 ## 15. Versão em inglês
 
-- `index.md` é a página em português (cabeçalho `translation: en/`) e `en/index.md` a em inglês (`lang: en` e `translation: /`). O botão de idioma no menu leva de uma para a outra.
-- **Ao mudar o texto de uma seção, mude também a outra língua.**
+- Cada página tem um arquivo em cada língua (tabela da [seção 4](#4-mapa-do-site-qual-arquivo-edita-cada-seção)). O cabeçalho da versão em português tem `translation:` com o endereço da versão em inglês, e o da versão em inglês tem `lang: en` e `translation:` com o endereço da versão em português. O botão de idioma leva de uma para a outra.
+- **Ao mudar o texto de uma página, mude também a outra língua.**
 - **Equipe:** cada pessoa tem um arquivo só, com `bio_en`, `description_en` e o texto em inglês dentro de `<div lang="en" markdown="1">`.
 - **Expedições e Na mídia:** os campos `_en` nos arquivos de `_data/`.
 - **Textos fixos da interface** (subtítulo, botão de idioma, crédito da foto, modo escuro): `_data/strings.yaml`, uma seção `pt-BR:` e outra `en:`.
@@ -748,6 +761,8 @@ Os topics de financiamento viram etiquetas na lista de repositórios do site: cl
 10. **Expedições:** seção na página Pesquisa e páginas para Tulu-Tuloi II, Chapada Diamantina, Lagoa do Cassó e Bioparque Serra Negra.
 11. **Topo e equipe:** foto de Guilherme Ide no topo, com camada escura e crédito no rodapé; fotos dos cartões da equipe corrigidas.
 12. **Página única (dez/2026):** o site virou uma página só em cada língua, no estilo do site do MASTO, com menu de âncoras. Pessoas, notícias e expedições deixaram de ter páginas próprias; expedições e "Na mídia" passaram para `_data/expedicoes.yaml` e `_data/midia.yaml`; o menu, para `_data/menu.yaml`; os endereços antigos redirecionam para as seções.
+13. **Listas (dez/2026):** as tabelas de Financiamento e de "Na mídia" viraram listas de texto.
+14. **Uma página por item do menu (dez/2026):** a página única foi dividida; cada tópico do menu tem a sua página, sem páginas subsequentes.
 
 ---
 

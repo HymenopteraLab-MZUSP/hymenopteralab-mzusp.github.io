@@ -1,4 +1,4 @@
 ---
-redirect_to: /en/#expeditions
+redirect_to: /en/expeditions/
 sitemap: false
 ---

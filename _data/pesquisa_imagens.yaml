@@ -1,5 +1,6 @@
 # Imagens dos temas da página Pesquisa (PT e EN). Arquivos em images/pesquisa/.
 # Só entram figuras cuja licença permite o uso, sempre com fonte, link e licença.
+# Foto do próprio laboratório: no lugar de doi e licenca, use link e link_en (página do site).
 # CC BY-NC-ND: a figura tem de aparecer inteira, sem recorte nem alteração.
 
 biogeografia:
@@ -46,3 +47,14 @@ curadoria:
   doi: 10.1098/rsos.221170
   licenca: CC BY 4.0
   licenca_link: https://creativecommons.org/licenses/by/4.0/
+
+inventarios:
+  imagem: images/expedicoes/flona-caxiuana/capa.jpg
+  alt: Seis pessoas da equipe de campo diante das raízes de uma árvore muito grande, na floresta.
+  alt_en: Six members of the field team in front of the roots of a very large tree in the forest.
+  legenda: Equipe de campo na Floresta Nacional de Caxiuanã, Pará, 2023.
+  legenda_en: Field team in the Caxiuanã National Forest, Pará, Brazil, 2023.
+  fonte: Veja as expedições
+  fonte_en: See the expeditions
+  link: /expedicoes/
+  link_en: /en/expeditions/

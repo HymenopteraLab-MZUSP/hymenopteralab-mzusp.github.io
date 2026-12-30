@@ -7,7 +7,7 @@
 .blocos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 20px; margin: 20px 0; }
 .bloco { border: 1px solid var(--light-gray, #ddd); border-radius: var(--rounded, 10px); padding: 16px 20px; background: var(--background, transparent); }
 .bloco h3 { margin: 0 0 8px; font-size: 1.15rem; }
-.bloco p { margin: 0; }
+.bloco p { margin: 0; text-align: left; }
 .contato-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 30px; align-items: start; }
 details.na-midia summary { cursor: pointer; font-weight: var(--semi-bold); margin: 10px 0; }
 
@@ -21,3 +21,6 @@ nav > a.active {
 .bloco-figura > a { display: block; }
 .bloco-figura img { display: block; width: 100%; height: 210px; object-fit: contain; background: #fff; border-radius: 6px; }
 .bloco-figura figcaption { margin-top: 6px; font-size: 0.8rem; line-height: 1.4; color: var(--gray); font-style: normal; }
+
+/* "Como trabalhamos", na página Pesquisa: duas colunas */
+.blocos-valores { grid-template-columns: repeat(auto-fill, minmax(min(420px, 100%), 1fr)); }

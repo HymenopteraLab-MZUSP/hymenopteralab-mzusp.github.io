@@ -291,19 +291,24 @@ Depois dele vêm os números e os destaques da coleção (dados em `_data/coleca
 
 ## 7. Pesquisa
 
-Página Pesquisa: `research/index.md` (e `en/research/index.md`, em inglês). Cada linha de pesquisa é uma caixa só de texto:
+Página Pesquisa: `research/index.md` (e `en/research/index.md`, em inglês). A página tem duas partes: os **temas de pesquisa** e **Como trabalhamos: visão e políticas**. Cada tema é uma caixa:
 
 ```markdown
 <div class="bloco" markdown="1">
-### Título da linha de pesquisa
+{% include pesquisa-imagem.html tema="taxonomia" %}
 
-Uma ou duas frases sobre a linha.
+### Título do tema
+
+Uma ou duas frases sobre o tema.
 </div>
 ```
 
-- **Nova linha:** copie um bloco inteiro (do `<div` ao `</div>`) e cole antes do `</div>` final do grupo.
+- **O que entra:** temas amplos e duradouros. Projetos específicos, com título e processo, ficam na página Financiamento.
+- **Visão e políticas:** o parágrafo e as quatro caixas abaixo do título `## Como trabalhamos` (em inglês, `## How we work`). Ao mudar uma política, mude nas duas línguas.
+- **Novo tema:** copie um bloco inteiro (do `<div` ao `</div>`) e cole antes do `</div>` final do grupo.
 - **Remover:** apague o bloco inteiro.
 - **Imagem do tema:** a linha `{% include pesquisa-imagem.html tema="taxonomia" %}` no início do bloco mostra a figura descrita em `_data/pesquisa_imagens.yaml` (arquivo em `images/pesquisa/`, legenda, fonte, DOI e licença, nas duas línguas). Se o tema não estiver nesse arquivo, a caixa aparece sem imagem.
+- **Foto do próprio laboratório:** no `_data/pesquisa_imagens.yaml`, use `link` e `link_en` (uma página do site) no lugar de `doi` e `licenca`, como no tema `inventarios`.
 - **Licença das figuras:** use só figuras de artigos com licença que permita (CC BY, CC0 ou CC BY-NC-ND) e mantenha a fonte e a licença na legenda. Com CC BY-NC-ND a figura tem de aparecer inteira, sem recorte. Nas demais, peça autorização à revista.
 - As caixas se ajustam sozinhas em colunas (uma coluna no celular).
 
@@ -790,6 +795,7 @@ Os topics de financiamento viram etiquetas na lista de repositórios do site: cl
 15. **Coleção (dez/2026):** números, destaques do acervo e gráficos no lugar do painel do Power BI.
 16. **Página inicial (dez/2026):** ganhou os números e destaques da coleção e as últimas notícias.
 17. **Capa (dez/2026):** foto de Guilherme Ide em destaque na página inicial, com o logo e o nome do laboratório.
+18. **Pesquisa (dez/2026):** temas amplos no lugar dos projetos específicos, com imagens, e a seção "Como trabalhamos: visão e políticas".
 
 ---
 

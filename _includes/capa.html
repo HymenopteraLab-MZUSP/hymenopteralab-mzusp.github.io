@@ -2,7 +2,7 @@
 {%- assign cp_lang = page.lang | default: site.lang -%}
 {%- assign cp_t = site.data.strings[cp_lang] -%}
 {%- assign cp_img = page.header | default: site.header -%}
-<div class="capa" data-capa="{{ page.capa }}">
+<div class="capa">
 <img class="capa-foto" src="{{ cp_img | relative_url | uri_escape }}" alt="">
 <div class="capa-texto">
 <img class="capa-logo" src="{{ 'images/logo.png' | relative_url }}" alt="Logo HymenopteraLab MZUSP">

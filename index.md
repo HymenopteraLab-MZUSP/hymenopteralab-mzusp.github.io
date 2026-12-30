@@ -1,5 +1,5 @@
 ---
-capa: foto
+capa: true
 capa_titulo: Laboratório de Hymenoptera
 translation: en/
 ---

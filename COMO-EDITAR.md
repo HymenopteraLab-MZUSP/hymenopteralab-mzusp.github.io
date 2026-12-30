@@ -202,6 +202,12 @@ Arquivos que **não** devem ser editados à mão: `_data/citations.yaml` (gerado
 - **Crédito da foto** (no rodapé): `photo_credit:` em `_data/strings.yaml`, em português e em inglês. Para tirar o crédito, apague as duas linhas.
 - O site acrescenta automaticamente um código ao endereço da imagem a cada atualização, para o navegador não mostrar a imagem antiga guardada no cache.
 
+**Capa da página inicial.** A página inicial mostra a mesma `images/background.jpg` grande e sem escurecer, com o logo e o nome do laboratório sobre a área clara à direita. Ela aparece por causa de `capa: true` no cabeçalho de `index.md` e de `en/index.md`; o nome do laboratório é o `capa_titulo:`.
+
+- Ao trocar a foto, prefira uma com área clara e vazia no alto à direita, senão o texto fica ilegível. O ideal são 2400 px de largura ou mais.
+- Altura da foto, parte que aparece (`object-position`) e posição do texto: `_styles/capa.scss`.
+- Se o topo das outras páginas usar outra foto, deixe `header:` em `_config.yaml` para elas e ponha `header: images/nome.jpg` no cabeçalho das duas páginas iniciais.
+
 ### 5.5 Cores
 
 As cores ficam em `_styles/-theme.scss`, em dois blocos: modo claro (`[data-dark="false"]`) e modo escuro (`[data-dark="true"]`). A paleta foi tirada do logo.
@@ -277,7 +283,7 @@ Quando alguém compartilha o link do site (WhatsApp, redes sociais), aparece a i
 
 ## 6. Apresentação
 
-O primeiro parágrafo de `index.md` e de `en/index.md`, logo abaixo do título, é o texto de apresentação do laboratório.
+O primeiro parágrafo de `index.md` e de `en/index.md`, logo abaixo da capa, é o texto de apresentação do laboratório.
 
 Depois dele vêm os números e os destaques da coleção (dados em `_data/colecao.yaml`, ver [seção 9](#9-coleção)) e os títulos das três notícias mais recentes, que entram sozinhos a partir de `_posts/`. Para mudar a quantidade, altere `limit=3` em `index.md` e em `en/index.md`.
 
@@ -778,6 +784,7 @@ Os topics de financiamento viram etiquetas na lista de repositórios do site: cl
 14. **Uma página por item do menu (dez/2026):** a página única foi dividida; cada tópico do menu tem a sua página, sem páginas subsequentes.
 15. **Coleção (dez/2026):** números, destaques do acervo e gráficos no lugar do painel do Power BI.
 16. **Página inicial (dez/2026):** ganhou os números e destaques da coleção e as últimas notícias.
+17. **Capa (dez/2026):** foto de Guilherme Ide em destaque na página inicial, com o logo e o nome do laboratório.
 
 ---
 

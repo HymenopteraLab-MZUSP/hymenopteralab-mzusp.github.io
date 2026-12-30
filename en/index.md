@@ -1,6 +1,6 @@
 ---
 lang: en
-capa: foto
+capa: true
 capa_titulo: Hymenoptera Laboratory
 translation: /
 ---

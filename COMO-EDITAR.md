@@ -599,7 +599,7 @@ Não apague o arquivo. Troque o `role` para a categoria de egresso (por exemplo,
 ### 11.5 Fotos do grupo (uma por ano)
 
 - Ficam no fim da seção Equipe, da mais recente para a mais antiga.
-- Envie a foto para `images/grupo/` como `2026.jpg`, `2025.jpg` etc.
+- Envie a foto para `images/grupo/` como `2026.jpg`, `2025.jpg` etc. Um ano só aparece no site depois que a foto dele é enviada.
 - Em `_data/group_photos.yaml`, cada ano tem:
 
 ```yaml

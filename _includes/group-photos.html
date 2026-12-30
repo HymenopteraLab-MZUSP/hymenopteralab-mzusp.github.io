@@ -1,11 +1,14 @@
 {%- comment -%}
   Fotos do grupo, uma por ano, a partir de _data/group_photos.yaml.
+  Anos sem o arquivo da foto não aparecem.
 {%- endcomment -%}
 {%- assign gp_lang = page.lang | default: site.lang -%}
 {%- assign photos = site.data.group_photos | sort: "year" | reverse -%}
 {%- if photos.size > 0 %}
 <div class="group-photos">
 {%- for photo in photos %}
+{%- assign gp_file = photo.image | file_exists -%}
+{%- unless gp_file -%}{%- continue -%}{%- endunless -%}
 {%- if gp_lang == "en" -%}
 {%- assign gp_caption = photo.caption_en | default: photo.caption -%}
 {%- assign gp_date = photo.date_en | default: photo.date -%}

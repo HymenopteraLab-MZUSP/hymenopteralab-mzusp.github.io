@@ -1,0 +1,98 @@
+@charset "UTF-8";
+/* capa da página inicial */
+body:has(.capa) header.background:before {
+  display: none;
+}
+
+body:has(.capa) header.background:after {
+  background: #1d1a15;
+}
+
+body:has(.capa) header .logo,
+body:has(.capa) header .subtitle {
+  display: none;
+}
+
+body:has(.capa) header {
+  padding: 12px 20px;
+}
+
+.capa {
+  position: relative;
+  overflow: hidden;
+  color: #26271f;
+}
+
+.capa img {
+  display: block;
+  max-width: none;
+  border-radius: 0;
+  margin: 0;
+}
+
+.capa-foto {
+  width: 100%;
+  height: clamp(420px, 46vw, 680px);
+  object-fit: cover;
+  object-position: 50% 12%;
+}
+
+.capa-texto {
+  display: flex;
+  align-items: center;
+}
+
+.capa h1 {
+  margin: 0;
+  font-size: clamp(1.6rem, 2.6vw, 2.5rem);
+  line-height: 1.2;
+  text-transform: none;
+  letter-spacing: 0;
+  text-align: left;
+  color: #4b2906;
+}
+
+.capa h1 .icon {
+  display: none;
+}
+
+.capa p {
+  margin: 10px 0 0;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.capa .capa-texto {
+  position: absolute;
+  top: 7%;
+  right: 4%;
+  width: 31%;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.capa .capa-logo {
+  width: clamp(96px, 11vw, 160px);
+  height: auto;
+}
+
+.capa h1 {
+  font-size: clamp(1.4rem, 2.2vw, 2.2rem);
+}
+
+@media (max-width: 960px) {
+  .capa .capa-foto {
+    height: clamp(270px, 45vw, 420px);
+  }
+  .capa .capa-texto {
+    position: static;
+    width: auto;
+    flex-direction: row;
+    align-items: center;
+    padding: 20px;
+    background: #edefe4;
+  }
+}
+
+/*# sourceMappingURL=capa.css.map */

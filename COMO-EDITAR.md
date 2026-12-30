@@ -587,20 +587,23 @@ A introdução, o título "Fotos do grupo" e o convite ficam na seção `## Equi
 
 ## 12. Financiamento
 
-Seção `## Financiamento {#financiamento}` de `index.md` (e `## Funding {#funding}` de `en/index.md`). São três tabelas em Markdown, cada uma com um subtítulo `###`:
+Seção `## Financiamento {#financiamento}` de `index.md` (e `## Funding {#funding}` de `en/index.md`). São três listas, cada uma com um subtítulo `###`. Cada item é uma linha do arquivo, começando com `- `; o `<br>` quebra a linha no site.
 
-1. **Projetos coordenados:** Projeto | Financiador e modalidade | Coordenação | Processo
-2. **Bolsas:** Bolsista | Projeto | Modalidade | Processo
-3. **Outros projetos de que participo:** Projeto | Coordenação | Financiador e modalidade | Participação | Processo
+1. **Projetos coordenados:**
+   `- **Título do projeto**<br>FAPESP — Jovem Pesquisador · Coordenação: Nome · Processo [2023/12809-0](https://bv.fapesp.br/pt/auxilios/116201/)`
+2. **Bolsas:**
+   `- **Nome do bolsista**: Título do projeto<br>FAPESP — Mestrado · Processo [2025/15702-8](https://bv.fapesp.br/pt/bolsas/233624/)`
+3. **Outros projetos de que participo:**
+   `- **Título do projeto**<br>Financiador e modalidade · Coordenação: Nome · Colaboradora · Processo [número](link)`
 
-- Cada linha da tabela é uma linha do arquivo, começando e terminando com `|`. Para acrescentar, copie uma linha e altere. O número de `|` deve ser igual ao do cabeçalho da tabela.
+- Para acrescentar, copie uma linha parecida e altere. Partes que não se aplicam (sem processo, sem coordenação) podem ser apagadas, junto com o `·` antes delas.
 - Itálico em nomes científicos: `*Ectatomma*`.
 - **Link para a Biblioteca Virtual da FAPESP:** o número do processo aponta para a página do projeto na BV. O endereço tem um número interno da BV, diferente do número do processo:
   - auxílios: `https://bv.fapesp.br/pt/auxilios/116201/`
   - bolsas: `https://bv.fapesp.br/pt/bolsas/230748/`
   - para achar o número, busque o processo em https://bv.fapesp.br e copie o endereço da página;
   - na versão em inglês, troque `/pt/` por `/en/`.
-- Sem link, use `—` na coluna Processo.
+- Sem link, apague a parte "· Processo …".
 - O aviso da FAPESP ("As opiniões, hipóteses e conclusões…") fica no fim da seção e não deve ser removido.
 
 ---
@@ -631,7 +634,7 @@ Texto da notícia. Aparece inteiro no site, então prefira textos curtos (um ou 
 
 ### 13.2 "Na mídia": `_data/midia.yaml`
 
-Um bloco por matéria; coloque as mais recentes no topo:
+Aparece como lista (título com link, veículo, país e data). Um bloco por matéria; coloque as mais recentes no topo:
 
 ```yaml
 - data: "24/04/2025"

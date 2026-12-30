@@ -9,6 +9,9 @@ aliases:
 bio: Bacharel em Ciências Biológicas pela UFES e mestre em Entomologia pela UFV. No doutorado, estuda a filogenômica das formigas cultivadoras de fungos do gênero *Mycetomoellerius*.
 bio_en: BSc in Biology (UFES) and MSc in Entomology (UFV). His PhD focuses on the phylogenomics of the fungus-growing ant genus *Mycetomoellerius*.
 links:
+  researcherid: LKK-4056-2024
+  researchgate: Carlos-Assis-Dos-Santos
+  bv-fapesp: 743335/carlos-daniel-assis-dos-santos
   orcid: 0009-0002-2816-8828
   lattes: '4363279540758014'
   google-scholar: 1BwdSJIAAAAJ

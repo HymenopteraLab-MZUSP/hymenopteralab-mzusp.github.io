@@ -6,6 +6,9 @@ affiliation: Museu de Zoologia da USP
 aliases:
 - S. Santos
 links:
+  researcherid: ODN-2034-2025
+  researchgate: Samara-Santos-8
+  bv-fapesp: 735994/samara-santos
   orcid: 0000-0003-1971-9229
   lattes: '3800222217262047'
   google-scholar: SadIaXcAAAAJ

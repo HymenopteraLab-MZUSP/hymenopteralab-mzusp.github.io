@@ -9,6 +9,9 @@ aliases:
 - G.P. Camacho
 - Gabriela P. Camacho
 links:
+  scopus: '55619192300'
+  researchgate: Gabriela-Camacho-10
+  bv-fapesp: 720482/gabriela-procopio-camacho
   email: gpcamacho@usp.br
   orcid: 0000-0002-8792-7719
   lattes: '3315430116303083'

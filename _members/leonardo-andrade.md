@@ -7,6 +7,9 @@ aliases:
 - L. Andrade
 bio: Bolsista de Treinamento Técnico no processamento e na montagem das formigas depositadas na Coleção de Hymenoptera do MZUSP.
 bio_en: Technical trainee processing and mounting ants deposited in the MZUSP Hymenoptera Collection.
+links:
+  lattes: https://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K1287797Y1
+  bv-fapesp: 746988/leonardo-de-andrade
 ---
 
 **Projeto:** Processamento e montagem das formigas coletadas e depositadas na Coleção de Hymenoptera do MZUSP.

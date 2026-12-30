@@ -25,13 +25,7 @@
 <div class="member-card-bio">{{ m_bio | markdownify }}</div>
 {%- endif %}
 <div class="member-card-links">
-{%- assign link_keys = "lattes,orcid,google-scholar,researcherid" | split: "," -%}
-{%- for key in link_keys -%}
-{%- assign link_value = m.links[key] -%}
-{%- if link_value -%}
-{% include button.html type=key link=link_value style="bare" text="" %}
-{%- endif -%}
-{%- endfor -%}
+{% include member-links.html member=m %}
 </div>
 </div>
 </div>

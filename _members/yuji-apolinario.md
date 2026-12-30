@@ -6,7 +6,7 @@ affiliation: Museu de Zoologia da USP
 aliases:
 - Y. Apolinario
 bio: Aluno de graduação trabalhando com a fauna de abelhas da Serra do Mar na Coleção de Hymenoptera do MZUSP.
-bio_en: Undergraduate student studying Serra do Mar bees housed in the MZUSP Hymenoptera Collection..
+bio_en: Undergraduate student studying Serra do Mar bees housed in the MZUSP Hymenoptera Collection.
 ---
 
 **Projeto:** Inventários de fauna de abelhas (Hymenoptera: Apidae) na Serra do Mar: Diversidade e conservação em áreas de preservação da Mata Atlântica em São Paulo, Brasil.

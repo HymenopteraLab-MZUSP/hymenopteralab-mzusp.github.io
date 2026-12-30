@@ -7,6 +7,10 @@ aliases:
 - G. C. Silva
 bio: Aluna de mestrado, com projeto sobre *Megalomyrmex foreli*. Antes, foi bolsista de Treinamento Técnico na digitalização e no tombamento do acervo de formigas do MZUSP.
 bio_en: MSc student, with a project on *Megalomyrmex foreli*. Previously a technical trainee in the digitization and cataloguing of the MZUSP ant collection.
+links:
+  lattes: '5317456440032187'
+  orcid: 0009-0004-6256-0131
+  bv-fapesp: 731838/gabriela-chagas-silva
 ---
 
 **Projeto:** mestrado sobre *Megalomyrmex foreli*.

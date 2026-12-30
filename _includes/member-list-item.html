@@ -12,14 +12,8 @@
 {%- endif -%}
 <li>
 <span class="member-list-name">{{ m.name }}</span>
-{%- if m_role and m_role != "" %} <span class="member-list-role">— {{ m_role }}</span>{% endif %}
+{%- if m_role and m_role != "" %} <span class="member-list-role">— {{ m_role | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span>{% endif %}
 <span class="member-list-links">
-{%- assign link_keys = "lattes,orcid,google-scholar,researcherid" | split: "," -%}
-{%- for key in link_keys -%}
-{%- assign link_value = m.links[key] -%}
-{%- if link_value -%}
-{% include button.html type=key link=link_value style="bare" text="" %}
-{%- endif -%}
-{%- endfor -%}
+{% include member-links.html member=m %}
 </span>
 </li>

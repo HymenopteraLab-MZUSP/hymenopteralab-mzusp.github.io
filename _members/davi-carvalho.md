@@ -8,6 +8,7 @@ aliases:
 bio: Biólogo pela UFMG, com mobilidade acadêmica na UNAM (México). No mestrado, usa modelagem de nicho para estudar padrões de diversidade de formigas da Mata Atlântica.
 bio_en: BSc in Biology (UFMG), with an exchange semester at UNAM (Mexico). His MSc uses niche modelling to study ant diversity patterns in the Atlantic Forest.
 links:
+  bv-fapesp: 748349/davi-vilaca-carvalho
   orcid: 0000-0002-8246-2449
   lattes: '3653611729946455'
 ---

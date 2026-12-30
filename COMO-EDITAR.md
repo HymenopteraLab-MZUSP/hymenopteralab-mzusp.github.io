@@ -523,8 +523,10 @@ links:
   lattes: "0000000000000000"
   orcid: 0000-0000-0000-0000
   google-scholar: XXXXXXXXXXXX
+  scopus: "00000000000"
   researcherid: X-0000-0000
-  github: usuario-github
+  researchgate: Nome-Sobrenome
+  bv-fapesp: 000000/nome-sobrenome
 bio: Uma ou duas frases de perfil, que aparecem no cartão da seção Equipe.
 bio_en: The same profile in English.
 ---
@@ -552,7 +554,7 @@ bio_en: The same profile in English.
 | `description` / `description_en` | Linha abaixo do nome no cartão. Sem ela, aparece o nome da categoria |
 | `affiliation` | Instituição (guardada no arquivo; não aparece no cartão) |
 | `aliases` | Outras formas do nome nas publicações (para o negrito automático) |
-| `links` | Lattes (só os números, entre aspas), ORCID, Google Scholar (o código `user=` do endereço do perfil), ResearcherID, e-mail, GitHub. Só aparecem os preenchidos |
+| `links` | E-mail, Lattes (só os números, entre aspas), ORCID, Google Scholar (o código `user=` do endereço do perfil), Scopus (o número `authorId=`), ResearcherID, ResearchGate (o final do endereço, depois de `/profile/`) e BV FAPESP (o final do endereço, depois de `/pesquisador/`). Também se pode colar o endereço inteiro (`https://...`). Aparecem nesta ordem, só os preenchidos. E-mail: publique só com a concordância da pessoa |
 | `bio` / `bio_en` | Perfil curto do cartão. Use `*itálico*` para gêneros |
 | `highlight: false` | Opcional: não destacar a pessoa nas publicações |
 
@@ -796,6 +798,7 @@ Os topics de financiamento viram etiquetas na lista de repositórios do site: cl
 16. **Página inicial (dez/2026):** ganhou os números e destaques da coleção e as últimas notícias.
 17. **Capa (dez/2026):** foto de Guilherme Ide em destaque na página inicial, com o logo e o nome do laboratório.
 18. **Pesquisa (dez/2026):** temas amplos no lugar dos projetos específicos, com imagens, e a seção "Como trabalhamos: visão e políticas".
+19. **Links da equipe (dez/2026):** e-mail, Lattes, ORCID, Google Scholar, Scopus, ResearcherID, ResearchGate e BV FAPESP com o nome de cada base (`_includes/member-links.html`).
 
 ---
 

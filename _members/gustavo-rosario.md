@@ -7,6 +7,10 @@ aliases:
 - G. O. C. Rosario
 bio: Estudante de iniciação científica. Estuda padrões espaciais de diversidade de formigas da Mata Atlântica.
 bio_en: Undergraduate researcher studying spatial patterns of ant diversity in the Atlantic Forest.
+links:
+  lattes: https://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K1120274Z9
+  orcid: 0009-0005-4640-8970
+  bv-fapesp: 743685/gustavo-de-oliveira-cordeiro-do-rosario
 ---
 
 **Projeto:** Padrões espaciais de diversidade de formigas da Mata Atlântica.

@@ -45,19 +45,18 @@
 {%- endif -%}
 {%- endfor %}
 <style>
-.member-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 100%), 1fr)); gap: 20px; margin: 20px 0 40px; }
+.member-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(380px, 100%), 1fr)); gap: 20px; margin: 20px 0 40px; }
 .member-card { display: flex; gap: 15px; align-items: flex-start; padding: 15px; border: 1px solid var(--light-gray, #ddd); border-radius: var(--rounded, 10px); background: var(--background, transparent); }
 .member-card-photo { flex: 0 0 auto; display: block; width: 180px; height: 180px; }
 .member-card-photo img { display: block; width: 180px; height: 180px; max-width: none; max-height: none; border-radius: 50%; object-fit: cover; object-position: 50% 30%; }
 @media (max-width: 600px) {
   .member-card { flex-direction: column; align-items: center; text-align: center; }
   .member-card-photo, .member-card-photo img { width: 140px; height: 140px; }
-  .member-card-links { justify-content: center; }
 }
-.member-card-text { display: flex; flex-direction: column; gap: 4px; min-width: 20; }
+.member-card-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; text-align: left; }
 .member-card-name { font-weight: var(--bold, 600); color: var(--strong, inherit); text-decoration: none; font-size: 1.1em}
 .member-card-role { font-size: 0.9em; opacity: 0.75; }
-.member-card-bio p { margin: 6px 0; font-size: 0.95em; line-height: 1.5; }
+.member-card-bio p { margin: 6px 0; text-align: left; font-size: 0.95em; line-height: 1.5; }
 .member-card-links { display: flex; flex-wrap: wrap; gap: 4px; }
 .member-card-links .button-wrapper { margin: 0; }
 .member-cards-compact { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; margin-bottom: 30px; }
@@ -71,4 +70,11 @@
 .member-list-links { display: inline-flex; flex-wrap: wrap; gap: 2px; vertical-align: middle; margin-left: 4px; }
 .member-list-links .button-wrapper { margin: 0; }
 .member-list-links .button { padding: 2px 4px; }
+@media (max-width: 600px) {
+  .member-card-text, .member-card-bio p { text-align: center; }
+  .member-card-links { justify-content: center; }
+}
+.member-link { display: inline-block; padding: 1px 9px; border: 1px solid var(--light-gray, #ddd); border-radius: 999px; font-size: 0.78rem; line-height: 1.7; text-decoration: none; white-space: nowrap; }
+.member-link:hover { text-decoration: underline; }
+.member-list-links { gap: 4px; }
 </style>

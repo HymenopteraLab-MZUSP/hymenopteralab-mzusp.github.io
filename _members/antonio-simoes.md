@@ -9,6 +9,8 @@ aliases:
 bio: Bacharel em Ciências Biológicas pela UnB, onde estudou vespas caça-aranhas (Pompilidae). No mestrado, investiga a filogenia e a biogeografia de *Priochilus*.
 bio_en: BSc in Biology (University of Brasília), where he studied spider wasps (Pompilidae). His MSc investigates the phylogeny and biogeography of *Priochilus*.
 links:
+  researchgate: Antonio-Simoes-14
+  bv-fapesp: 745570/antonio-moraes-simoes
   orcid: 0009-0009-0526-130X
   lattes: '6853005931483782'
 ---

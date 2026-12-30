@@ -8,6 +8,9 @@ aliases:
 bio: Mestra em Biotecnologia pela Universidade de Mogi das Cruzes, com experiência em biologia molecular de formigas-lava-pés. No laboratório, gera e analisa dados genômicos de formigas da Mata Atlântica.
 bio_en: MSc in Biotechnology (University of Mogi das Cruzes), with experience in the molecular biology of fire ants. In the lab she generates and analyses genomic data from Atlantic Forest ants.
 links:
+  lattes: https://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K8105940E6
+  google-scholar: B1J89gUAAAAJ
+  bv-fapesp: 739200/debora-yumi-kayano
   orcid: 0000-0003-2353-6441
 ---
 

@@ -9,6 +9,8 @@ aliases:
 bio: Bacharel em Ciências Biológicas pela USP, fez iniciação científica com formigas no laboratório e participou da descrição de *Vulcanidris cratensis*. No mestrado, revisa o gênero *Ectatomma*.
 bio_en: BSc in Biology (USP). He did undergraduate research on ants in the lab and took part in the description of *Vulcanidris cratensis*. His MSc is a revision of the genus *Ectatomma*.
 links:
+  google-scholar: nlHEMnUAAAAJ
+  bv-fapesp: 749698/diego-mussolini-matielo
   orcid: 0009-0009-7236-0340
   lattes: '4018013206795165'
 ---

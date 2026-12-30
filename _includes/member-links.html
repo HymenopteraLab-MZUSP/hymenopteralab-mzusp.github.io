@@ -1,0 +1,13 @@
+{%- comment -%}
+  Links acadêmicos de uma pessoa, com o nome de cada base. Uso: include member-links.html member=m
+  O valor pode ser só o código (completado com o "link" de _data/types.yaml) ou o endereço inteiro.
+{%- endcomment -%}
+{%- assign ml_keys = "email,lattes,orcid,google-scholar,scopus,researcherid,researchgate,bv-fapesp" | split: "," -%}
+{%- for ml_key in ml_keys -%}
+{%- assign ml_value = include.member.links[ml_key] -%}
+{%- if ml_value -%}
+{%- assign ml_type = site.data.types[ml_key] -%}
+{%- if ml_value contains "://" -%}{%- assign ml_url = ml_value -%}{%- else -%}{%- assign ml_url = ml_type.link | replace: "$VALUE", ml_value -%}{%- endif -%}
+<a class="member-link" href="{{ ml_url }}"{% unless ml_key == "email" %} target="_blank" rel="noopener"{% endunless %} aria-label="{{ ml_type.text }}: {{ include.member.name | xml_escape }}">{{ ml_type.text }}</a>
+{%- endif -%}
+{%- endfor -%}

@@ -16,7 +16,7 @@ Este manual reúne tudo o que foi montado no GitHub do laboratório e explica, p
 6. [Apresentação](#6-apresentação)
 7. [Pesquisa (linhas de pesquisa)](#7-pesquisa)
 8. [Expedições de campo](#8-expedições-de-campo)
-9. [Coleção (painel do Power BI e dados)](#9-coleção)
+9. [Coleção (destaques, gráficos e dados)](#9-coleção)
 10. [Produtos: publicações e repositórios](#10-produtos-publicações-e-repositórios)
 11. [Equipe](#11-equipe)
 12. [Financiamento](#12-financiamento)
@@ -335,14 +335,25 @@ Um bloco por expedição, com os textos nas duas línguas:
 
 Página Coleção: `colecao/index.md` (e `en/collection/index.md`, em inglês), mais `_data/colecao.yaml`.
 
-A página tem: apresentação, painel do Power BI, acesso aos dados, como citar, catálogos de material-tipo e informações sobre visitas e empréstimos.
+A página tem: apresentação, fotos, números, destaques do acervo, três gráficos, acesso aos dados, como citar, catálogos de material-tipo e informações sobre visitas e empréstimos.
 
-### Painel do Power BI
+### Números, destaques e gráficos
 
-- O endereço fica em `painel:` em `_data/colecao.yaml`. É o link de **Publicar na Web** do Power BI (`https://app.powerbi.com/view?r=...`).
-- Se o painel for republicado e o link mudar, troque só essa linha.
-- O painel é exibido dentro da página e há um link "Abrir o painel em tela cheia".
-- O que aparece no painel é controlado no Power BI, não no site. Lembre-se de que um painel publicado na Web é público: não inclua dados internos, nomes de doadores ou coordenadas precisas de espécies sensíveis.
+Tudo fica em `_data/colecao.yaml`, com os textos nas duas línguas:
+
+- `numeros:` os números grandes do alto da página (`valor`, `valor_en`, `nome`, `nome_en`).
+- `destaques:` os cartões (`titulo`, `texto` e as versões `_en`). Para acrescentar, copie um bloco inteiro. Itálico: `*Vulcanidris*`.
+- `graficos:` os dados dos três gráficos (`tipos`, `familias`, `decadas`). Mude só o número depois de `n:`, sem ponto de milhar; o tamanho das barras se ajusta sozinho.
+- Os números não se atualizam sozinhos. As fontes estão anotadas no próprio arquivo.
+
+### Fotos da coleção
+
+Envie para `images/colecao/` com exatamente estes nomes; as que não existem simplesmente não aparecem:
+
+- alto da página: `gavetas.jpg` (horizontal) e `exemplar.jpg` (vertical ou quadrada);
+- cartões (horizontais, cerca de 1200 × 800 px): `vulcanidris.jpg`, `borgmeier-kempf.jpg`, `tipos-formigas.jpg`, `vespas.jpg`, `abelhas.jpg`, `parasitoides.jpg`.
+
+As legendas das fotos do alto ficam em `fotos:`, no mesmo arquivo.
 
 ### Botões de download dos dados (GBIF, SiBBr, speciesLink)
 
@@ -763,6 +774,7 @@ Os topics de financiamento viram etiquetas na lista de repositórios do site: cl
 12. **Página única (dez/2026):** o site virou uma página só em cada língua, no estilo do site do MASTO, com menu de âncoras. Pessoas, notícias e expedições deixaram de ter páginas próprias; expedições e "Na mídia" passaram para `_data/expedicoes.yaml` e `_data/midia.yaml`; o menu, para `_data/menu.yaml`; os endereços antigos redirecionam para as seções.
 13. **Listas (dez/2026):** as tabelas de Financiamento e de "Na mídia" viraram listas de texto.
 14. **Uma página por item do menu (dez/2026):** a página única foi dividida; cada tópico do menu tem a sua página, sem páginas subsequentes.
+15. **Coleção (dez/2026):** números, destaques do acervo e gráficos no lugar do painel do Power BI.
 
 ---
 
@@ -772,7 +784,8 @@ Os topics de financiamento viram etiquetas na lista de repositórios do site: cl
   - membros sem foto;
   - fotos do grupo por ano (`images/grupo/`);
   - imagens das notícias (`images/noticias/`);
-  - fotos de capa das expedições (`capa.jpg`).
+  - fotos de capa das expedições (`capa.jpg`);
+  - fotos da coleção (`images/colecao/`, nomes na seção 9).
 - **Expedições:** períodos e resumos de Chapada Diamantina, Lagoa do Cassó e Bioparque Serra Negra em `_data/expedicoes.yaml`.
 - **Coleção:** links do conjunto de dados no GBIF, SiBBr e speciesLink em `_data/colecao.yaml`.
 - **Produtos:** os dois registros sem título do Web of Science (`wosuid:...`), a serem escondidos em `_data/sources.yaml` ou corrigidos no ORCID.

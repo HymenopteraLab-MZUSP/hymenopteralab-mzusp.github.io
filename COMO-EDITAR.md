@@ -44,7 +44,7 @@ Este manual reúne tudo o que foi montado no GitHub do laboratório e explica, p
 
 O site foi feito com o modelo [Lab Website Template](https://github.com/greenelab/lab-website-template) (Greene Lab), adaptado para o laboratório: textos em português e inglês, equipe por categorias, coleção, expedições, publicações automáticas pelo ORCID, cores e logo do laboratório.
 
-**Cada item do menu tem a sua própria página**, em português e em inglês, e essas páginas não abrem outras: pessoas, notícias e expedições aparecem inteiras na página do seu tópico. A página inicial traz só a apresentação do laboratório. Os endereços antigos das expedições redirecionam para a página Expedições.
+**Cada item do menu tem a sua própria página**, em português e em inglês, e essas páginas não abrem outras: pessoas, notícias e expedições aparecem inteiras na página do seu tópico. A página inicial traz a apresentação do laboratório, os números e destaques da coleção e as notícias mais recentes. Os endereços antigos das expedições redirecionam para a página Expedições.
 
 ---
 
@@ -144,7 +144,7 @@ Cada página é um arquivo `index.md` dentro de uma pasta. O nome da pasta é o 
 
 | Página | Texto em português | Texto em inglês | Dados e imagens |
 | --- | --- | --- | --- |
-| Apresentação (página inicial) | `index.md` | `en/index.md` |  |
+| Página inicial (apresentação, números e destaques da coleção, últimas notícias) | `index.md` | `en/index.md` | `_data/colecao.yaml`, `_posts/` |
 | Pesquisa | `research/index.md` | `en/research/index.md` | blocos `<div class="bloco">` no próprio arquivo |
 | Expedições | `expedicoes/index.md` | `en/expeditions/index.md` | `_data/expedicoes.yaml`, `images/expedicoes/<nome>/` |
 | Coleção | `colecao/index.md` | `en/collection/index.md` | `_data/colecao.yaml` |
@@ -279,6 +279,8 @@ Quando alguém compartilha o link do site (WhatsApp, redes sociais), aparece a i
 
 O primeiro parágrafo de `index.md` e de `en/index.md`, logo abaixo do título, é o texto de apresentação do laboratório.
 
+Depois dele vêm os números e os destaques da coleção (dados em `_data/colecao.yaml`, ver [seção 9](#9-coleção)) e os títulos das três notícias mais recentes, que entram sozinhos a partir de `_posts/`. Para mudar a quantidade, altere `limit=3` em `index.md` e em `en/index.md`.
+
 ---
 
 ## 7. Pesquisa
@@ -335,13 +337,13 @@ Um bloco por expedição, com os textos nas duas línguas:
 
 Página Coleção: `colecao/index.md` (e `en/collection/index.md`, em inglês), mais `_data/colecao.yaml`.
 
-A página tem: apresentação, fotos, números, destaques do acervo, três gráficos, acesso aos dados, como citar, catálogos de material-tipo e informações sobre visitas e empréstimos.
+A página tem: apresentação, fotos, três gráficos, acesso aos dados, como citar, catálogos de material-tipo e informações sobre visitas e empréstimos.
 
 ### Números, destaques e gráficos
 
-Tudo fica em `_data/colecao.yaml`, com os textos nas duas línguas:
+Tudo fica em `_data/colecao.yaml`, com os textos nas duas línguas. Os números e os destaques aparecem na página inicial; os gráficos, na página Coleção.
 
-- `numeros:` os números grandes do alto da página (`valor`, `valor_en`, `nome`, `nome_en`).
+- `numeros:` os números grandes da página inicial (`valor`, `valor_en`, `nome`, `nome_en`).
 - `destaques:` os cartões (`titulo`, `texto` e as versões `_en`). Para acrescentar, copie um bloco inteiro. Itálico: `*Vulcanidris*`.
 - `graficos:` os dados dos três gráficos (`tipos`, `familias`, `decadas`). Mude só o número depois de `n:`, sem ponto de milhar; o tamanho das barras se ajusta sozinho.
 - Os números não se atualizam sozinhos. As fontes estão anotadas no próprio arquivo.
@@ -350,8 +352,8 @@ Tudo fica em `_data/colecao.yaml`, com os textos nas duas línguas:
 
 Envie para `images/colecao/` com exatamente estes nomes; as que não existem simplesmente não aparecem:
 
-- alto da página: `gavetas.jpg` (horizontal) e `exemplar.jpg` (vertical ou quadrada);
-- cartões (horizontais, cerca de 1200 × 800 px): `vulcanidris.jpg`, `borgmeier-kempf.jpg`, `tipos-formigas.jpg`, `vespas.jpg`, `abelhas.jpg`, `parasitoides.jpg`.
+- alto da página Coleção: `gavetas.jpg` (horizontal) e `exemplar.jpg` (vertical ou quadrada);
+- cartões da página inicial (horizontais, cerca de 1200 × 800 px): `vulcanidris.jpg`, `borgmeier-kempf.jpg`, `tipos-formigas.jpg`, `vespas.jpg`, `abelhas.jpg`, `parasitoides.jpg`.
 
 As legendas das fotos do alto ficam em `fotos:`, no mesmo arquivo.
 
@@ -775,6 +777,7 @@ Os topics de financiamento viram etiquetas na lista de repositórios do site: cl
 13. **Listas (dez/2026):** as tabelas de Financiamento e de "Na mídia" viraram listas de texto.
 14. **Uma página por item do menu (dez/2026):** a página única foi dividida; cada tópico do menu tem a sua página, sem páginas subsequentes.
 15. **Coleção (dez/2026):** números, destaques do acervo e gráficos no lugar do painel do Power BI.
+16. **Página inicial (dez/2026):** ganhou os números e destaques da coleção e as últimas notícias.
 
 ---
 

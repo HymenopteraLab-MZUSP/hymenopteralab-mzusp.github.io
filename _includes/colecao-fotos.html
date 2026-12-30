@@ -1,0 +1,12 @@
+{%- comment -%} Fotos do alto da página Coleção. Dados: _data/colecao.yaml. {%- endcomment -%}
+{%- assign cd_en = false -%}{%- if page.lang == "en" -%}{%- assign cd_en = true -%}{%- endif -%}
+{%- assign cd = site.data.colecao -%}
+{%- capture cd_fotos -%}
+{%- for f in cd.fotos -%}
+{%- assign img = f.arquivo | file_exists -%}
+{%- if img -%}{%- if cd_en -%}{%- assign leg = f.legenda_en -%}{%- else -%}{%- assign leg = f.legenda -%}{%- endif -%}
+<figure><img src="{{ img | relative_url }}" alt="{{ leg | xml_escape }}"><figcaption>{{ leg }}</figcaption></figure>
+{%- endif -%}
+{%- endfor -%}
+{%- endcapture -%}
+{%- if cd_fotos != "" -%}<div class="col-fotos">{{ cd_fotos }}</div>{%- endif %}

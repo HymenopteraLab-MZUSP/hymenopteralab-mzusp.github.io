@@ -1,0 +1,27 @@
+{%- comment -%} Gráficos da página Coleção. Dados: _data/colecao.yaml. {%- endcomment -%}
+{%- assign cd_en = false -%}{%- if page.lang == "en" -%}{%- assign cd_en = true -%}{%- endif -%}
+{%- assign cd = site.data.colecao -%}
+<h2>{% if cd_en %}The collection in numbers{% else %}A coleção em números{% endif %}</h2>
+<div class="col-graficos">
+<div>
+<h3>{% if cd_en %}Type specimens by group{% else %}Exemplares-tipo por grupo{% endif %}</h3>
+{% include colecao-barras.html itens=cd.graficos.tipos en=cd_en %}
+<p class="col-nota">{% if cd_en %}Source: published type catalogs, listed below.{% else %}Fonte: catálogos de tipos publicados, listados abaixo.{% endif %}</p>
+</div>
+<div>
+<h3>{% if cd_en %}Digitized records: most numerous families{% else %}Registros digitalizados: famílias mais numerosas{% endif %}</h3>
+{% include colecao-barras.html itens=cd.graficos.familias en=cd_en %}
+<p class="col-nota">{% if cd_en %}The ~149,000 records cover only part of the holdings.{% else %}Os ~149 mil registros cobrem só parte do acervo.{% endif %}</p>
+</div>
+</div>
+<h3>{% if cd_en %}Digitized records by decade of collection{% else %}Registros digitalizados por década de coleta{% endif %}</h3>
+{%- assign cd_max = 0 -%}{%- for d in cd.graficos.decadas -%}{%- if d.n > cd_max -%}{%- assign cd_max = d.n -%}{%- endif -%}{%- endfor %}
+<div class="col-decadas" role="list">
+{%- for d in cd.graficos.decadas -%}
+{%- assign pct = d.n | times: 100.0 | divided_by: cd_max | round: 2 -%}
+{%- if cd_en -%}{%- assign ano = d.ano_en | default: d.ano -%}{%- assign mil = "k" -%}{%- else -%}{%- assign ano = d.ano -%}{%- assign mil = " mil" -%}{%- endif -%}
+{%- assign k = d.n | divided_by: 1000.0 | round -%}
+<div class="col-decada" role="listitem" data-tooltip="{{ ano }}: {{ d.n }}" aria-label="{{ ano }}: {{ d.n }}" tabindex="0"><span class="col-dec-n">{% if d.n >= 10000 %}{{ k }}{{ mil }}{% endif %}</span><span class="col-dec-barra" style="height: {{ pct | times: 1.8 | round: 1 }}px"></span><span class="col-dec-ano">{{ ano }}</span></div>
+{%- endfor -%}
+</div>
+<p class="col-nota">{% if cd_en %}Records with a collection date (about 129,000).{% else %}Registros com data de coleta (cerca de 129 mil).{% endif %}</p>

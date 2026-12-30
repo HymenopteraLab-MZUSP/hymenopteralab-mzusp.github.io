@@ -7,7 +7,9 @@ translation: /en/collection/
 
 A Coleção de Hymenoptera do MZUSP reúne vespas, abelhas e formigas, incluindo material-tipo de muitas espécies.
 
-{% include colecao-destaques.html %}
+{% include colecao-fotos.html %}
+
+{% include colecao-graficos.html %}
 
 **Dados.** Os registros são publicados em bases de dados abertas, onde podem ser consultados, baixados e citados.
 

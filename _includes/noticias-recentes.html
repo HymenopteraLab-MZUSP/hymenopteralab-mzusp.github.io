@@ -1,0 +1,8 @@
+{%- comment -%} Títulos das notícias mais recentes, com data e link para a página de notícias. Parâmetro: limit (padrão 3). {%- endcomment -%}
+{%- assign nr_limit = include.limit | default: 3 -%}
+{%- if page.lang == "en" -%}{%- assign nr_url = "/en/news/" -%}{%- assign nr_fmt = "%d %b %Y" -%}{%- else -%}{%- assign nr_url = "/blog/" -%}{%- assign nr_fmt = "%d/%m/%Y" -%}{%- endif -%}
+<ul class="noticias-recentes">
+{%- for post in site.posts limit: nr_limit -%}
+<li><span>{{ post.date | date: nr_fmt }}</span> <a href="{{ nr_url | relative_url }}">{{ post.title }}</a></li>
+{%- endfor -%}
+</ul>

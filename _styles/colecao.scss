@@ -1,7 +1,7 @@
 ---
 ---
 
-/* página Coleção: fotos, números, cartões e gráficos */
+/* página inicial (números, cartões, notícias recentes) e página Coleção (fotos, gráficos) */
 
 [data-dark="false"] { --dado: #a8690f; }
 [data-dark="true"] { --dado: #f9cb6b; }
@@ -32,6 +32,9 @@
 .col-dec-barra { width: 70%; max-width: 44px; min-height: 2px; background: var(--dado); border-radius: 4px 4px 0 0; }
 .col-dec-ano { width: 100%; border-top: 1px solid var(--gray); padding-top: 6px; font-size: 0.8em; line-height: 1.2; min-height: 3.6em; color: var(--gray); text-align: center; }
 .col-nota { font-size: 0.85em; color: var(--gray); line-height: 1.5; text-align: left; margin: 6px 0 24px; }
+.noticias-recentes { list-style: none; padding: 0; }
+.noticias-recentes li { margin-bottom: 8px; line-height: 1.6; text-align: left; }
+.noticias-recentes span { color: var(--gray); font-size: 0.9em; margin-right: 10px; }
 
 @media (max-width: 600px) {
   .col-fotos { grid-template-columns: 1fr; }

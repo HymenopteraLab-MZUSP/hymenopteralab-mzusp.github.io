@@ -2,6 +2,8 @@
 # A ordem aqui é a ordem no menu.
 
 pt-BR:
+- url: /
+  label: Início
 - url: /research/
   label: Pesquisa
 - url: /expedicoes/
@@ -20,6 +22,8 @@ pt-BR:
   label: Contato
 
 en:
+- url: /en/
+  label: Home
 - url: /en/research/
   label: Research
 - url: /en/expeditions/

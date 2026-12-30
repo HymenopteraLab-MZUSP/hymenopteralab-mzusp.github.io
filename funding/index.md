@@ -24,6 +24,7 @@ Os protocolos, códigos e dados ligados ao projeto Jovem Pesquisador estão em [
 - **Samara Santos**: Revisão taxonômica de *Alfaria* com métodos integrativos<br>FAPESP — Mestrado · Processo [2023/07490-5](https://bv.fapesp.br/pt/bolsas/222449/)
 - **Samara Santos**: Revisão taxonômica de *Alfaria* com métodos integrativos<br>FAPESP — Estágio de Pesquisa no Exterior (BEPE) · Processo [2025/03289-9](https://bv.fapesp.br/pt/bolsas/229250/)
 - **Henrique Pereira Moleiro**: Estudo taxonômico e filogenômico das espécies de *Leurus* (Ichneumonidae) do Brasil<br>CAPES — Mestrado (Demanda Social)
+- **Gabriela Chagas Silva**: Projeto de mestrado sobre *Megalomyrmex foreli*<br>CAPES — Mestrado
 - **Gustavo de Oliveira Cordeiro do Rosario**: Padrões espaciais de diversidade de formigas da Mata Atlântica<br>FAPESP — Iniciação científica · Processo [2025/15676-7](https://bv.fapesp.br/pt/bolsas/231169/)
 - **Enzo Bodani**: Inventário da mirmecofauna do Bioparque de Serra Negra, São Paulo<br>USP — Programa Unificado de Bolsas (PUB)
 - **Samyra Paixão**: Do espécime à tela: digitalização e acesso online à coleção-tipo de formigas do MZUSP<br>USP — Programa Unificado de Bolsas (PUB)

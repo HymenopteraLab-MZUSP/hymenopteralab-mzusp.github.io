@@ -11,6 +11,8 @@ bio_en: MSc student, with a project on *Megalomyrmex foreli*. Previously a techn
 
 **Projeto:** mestrado sobre *Megalomyrmex foreli*.
 
+**Bolsa:** mestrado CAPES.
+
 **Bolsa anterior:** Treinamento Técnico FAPESP (digitalização e tombamento do acervo de formigas do MZUSP), vinculada ao projeto Jovem Pesquisador, processo [2025/01154-9](https://bv.fapesp.br/pt/bolsas/225283/).
 
 ---
@@ -18,6 +20,8 @@ bio_en: MSc student, with a project on *Megalomyrmex foreli*. Previously a techn
 <div lang="en" markdown="1">
 
 **Project:** MSc on *Megalomyrmex foreli*.
+
+**Fellowship:** CAPES MSc fellowship.
 
 **Previous fellowship:** FAPESP Technical Training fellowship (digitization and cataloguing of the MZUSP ant collection), linked to the Young Investigator project, grant [2025/01154-9](https://bv.fapesp.br/en/bolsas/225283/).
 

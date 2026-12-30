@@ -25,6 +25,7 @@ Protocols, code and data linked to the Young Investigator grant are listed under
 - **Samara Santos**: Taxonomic revision of *Alfaria* using integrative methods<br>FAPESP — MSc · Grant [2023/07490-5](https://bv.fapesp.br/en/bolsas/222449/)
 - **Samara Santos**: Taxonomic revision of *Alfaria* using integrative methods<br>FAPESP — Research Internship Abroad (BEPE) · Grant [2025/03289-9](https://bv.fapesp.br/en/bolsas/229250/)
 - **Henrique Pereira Moleiro**: Taxonomic and phylogenomic study of the Brazilian species of *Leurus* (Ichneumonidae)<br>CAPES — MSc (Social Demand)
+- **Gabriela Chagas Silva**: MSc project on *Megalomyrmex foreli*<br>CAPES — MSc
 - **Gustavo de Oliveira Cordeiro do Rosario**: Spatial patterns of ant diversity in the Atlantic Forest<br>FAPESP — Undergraduate research · Grant [2025/15676-7](https://bv.fapesp.br/en/bolsas/231169/)
 - **Enzo Bodani**: Ant fauna inventory of the Serra Negra Bioparque, São Paulo<br>USP — Unified Scholarship Program (PUB)
 - **Samyra Paixão**: From specimen to screen: digitization and online access to the MZUSP ant type collection<br>USP — Unified Scholarship Program (PUB)

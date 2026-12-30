@@ -25,6 +25,7 @@
 
 .bloco p {
   margin: 0;
+  text-align: left;
 }
 
 .contato-cols {
@@ -70,6 +71,11 @@ nav > a.active {
   line-height: 1.4;
   color: var(--gray);
   font-style: normal;
+}
+
+/* "Como trabalhamos", na página Pesquisa: duas colunas */
+.blocos-valores {
+  grid-template-columns: repeat(auto-fill, minmax(min(420px, 100%), 1fr));
 }
 
 /*# sourceMappingURL=paginas.css.map */

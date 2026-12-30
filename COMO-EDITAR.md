@@ -799,7 +799,7 @@ Os topics de financiamento viram etiquetas na lista de repositórios do site: cl
   - imagens das notícias (`images/noticias/`);
   - fotos de capa das expedições (`capa.jpg`);
   - fotos da coleção (`images/colecao/`, nomes na seção 9).
-- **Expedições:** períodos e resumos de Chapada Diamantina, Lagoa do Cassó e Bioparque Serra Negra em `_data/expedicoes.yaml`.
+- **Expedições:** resumos de Chapada Diamantina, Bioparque Serra Negra, Lagoa do Cassó e Flona Caxiuanã em `_data/expedicoes.yaml`.
 - **Coleção:** links do conjunto de dados no GBIF, SiBBr e speciesLink em `_data/colecao.yaml`.
 - **Produtos:** os dois registros sem título do Web of Science (`wosuid:...`), a serem escondidos em `_data/sources.yaml` ou corrigidos no ORCID.
 - **Equipe:**

@@ -78,4 +78,41 @@ nav > a.active {
   grid-template-columns: repeat(auto-fill, minmax(min(420px, 100%), 1fr));
 }
 
+/* artigos em destaque, na página Publicações */
+.bloco-numero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 210px;
+  margin: 0 0 14px;
+  border-radius: 6px;
+  background: var(--background-alt);
+  text-align: center;
+  line-height: 1.2;
+}
+
+.bloco-numero strong {
+  font-family: var(--heading);
+  font-size: 4rem;
+}
+
+.bloco-numero span {
+  font-size: 1.1rem;
+}
+
+.bloco .bloco-fonte {
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+.bloco ul {
+  margin: 8px 0 0;
+  padding-left: 20px;
+}
+
+.bloco li {
+  text-align: left;
+}
+
 /*# sourceMappingURL=paginas.css.map */

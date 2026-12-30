@@ -14,12 +14,12 @@
 {%- endif -%}
 <div class="member-card">
 {%- unless include.compact %}
-<a class="member-card-photo" href="{{ m.url | relative_url }}" aria-label="{{ m.name }}">
+<span class="member-card-photo">
 <img src="{{ m.image | relative_url | uri_escape }}" alt="{{ m.name }}" loading="lazy" {% include fallback.html %}>
-</a>
+</span>
 {%- endunless %}
 <div class="member-card-text">
-<a class="member-card-name" href="{{ m.url | relative_url }}">{{ m.name }}</a>
+<span class="member-card-name">{{ m.name }}</span>
 <span class="member-card-role">{{ m_role }}</span>
 {%- if m_bio %}
 <div class="member-card-bio">{{ m_bio | markdownify }}</div>

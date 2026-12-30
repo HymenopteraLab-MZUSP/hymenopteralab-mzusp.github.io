@@ -1,0 +1,32 @@
+{%- comment -%}
+  Notícias (arquivos em _posts/), da mais recente para a mais antiga, com o texto completo.
+  Parâmetro opcional: limit (quantas mostrar; padrão: todas).
+{%- endcomment -%}
+{%- assign nl_lang = page.lang | default: site.lang -%}
+{%- assign nl_posts = site.posts -%}
+{%- if include.limit -%}{%- assign nl_posts = site.posts | slice: 0, include.limit -%}{%- endif -%}
+<div class="noticias">
+{%- for post in nl_posts %}
+<article class="noticia">
+{%- assign nl_img = post.image | file_exists -%}
+{%- if nl_img %}
+<img class="noticia-img" src="{{ nl_img | relative_url | uri_escape }}" alt="" loading="lazy">
+{%- endif %}
+<div class="noticia-text">
+<p class="noticia-data">{% if nl_lang == "en" %}{{ post.date | date: "%d %b %Y" }}{% else %}{{ post.date | date: "%d/%m/%Y" }}{% endif %}</p>
+<h3 class="noticia-titulo">{{ post.title }}</h3>
+{{ post.content }}
+</div>
+</article>
+{%- endfor %}
+</div>
+<style>
+.noticias { display: flex; flex-direction: column; gap: 24px; margin: 20px 0; }
+.noticia { display: flex; gap: 20px; align-items: flex-start; padding-bottom: 20px; border-bottom: 1px solid var(--light-gray, #ddd); }
+.noticia-img { width: 200px; max-width: 35%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--rounded, 6px); flex: 0 0 auto; }
+.noticia-text { min-width: 0; }
+.noticia-data { margin: 0; color: var(--gray); font-size: 0.9em; }
+.noticia-titulo { margin: 4px 0 8px; }
+.noticia-text p { margin: 8px 0; }
+@media (max-width: 600px) { .noticia { flex-direction: column; } .noticia-img { width: 100%; max-width: 100%; } }
+</style>

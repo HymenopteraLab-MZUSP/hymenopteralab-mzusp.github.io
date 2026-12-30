@@ -18,15 +18,15 @@
 {%- assign heading_count = heading_count | plus: rm.size -%}
 {%- endfor -%}
 {%- if heading_count > 0 %}
-<h2 id="egressos">{{ section_title }}</h2>
+<h3 id="egressos">{{ section_title }}</h3>
 {% endif -%}
 {%- else -%}
 {%- assign section_members = site.members | where: "role", section.role -%}
 {%- if section_members.size > 0 -%}
 {%- if section.sub %}
-<h3 id="{{ section.role }}">{{ section_title }}</h3>
+<h4 id="{{ section.role }}">{{ section_title }}</h4>
 {%- else %}
-<h2 id="{{ section.role }}">{{ section_title }}</h2>
+<h3 id="{{ section.role }}">{{ section_title }}</h3>
 {%- endif %}
 {%- if section.list %}
 <ul class="member-list">

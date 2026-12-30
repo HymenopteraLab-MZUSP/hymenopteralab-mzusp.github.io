@@ -13,9 +13,6 @@
   {% if dark == true or dark == false %}
     data-dark="{{ dark }}"
   {% endif %}
-  {% if page.url == "/" %}
-    data-big
-  {% endif %}
 >
   <a href="{{ t.home_url | relative_url }}" class="home">
     {% if logo %}
@@ -44,20 +41,8 @@
   <nav>
     {% assign current_lang = lang %}
     {% assign translation = page.translation %}
-    {% assign nav_pages = site.pages
-      | where_exp: "item", "item.nav"
-      | sort: "nav.order"
-    %}
-    {% for item in nav_pages %}
-      {% assign item_lang = item.lang | default: site.lang %}
-      {% if item_lang == current_lang %}
-        <a
-          href="{{ item.dir | relative_url | uri_escape }}"
-          data-tooltip="{{ item.nav.tooltip | xml_escape }}"
-        >
-          {{ item.title }}
-        </a>
-      {% endif %}
+    {% for item in site.data.menu[current_lang] %}
+      <a href="{{ t.home_url | relative_url }}#{{ item.id }}">{{ item.label }}</a>
     {% endfor %}
     {% if translation %}
       <a

@@ -34,12 +34,11 @@ defaults:
       layout: post
 
 collections:
-  # generate page for each member
+  # site em página única: membros e notícias aparecem só na página inicial, sem páginas próprias
   members:
-    output: true
-  # generate page for each post
+    output: false
   posts:
-    output: true
+    output: false
 
 # jekyll plugins
 plugins:

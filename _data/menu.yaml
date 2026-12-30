@@ -1,0 +1,37 @@
+# Itens do menu do topo. "id" é a âncora da seção na página (ex.: ## Pesquisa {#pesquisa}).
+# A ordem aqui é a ordem no menu.
+
+pt-BR:
+- id: pesquisa
+  label: Pesquisa
+- id: expedicoes
+  label: Expedições
+- id: colecao
+  label: Coleção
+- id: financiamento
+  label: Financiamento
+- id: equipe
+  label: Equipe
+- id: publicacoes
+  label: Publicações
+- id: noticias
+  label: Notícias
+- id: contato
+  label: Contato
+en:
+- id: research
+  label: Research
+- id: expeditions
+  label: Expeditions
+- id: collection
+  label: Collection
+- id: funding
+  label: Funding
+- id: team
+  label: Team
+- id: publications
+  label: Publications
+- id: news
+  label: News
+- id: contact
+  label: Contact

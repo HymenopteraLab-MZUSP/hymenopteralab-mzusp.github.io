@@ -1,0 +1,123 @@
+# Matérias sobre o laboratório na imprensa (seção Notícias → Na mídia, nas versões PT e EN).
+# Acrescente as novas no topo, da mais recente para a mais antiga.
+
+- data: 08/09/2026
+  veiculo: Agência FAPESP
+  pais: Brasil
+  pais_en: Brazil
+  titulo: 'Insetos de dia, anfíbios à noite: a rotina de uma expedição científica no alto da Amazônia'
+  link: https://agencia.fapesp.br/insetos-de-dia-anfibios-a-noite-a-rotina-de-uma-expedicao-cientifica-no-alto-da-amazonia/59137
+- data: 31/08/2026
+  veiculo: Agência FAPESP
+  pais: Brasil
+  pais_en: Brazil
+  titulo: 'No topo dos tepuis: expedição científica inicia coletas na Serra do Aracá'
+  link: https://agencia.fapesp.br/no-topo-dos-tepuis-expedicao-cientifica-inicia-coletas-na-serra-do-araca/59079
+- data: 28/04/2026
+  veiculo: Myrmecological News Blog
+  pais: Áustria
+  pais_en: Austria
+  titulo: '''Hell Ant'' fossil unearthed in museum collection becomes the oldest known ant specimen'
+  link: https://blog.myrmecologicalnews.org/2026/04/28/hell-ant-fossil-unearthed-in-museum-collection-becomes-the-oldest-known-ant-specimen/
+- data: jul/2025
+  veiculo: Revista Pesquisa FAPESP
+  pais: Brasil
+  pais_en: Brazil
+  titulo: Formiga-infernal que existiu no Nordeste brasileiro é a mais antiga do mundo
+  link: https://revistapesquisa.fapesp.br/formiga-infernal-que-existiu-no-nordeste-brasileiro-e-a-mais-antiga-do-mundo/
+- data: 24/04/2025
+  veiculo: Science (AAAS)
+  pais: EUA
+  pais_en: USA
+  titulo: Oldest ant fossil ever found reveals history of 'hell ants'
+  link: https://www.science.org/content/article/oldest-ant-fossil-ever-found-reveals-history-hell-ants
+- data: 24/04/2025
+  veiculo: National Geographic
+  pais: EUA
+  pais_en: USA
+  titulo: Researchers find oldest ant known to science—113-million-year-old 'hell ant' with scythe jaws
+  link: https://www.nationalgeographic.com/animals/article/oldest-hell-ant-fossil-discovery
+- data: 24/04/2025
+  veiculo: The Washington Post
+  pais: EUA
+  pais_en: USA
+  titulo: '''Hell ant'' that impaled prey discovered in 113-million-year-old fossil'
+  link: https://www.washingtonpost.com/science/2025/04/24/hell-ant-fossil-brazil/
+- data: 24/04/2025
+  veiculo: CNN
+  pais: EUA
+  pais_en: USA
+  titulo: '''Extraordinary'' fossil reveals the oldest ant species known to science'
+  link: https://edition.cnn.com/2025/04/24/science/fossil-oldest-known-ant/index.html
+- data: 24/04/2025
+  veiculo: CNN Brasil
+  pais: Brasil
+  pais_en: Brazil
+  titulo: Fóssil esquecido em coleção no Brasil revela formiga mais antiga conhecida
+  link: https://www.cnnbrasil.com.br/tecnologia/fossil-esquecido-em-colecao-no-brasil-revela-formiga-mais-antiga-conhecida/
+- data: 24/04/2025
+  veiculo: Veja
+  pais: Brasil
+  pais_en: Brazil
+  titulo: Fóssil de formiga mais antigo do mundo é descoberto no Ceará
+  link: https://veja.abril.com.br/ciencia/fossil-de-formiga-mais-antigo-do-mundo-e-descoberto-no-ceara/
+- data: 24/04/2025
+  veiculo: BBC Wildlife (Discover Wildlife)
+  pais: Reino Unido
+  pais_en: United Kingdom
+  titulo: This fossilised 'hell ant' found in a Brazilian museum has been hiding a mighty secret
+  link: https://www.discoverwildlife.com/animal-facts/insects-invertebrates/oldest-ant-brazil
+- data: 24/04/2025
+  veiculo: Discover Magazine
+  pais: EUA
+  pais_en: USA
+  titulo: 113-Million-Year-Old Hell Ant Fossil Breaks Age Record for Such Insects
+  link: https://www.discovermagazine.com/the-sciences/113-million-year-old-hell-ant-fossil-breaks-age-record-for-such-insects
+- data: 24/04/2025
+  veiculo: EurekAlert! (Cell Press)
+  pais: EUA
+  pais_en: USA
+  titulo: The oldest ant ever discovered found fossilized in Brazil
+  link: https://www.eurekalert.org/news-releases/1080901
+- data: 24/04/2025
+  veiculo: Yahoo News
+  pais: EUA
+  pais_en: USA
+  titulo: 113 Million-Year-Old 'Hell Ant' Discovery Is Oldest Ever Found
+  link: https://www.yahoo.com/news/113-million-old-hell-ant-150056177.html
+- data: 24/04/2025
+  veiculo: Sci.News
+  pais: EUA
+  pais_en: USA
+  titulo: 113-Million-Year-Old Hell Ant Fossil Found in Brazil
+  link: https://www.sci.news/paleontology/vulcanidris-cratensis-13856.html
+- data: 24/04/2025
+  veiculo: El País
+  pais: Argentina
+  pais_en: Argentina
+  titulo: Un nuevo registro fósil demuestra que las hormigas conquistaron la Tierra hace 113 millones de años
+  link: https://elpais.com/ciencia/2025-04-24/un-nuevo-registro-fosil-demuestra-que-las-hormigas-conquistaron-la-tierra-hace-113-millones-de-anos.html
+- data: 24/04/2025
+  veiculo: La República
+  pais: Espanha
+  pais_en: Spain
+  titulo: Descubren la hormiga más antigua conocida, que vivió hace 113 millones de años entre los dinosaurios
+  link: https://larepublica.es/2025/04/24/descubren-la-hormiga-mas-antigua-conocida-que-vivio-hace-113-millones-de-anos-entre-los-dinosaurios/
+- data: 24/04/2025
+  veiculo: El Debate
+  pais: Espanha
+  pais_en: Spain
+  titulo: 'Hallan el fósil de una de las hormigas más peligrosas en la antigüedad: «Mostraba comportamientos de caza únicos»'
+  link: https://www.eldebate.com/ciencia/20250424/hallan-fosil-hormigas-mas-peligrosas-antiguedad-mostraba-comportamientos-caza-unicos_291023.html
+- data: 24/04/2025
+  veiculo: bTV Novinite
+  pais: Bulgária
+  pais_en: Bulgaria
+  titulo: '„Живяла сред динозаврите“: Учени откриха най-стария вид мравка на 113 милиона години'
+  link: https://btvnovinite.bg/svetut/zhivjala-sred-dinozavrite-ucheni-otkriha-naj-starija-vid-mravka-na-113-miliona-godini.html
+- data: 24/04/2025
+  veiculo: News&Blog
+  pais: Ucrânia
+  pais_en: Ukraine
+  titulo: Вчені знайшли найдавнішого «пекельного мурашку» віком 113 мільйонів років
+  link: https://news.blog.net.ua/2025/04/vcheni-znayshly-naydavnishoho-pekelnoho-murashku-vikom-113-milyoniv-rokiv/

@@ -11,9 +11,9 @@ Este manual reúne tudo o que foi montado no GitHub do laboratório e explica, p
 1. [O que existe hoje](#1-o-que-existe-hoje)
 2. [Como editar no GitHub (o básico)](#2-como-editar-no-github-o-básico)
 3. [O cabeçalho dos arquivos (front matter) e os erros mais comuns](#3-o-cabeçalho-dos-arquivos-front-matter-e-os-erros-mais-comuns)
-4. [Mapa do site: qual arquivo edita cada página](#4-mapa-do-site-qual-arquivo-edita-cada-página)
+4. [Mapa do site: qual arquivo edita cada seção](#4-mapa-do-site-qual-arquivo-edita-cada-seção)
 5. [Identidade visual: título, logo, ícone, imagem do topo, cores, fontes, menu, rodapé](#5-identidade-visual)
-6. [Página inicial](#6-página-inicial)
+6. [Apresentação](#6-apresentação)
 7. [Pesquisa (linhas de pesquisa)](#7-pesquisa)
 8. [Expedições de campo](#8-expedições-de-campo)
 9. [Coleção (painel do Power BI e dados)](#9-coleção)
@@ -42,7 +42,9 @@ Este manual reúne tudo o que foi montado no GitHub do laboratório e explica, p
 | POPs da coleção | `pops-hymenoptera-mzusp` | Os 20 procedimentos operacionais padrão da Coleção de Hymenoptera |
 | Site | `hymenopteralab-mzusp.github.io` | O site bilíngue (português e inglês) do laboratório |
 
-O site foi feito com o modelo [Lab Website Template](https://github.com/greenelab/lab-website-template) (Greene Lab), adaptado para o laboratório: textos em português e inglês, página de equipe por categorias, coleção, expedições, publicações automáticas pelo ORCID, cores e logo do laboratório.
+O site foi feito com o modelo [Lab Website Template](https://github.com/greenelab/lab-website-template) (Greene Lab), adaptado para o laboratório: textos em português e inglês, equipe por categorias, coleção, expedições, publicações automáticas pelo ORCID, cores e logo do laboratório.
+
+**Desde dezembro de 2026 o site é uma página única** em cada língua, como o site do [MASTO](https://masto-mzusp.github.io/): todo o conteúdo fica em `index.md` (português) e `en/index.md` (inglês), e o menu leva às seções da mesma página. Não há mais páginas separadas para pessoas, notícias ou expedições. Os endereços antigos (`/team/`, `/funding/`, `/expedicoes/...` etc.) continuam funcionando: redirecionam para a seção correspondente.
 
 ---
 
@@ -136,24 +138,27 @@ Trechos entre `{% ... %}` são comandos do site (botões, seções, galerias). C
 
 ---
 
-## 4. Mapa do site: qual arquivo edita cada página
+## 4. Mapa do site: qual arquivo edita cada seção
 
-| Página | Português | Inglês | Dados e imagens |
-| --- | --- | --- | --- |
-| Início | `index.md` | `en/index.md` | imagens dos destaques em `images/` |
-| Pesquisa | `research/index.md` | `en/research/index.md` | `images/pesquisa/` |
-| Expedições (dentro de Pesquisa) | `expedicoes/<nome>/index.md` | `en/expeditions/<nome>/index.md` | `images/expedicoes/<nome>/` |
-| Coleção | `colecao/index.md` | `en/collection/index.md` | `_data/colecao.yaml` |
-| Produtos | `projects/index.md` | `en/projects/index.md` | `_data/orcid.yaml`, `_data/sources.yaml`, `_data/projects.yaml` |
-| Equipe | `team/index.md` | `en/team/index.md` | `_members/`, `_data/team_sections.yaml`, `_data/types.yaml`, `_data/group_photos.yaml`, `images/equipe/`, `images/grupo/` |
-| Página de cada pessoa | `_members/<nome>.md` (as duas línguas no mesmo arquivo) | | `images/equipe/` |
-| Financiamento | `funding/index.md` | `en/funding/index.md` | |
-| Notícias | `blog/index.md` | `en/news/index.md` | `_posts/`, `images/noticias/` |
-| Cada notícia | `_posts/AAAA-MM-DD-nome.md` | | `images/noticias/` |
-| Contato | `contact/index.md` | `en/contact/index.md` | |
-| Menu, subtítulo, botões fixos | `_data/strings.yaml` | (mesmo arquivo) | |
-| Título, descrição, links do rodapé | `_config.yaml` | | |
-| Cores e fontes | `_styles/-theme.scss` | | |
+Todas as seções estão em `index.md` (português) e `en/index.md` (inglês), nesta ordem. Cada título de seção tem uma âncora, como `## Equipe {#equipe}`, usada pelo menu. Não mude o que está entre `{# }`.
+
+| Seção (âncora PT / EN) | Texto | Dados e imagens |
+| --- | --- | --- |
+| Apresentação (`#inicio` / `#home`) | `index.md`, `en/index.md` | |
+| Pesquisa (`#pesquisa` / `#research`) | idem, blocos `<div class="bloco">` | |
+| Expedições (`#expedicoes` / `#expeditions`) | idem (introdução) | `_data/expedicoes.yaml`, `images/expedicoes/<nome>/` |
+| Coleção (`#colecao` / `#collection`) | idem | `_data/colecao.yaml` |
+| Financiamento (`#financiamento` / `#funding`) | idem (três tabelas) | |
+| Equipe (`#equipe` / `#team`) | idem (introdução e convite) | `_members/`, `_data/team_sections.yaml`, `_data/types.yaml`, `_data/group_photos.yaml`, `images/equipe/`, `images/grupo/` |
+| Publicações e produtos (`#publicacoes`, `#produtos` / `#publications`, `#outputs`) | idem | `_data/orcid.yaml`, `_data/sources.yaml` |
+| Notícias e Na mídia (`#noticias`, `#na-midia` / `#news`, `#in-the-media`) | idem | `_posts/`, `images/noticias/`, `_data/midia.yaml` |
+| Contato (`#contato` / `#contact`) | idem | |
+| Menu | `_data/menu.yaml` | |
+| Subtítulo, botões fixos | `_data/strings.yaml` | |
+| Título, descrição, links do rodapé | `_config.yaml` | |
+| Cores e fontes | `_styles/-theme.scss` | |
+
+As pastas antigas (`research/`, `projects/`, `team/`, `funding/`, `colecao/`, `blog/`, `contact/`, `expedicoes/` e as de `en/`) só guardam redirecionamentos de três linhas (`redirect_to:`). Não acrescente conteúdo nelas.
 
 Arquivos que **não** devem ser editados à mão: `_data/citations.yaml` (gerado pelo ORCID), a pasta `_cite/`, a pasta `.github/workflows/` e os arquivos `Gemfile`/`Gemfile.lock`.
 
@@ -232,19 +237,12 @@ Em `_styles/-theme.scss`, no bloco `:root`:
 
 ### 5.7 Menu
 
-- Cada página do menu tem, no cabeçalho:
-
-```yaml
-nav:
-  order: 4
-  tooltip: Projetos e bolsas
-```
-
-- `order` define a posição (números menores à esquerda; aceita decimais, como a Coleção, com `1.5`). `tooltip` é o texto que aparece ao passar o mouse.
-- O nome no menu é o `title:` da página.
-- Para tirar uma página do menu sem apagá-la, apague o bloco `nav:` dela.
-- Ordem atual: Pesquisa (1), Coleção (1.5), Produtos (2), Equipe (3), Financiamento (4), Notícias (5), Contato (6).
-- A versão em inglês tem o seu próprio `nav:` em cada página de `en/`.
+- O menu fica em `_data/menu.yaml`, com uma lista para `pt-BR:` e outra para `en:`. Cada item tem:
+  - `id:` a âncora da seção (o que está em `{#...}` no título da seção);
+  - `label:` o texto que aparece no menu.
+- A ordem do arquivo é a ordem do menu.
+- Para tirar um item do menu, apague as duas linhas dele (a seção continua na página).
+- Para uma seção nova no menu, crie o título com âncora em `index.md` (por exemplo `## Eventos {#eventos}`) e acrescente o item em `_data/menu.yaml`. Faça o mesmo na versão em inglês.
 
 ### 5.8 Botão de idioma
 
@@ -264,117 +262,65 @@ Quando alguém compartilha o link do site (WhatsApp, redes sociais), aparece a i
 
 ---
 
-## 6. Página inicial
+## 6. Apresentação
 
-Arquivos: `index.md` e `en/index.md`.
-
-- O primeiro parágrafo é o texto de apresentação.
-- Os botões do começo usam `{% include button.html ... %}`. Para mudar texto ou destino, altere `text="..."` e `link="..."`.
-- Os três destaques (Pesquisa, Produtos, Equipe) usam `{% include feature.html ... %}`:
-  - `image=` imagem do destaque (hoje, `images/photo.jpg`, a imagem de exemplo do modelo; troque por fotos do laboratório, enviando-as para `images/` e mudando o nome aqui);
-  - `title=` título;
-  - `flip=true` coloca a imagem do outro lado;
-  - o texto fica no bloco `{% capture text %} ... {% endcapture %}` logo acima.
+O primeiro parágrafo de `index.md` e de `en/index.md`, logo abaixo do título, é o texto de apresentação do laboratório.
 
 ---
 
 ## 7. Pesquisa
 
-Arquivos: `research/index.md` e `en/research/index.md`.
+Seção `## Pesquisa {#pesquisa}` de `index.md` (e `## Research {#research}` de `en/index.md`). Cada linha de pesquisa é uma caixa só de texto:
 
-Cada linha de pesquisa é uma caixa com imagem e texto:
+```markdown
+<div class="bloco" markdown="1">
+### Título da linha de pesquisa
 
-```liquid
-{% capture text %}
-
-Texto da linha de pesquisa, em Markdown.
-
-{% endcapture %}
-
-<div class="linha-pesquisa">
-{%
-  include feature.html
-  image="images/pesquisa/formigas-mata-atlantica.jpg"
-  title="Filogenômica e biogeografia de formigas da Mata Atlântica"
-  text=text
-%}
+Uma ou duas frases sobre a linha.
 </div>
 ```
 
-- **Imagens:** envie para `images/pesquisa/` com exatamente estes nomes, ou mude o `image=`:
-  - `formigas-mata-atlantica.jpg`
-  - `filogenomica-hymenoptera.jpg`
-  - `taxonomia-formigas.jpg`
-  - `museomica.jpg`
-  - `colecao-hymenoptera.jpg`
-- Enquanto a imagem não existe, aparece um desenho neutro no lugar.
-- **Nova linha:** copie um bloco inteiro (do `{% capture text %}` até o `</div>`), cole abaixo e altere. Para alternar o lado da imagem, acrescente `flip=true` em uma linha dentro do `include`.
+- **Nova linha:** copie um bloco inteiro (do `<div` ao `</div>`) e cole antes do `</div>` final do grupo.
 - **Remover:** apague o bloco inteiro.
-- No fim da página fica a seção de expedições (ver a [seção 8](#8-expedições-de-campo)).
+- As caixas se ajustam sozinhas em colunas (uma coluna no celular).
 
 ---
 
 ## 8. Expedições de campo
 
-As expedições aparecem no fim da página Pesquisa, em cartões (foto de capa, local, período, resumo). Cada cartão abre a página da expedição, com texto, galeria de fotos, mapa e link para a notícia relacionada. Expedições com data aparecem primeiro, da mais recente para a mais antiga.
+As expedições aparecem em cartões na seção Expedições: foto de capa, título, local, período e resumo. Os cartões não abrem outra página. As mais recentes aparecem primeiro.
 
-Expedições atuais:
+### Dados: `_data/expedicoes.yaml`
 
-| Expedição | Pasta das fotos | Páginas |
-| --- | --- | --- |
-| Tulu-Tuloi II (Serra do Aracá, AM, ago/2026) | `images/expedicoes/tulu-tuloi-ii/` | `expedicoes/tulu-tuloi-ii/index.md`, `en/expeditions/tulu-tuloi-ii/index.md` |
-| Chapada Diamantina | `images/expedicoes/chapada-diamantina/` | `expedicoes/chapada-diamantina/index.md`, `en/expeditions/chapada-diamantina/index.md` |
-| Lagoa do Cassó (MA) | `images/expedicoes/lagoa-do-casso/` | `expedicoes/lagoa-do-casso/index.md`, `en/expeditions/lagoa-do-casso/index.md` |
-| Bioparque Serra Negra | `images/expedicoes/bioparque-serra-negra/` | `expedicoes/bioparque-serra-negra/index.md`, `en/expeditions/bioparque-serra-negra/index.md` |
-
-### Fotos
-
-- Envie para a pasta da expedição, em `images/expedicoes/<nome>/`. **Todas as fotos da pasta entram sozinhas na galeria**, em ordem alfabética do nome do arquivo (use nomes como `01-acampamento.jpg`, `02-coleta.jpg` para controlar a ordem).
-- A foto chamada **`capa.jpg`** vira a capa do cartão. Sem ela, a capa é a primeira foto em ordem alfabética. Sem nenhuma foto, aparece uma imagem neutra e o aviso "Fotos em breve".
-- Formatos aceitos: `.jpg`, `.jpeg`, `.png`, `.webp`.
-- **Reduza as fotos antes de enviar**: cerca de 1600 px no lado maior e menos de 500 KB cada. Fotos direto da câmera deixam a página lenta. O GitHub recusa arquivos acima de 100 MB.
-- Clicar numa foto da galeria abre a foto ampliada, com a legenda.
-
-### Textos e dados
-
-O cabeçalho de cada página de expedição:
+Um bloco por expedição, com os textos nas duas línguas:
 
 ```yaml
----
-title: "Expedição à Chapada Diamantina"
-translation: en/expeditions/chapada-diamantina/
-expedicao: true
-fotos: chapada-diamantina   # nome da pasta em images/expedicoes/
-ano_mes: "2024-07"          # para ordenar, no formato AAAA-MM
-periodo: "julho de 2024"    # como aparece no site
-local: "Chapada Diamantina, Bahia"
-mapa: "Chapada Diamantina, Bahia"   # endereço para o mapa; "" = sem mapa
-resumo: "Uma frase que aparece no cartão."
-noticia: ""                 # notícia relacionada (ver abaixo)
-legendas:
-  01-acampamento.jpg: Acampamento no Vale do Pati
-  02-coleta.jpg: Coleta com guarda-chuva entomológico
----
+- fotos: chapada-diamantina         # nome da pasta em images/expedicoes/
+  ano_mes: "2024-07"                # para ordenar, no formato AAAA-MM
+  titulo: "Expedição à Chapada Diamantina"
+  titulo_en: "Chapada Diamantina Expedition"
+  local: "Chapada Diamantina, Bahia"
+  local_en: "Chapada Diamantina, Bahia, Brazil"
+  periodo: "julho de 2024"
+  periodo_en: "July 2024"
+  resumo: "Uma ou duas frases."
+  resumo_en: "One or two sentences."
 ```
 
-- O texto da página vai abaixo do cabeçalho, entre `{% include expedicao-topo.html %}` e `{% include expedicao-galeria.html %}`. Não apague essas duas linhas.
-- **Legendas** são opcionais: uma linha por foto, recuada com dois espaços, com o nome exato do arquivo.
-- **Notícia relacionada:** o nome do arquivo da notícia em `_posts/`, sem a data e sem `.md`. Exemplo: para `_posts/2026-08-24-expedicao-tulu-tuloi-ii.md`, use `noticia: "expedicao-tulu-tuloi-ii"`.
-- **Mapa:** use um endereço que o Google Maps reconheça. Confira colando o texto na busca do Google Maps.
-- A versão em inglês (`en/expeditions/<nome>/index.md`) tem o mesmo cabeçalho com `lang: en`, textos em inglês e `translation:` apontando para a página em português. As fotos são as mesmas (mesma pasta); as legendas em inglês vão no `legendas:` do arquivo em inglês.
+- **Nova expedição:** copie um bloco, cole e altere. A ordem no arquivo não importa: o site ordena por `ano_mes`.
+- Recuo de dois espaços nas linhas abaixo do `-`; textos com dois-pontos entre aspas.
 
-### Nova expedição
+### Foto de capa
 
-1. **Add file → Create new file**, nome `expedicoes/<nome-da-expedicao>/index.md`. Use letras minúsculas, sem acentos, com hífens.
-2. Cole o conteúdo de uma expedição existente e altere `title`, `fotos`, `translation` e os demais campos.
-3. Repita com `en/expeditions/<nome-da-expedicao>/index.md`, com `lang: en` e `translation: expedicoes/<nome-da-expedicao>/`.
-4. Envie as fotos para `images/expedicoes/<nome-da-expedicao>/`.
+- Envie para `images/expedicoes/<nome>/` uma foto chamada **`capa.jpg`**. Sem ela, a capa é a primeira foto da pasta em ordem alfabética; sem nenhuma foto, aparece uma imagem neutra.
+- Reduza antes de enviar: cerca de 1600 px no lado maior e menos de 500 KB.
+- Para mostrar mais fotos de uma expedição, publique uma notícia (seção 13) com as fotos no texto.
 
 ---
 
 ## 9. Coleção
 
-Arquivos: `colecao/index.md`, `en/collection/index.md` e `_data/colecao.yaml`.
+Seção `## Coleção {#colecao}` de `index.md` (e `## Collection {#collection}` de `en/index.md`), mais `_data/colecao.yaml`.
 
 A página tem: apresentação, painel do Power BI, acesso aos dados, como citar, catálogos de material-tipo e informações sobre visitas e empréstimos.
 
@@ -406,13 +352,13 @@ Também em `_data/colecao.yaml`, na lista `catalogos:`, com `titulo`, `ref` (aut
 
 ### Textos
 
-Apresentação, "Como citar" e "Visitas, empréstimos e envio de material" ficam em `colecao/index.md` (e a versão em inglês em `en/collection/index.md`).
+Apresentação, "Como citar" e "Visitas, empréstimos e envio de material" ficam na seção Coleção de `index.md` (e de `en/index.md`).
 
 ---
 
 ## 10. Produtos: publicações e repositórios
 
-Arquivos: `projects/index.md` e `en/projects/index.md`. A página tem três partes, nesta ordem: Publicações, Em destaque e Todos os repositórios.
+Seção `## Publicações e produtos {#publicacoes}` de `index.md` (e `## Publications and outputs {#publications}` de `en/index.md`). Tem duas partes: a lista de publicações e, logo abaixo, "Protocolos, códigos e dados" (`#produtos`), com os repositórios da organização.
 
 ### 10.1 Publicações (automáticas, pelo ORCID)
 
@@ -428,7 +374,7 @@ Arquivos: `projects/index.md` e `en/projects/index.md`. A página tem três part
 
 ### 10.2 Corrigir, completar ou esconder uma publicação (`_data/sources.yaml`)
 
-Em `_data/sources.yaml`, cada bloco começa com o identificador da publicação. É o código que aparece embaixo dela na página Produtos (por exemplo, `doi:10.1016/j.cub.2025.03.023`). O que você escrever substitui o que veio do ORCID; o resto continua automático.
+Em `_data/sources.yaml`, cada bloco começa com o identificador da publicação. É o código que aparece embaixo dela na lista de publicações (por exemplo, `doi:10.1016/j.cub.2025.03.023`). O que você escrever substitui o que veio do ORCID; o resto continua automático.
 
 Se o arquivo terminar com `[]`, apague essa linha antes de acrescentar o primeiro bloco.
 
@@ -488,9 +434,9 @@ Para resolver na origem, também dá para corrigir, juntar ou apagar obras diret
 - **Destaque indevido** (um coautor de fora com o mesmo sobrenome e a mesma inicial): acrescente `highlight: false` no arquivo do membro com aquele nome. A pessoa deixa de ser destacada.
 - Código responsável: `_plugins/highlight.rb` (não precisa ser editado).
 
-### 10.4 Em destaque
+### 10.4 Em destaque (fora de uso)
 
-`_data/projects.yaml`, um bloco por produto:
+A página única não mostra mais os cartões "Em destaque". O arquivo `_data/projects.yaml` foi mantido; para voltar a mostrá-los, acrescente `{% include list.html data="projects" component="card" filter="group == 'featured'" style="small" %}` na seção Publicações. Formato de cada bloco:
 
 ```yaml
 - title: POPs da Coleção de Hymenoptera
@@ -510,13 +456,13 @@ Para a imagem de um repositório, use `https://opengraph.githubassets.com/1/Hyme
 
 - Lista sozinha todos os repositórios **públicos** da organização, com seus *topics* como etiquetas clicáveis.
 - Repositórios privados não aparecem. Para aparecer, torne o repositório público (**Settings → General → Danger Zone → Change visibility**).
-- Link direto para um filtro: `https://hymenopteralab-mzusp.github.io/projects/?topic=fapesp-2023-12809-0`. A página Financiamento usa esse link para os produtos do projeto Jovem Pesquisador.
+- Clique numa etiqueta para filtrar a lista.
 
 ---
 
 ## 11. Equipe
 
-Arquivos: `team/index.md`, `en/team/index.md`, uma pessoa por arquivo em `_members/`, e as categorias em `_data/team_sections.yaml`.
+Seção `## Equipe {#equipe}` de `index.md` (e `## Team {#team}` de `en/index.md`), uma pessoa por arquivo em `_members/` e as categorias em `_data/team_sections.yaml`.
 
 ### 11.1 O arquivo de cada pessoa
 
@@ -539,7 +485,7 @@ links:
   google-scholar: XXXXXXXXXXXX
   researcherid: X-0000-0000
   github: usuario-github
-bio: Uma ou duas frases de perfil, que aparecem no cartão da página Equipe.
+bio: Uma ou duas frases de perfil, que aparecem no cartão da seção Equipe.
 bio_en: The same profile in English.
 ---
 
@@ -562,15 +508,15 @@ bio_en: The same profile in English.
 | --- | --- |
 | `name` | Nome como aparece no site |
 | `image` | Foto (envie para `images/equipe/`) |
-| `role` | Categoria na página Equipe (tabela abaixo) |
+| `role` | Categoria na seção Equipe (tabela abaixo) |
 | `description` / `description_en` | Linha abaixo do nome no cartão. Sem ela, aparece o nome da categoria |
-| `affiliation` | Instituição (aparece na página da pessoa) |
+| `affiliation` | Instituição (guardada no arquivo; não aparece no cartão) |
 | `aliases` | Outras formas do nome nas publicações (para o negrito automático) |
 | `links` | Lattes (só os números, entre aspas), ORCID, Google Scholar (o código `user=` do endereço do perfil), ResearcherID, e-mail, GitHub. Só aparecem os preenchidos |
 | `bio` / `bio_en` | Perfil curto do cartão. Use `*itálico*` para gêneros |
 | `highlight: false` | Opcional: não destacar a pessoa nas publicações |
 
-- O texto abaixo do cabeçalho aparece na página individual da pessoa. A parte em inglês fica no fim, dentro de `<div lang="en" markdown="1">` … `</div>`.
+- Não há mais página individual: o que aparece no site é o cartão (foto, nome, `description`, `bio` e links). O texto abaixo do cabeçalho do arquivo fica guardado, mas não é mostrado; pode ficar como registro.
 - **Fotos:** quadradas de preferência, rosto centralizado ou um pouco acima do centro, com cerca de 600 × 600 px. Nos cartões aparecem em círculo de 120 px. O nome do arquivo deve ser exatamente o do campo `image:` (atenção a maiúsculas e à extensão `.jpg` × `.jpeg`). Sem foto, aparece um avatar neutro.
 
 ### 11.2 Categorias (`role`)
@@ -596,7 +542,7 @@ bio_en: The same profile in English.
 | `egresso-estagio` | Egressos → Estágio e outras orientações |
 | `ex-membro` | Egressos → Outros |
 
-- **Coorientações e egressos** aparecem como lista simples, um abaixo do outro: nome (com link para a página da pessoa), função (`description`) e ícones dos links acadêmicos, sem foto e sem caixa. O perfil (`bio`) e o texto completo continuam na página individual.
+- **Coorientações e egressos** aparecem como lista simples, um abaixo do outro: nome, função (`description`) e ícones dos links acadêmicos, sem foto e sem caixa.
 - **Formato de cada categoria**, em `_data/team_sections.yaml`:
   - sem nada: cartão com foto e perfil;
   - `list: true`: lista simples, sem foto e sem caixa;
@@ -618,7 +564,7 @@ Não apague o arquivo. Troque o `role` para a categoria de egresso (por exemplo,
 
 ### 11.5 Fotos do grupo (uma por ano)
 
-- Ficam no fim da página Equipe, da mais recente para a mais antiga.
+- Ficam no fim da seção Equipe, da mais recente para a mais antiga.
 - Envie a foto para `images/grupo/` como `2026.jpg`, `2025.jpg` etc.
 - Em `_data/group_photos.yaml`, cada ano tem:
 
@@ -633,15 +579,15 @@ Não apague o arquivo. Troque o `role` para a categoria de egresso (por exemplo,
 
 - `date` é opcional (deixe `""`). Para tirar um ano, apague o bloco dele.
 
-### 11.6 Textos da página
+### 11.6 Textos da seção
 
-A introdução, o título "Fotos do grupo" e o convite final ("Quer fazer iniciação científica…") ficam em `team/index.md` e `en/team/index.md`.
+A introdução, o título "Fotos do grupo" e o convite ficam na seção `## Equipe {#equipe}` de `index.md` (e `## Team {#team}` de `en/index.md`). Os cartões não abrem página própria: mostram foto, nome, função, descrição e os botões de Lattes, ORCID etc.
 
 ---
 
 ## 12. Financiamento
 
-Arquivos: `funding/index.md` e `en/funding/index.md`. São três tabelas em Markdown:
+Seção `## Financiamento {#financiamento}` de `index.md` (e `## Funding {#funding}` de `en/index.md`). São três tabelas em Markdown, cada uma com um subtítulo `###`:
 
 1. **Projetos coordenados:** Projeto | Financiador e modalidade | Coordenação | Processo
 2. **Bolsas:** Bolsista | Projeto | Modalidade | Processo
@@ -655,74 +601,71 @@ Arquivos: `funding/index.md` e `en/funding/index.md`. São três tabelas em Mark
   - para achar o número, busque o processo em https://bv.fapesp.br e copie o endereço da página;
   - na versão em inglês, troque `/pt/` por `/en/`.
 - Sem link, use `—` na coluna Processo.
-- O aviso da FAPESP ("As opiniões, hipóteses e conclusões…") fica no fim da página e não deve ser removido.
+- O aviso da FAPESP ("As opiniões, hipóteses e conclusões…") fica no fim da seção e não deve ser removido.
 
 ---
 
 ## 13. Notícias, "Na mídia" e Instagram
 
-Arquivos: `blog/index.md` (português) e `en/news/index.md` (inglês). A página tem duas colunas: notícias e "Na mídia" à esquerda, Instagram à direita (no celular, um embaixo do outro).
+Seção `## Notícias {#noticias}` de `index.md` (e `## News {#news}` de `en/index.md`). As notícias aparecem inteiras, uma abaixo da outra, da mais recente para a mais antiga, sem página própria. Abaixo delas fica "Na mídia", que abre ao clicar.
 
 ### 13.1 Nova notícia
 
-1. Envie a imagem para `images/noticias/` (horizontal, cerca de 1200 × 800 px).
-2. Em `_posts/`, **Add file → Create new file**, com o nome `AAAA-MM-DD-titulo-curto.md` (a data no nome é a data da notícia; use letras minúsculas, sem acentos, com hífens).
+1. Se tiver imagem, envie para `images/noticias/` (horizontal, cerca de 1200 × 800 px).
+2. Em `_posts/`, **Add file → Create new file**, com o nome `AAAA-MM-DD-titulo-curto.md` (a data no nome é a data da notícia; letras minúsculas, sem acentos, com hífens).
 3. Conteúdo:
 
 ```yaml
 ---
 title: "Defesa de mestrado de Nome Sobrenome"
 image: images/noticias/titulo-curto.jpg
-author: gabriela-camacho
-tags:
-  - defesa
 ---
 
-Primeiro parágrafo: aparece como resumo na lista de notícias.
-
-Restante do texto.
+Texto da notícia. Aparece inteiro no site, então prefira textos curtos (um ou dois parágrafos).
 ```
 
-- `author` é o nome do arquivo da pessoa em `_members/`, sem `.md`.
-- `tags` viram etiquetas clicáveis que filtram a lista. Etiquetas já usadas: `defesa`, `mestrado`, `expedição`, `Amazônia`, `na mídia`, `exposição`, `divulgação científica`, `formigas`, `fósseis`, `laboratório`, `github`.
-- As notícias podem ser escritas só em português: a página em inglês mostra a mesma lista.
-- Para ligar a notícia à página de uma expedição, acrescente no texto: `[página da expedição]({{ "expedicoes/tulu-tuloi-ii/" | relative_url }})`.
+- `image:` é opcional.
+- As notícias podem ser escritas só em português: a versão em inglês mostra a mesma lista.
+- Links dentro da notícia devem ser externos (outros sites) ou para seções da página, como `[Publicações](#publicacoes)`.
+- Para mostrar só as notícias mais recentes, troque `{% include noticias-lista.html %}` por `{% include noticias-lista.html limit=5 %}`.
 
-### 13.2 Tabela "Na mídia"
+### 13.2 "Na mídia": `_data/midia.yaml`
 
-- Fica no começo de `blog/index.md`, e a versão em inglês em `en/news/index.md`.
-- Uma linha por matéria: `| 24/04/2025 | Veículo | País | [Título da matéria](https://endereço) |`.
-- Coloque as mais recentes no topo.
+Um bloco por matéria; coloque as mais recentes no topo:
+
+```yaml
+- data: "24/04/2025"
+  veiculo: "Jornal da USP"
+  pais: "Brasil"
+  pais_en: "Brazil"
+  titulo: "Título da matéria"
+  link: "https://endereço-da-matéria"
+```
+
+A mesma lista aparece nas duas línguas (o título fica no idioma original da matéria).
 
 ### 13.3 Instagram
 
-- Linha `{% include instagram.html user="hymenopteralab" %}` em `blog/index.md` e `en/news/index.md`.
-- Para outro perfil, troque o nome (sem @).
-- O Instagram mostra o perfil pelo código oficial de incorporação; se o perfil for privado ou se o navegador bloquear conteúdo de terceiros, aparece só um link.
+O link para o perfil [@hymenopteralab](https://www.instagram.com/hymenopteralab/) fica no texto de introdução da seção Notícias.
 
 ---
 
 ## 14. Contato
 
-Arquivos: `contact/index.md` e `en/contact/index.md`.
+Seção `## Contato {#contato}` de `index.md` (e `## Contact {#contact}` de `en/index.md`): e-mail, endereço e mapa, em duas colunas (uma no celular).
 
-- **Botão de e-mail:** `{% include button.html type="email" text="gpcamacho@usp.br" link="gpcamacho@usp.br" %}`. Troque os dois endereços.
 - **Mapa:** `{% include map.html query="Museu de Zoologia da USP, Avenida Nazaré, 481, Ipiranga, São Paulo" title="..." %}`. O `query` é o que se digitaria na busca do Google Maps.
-- **Endereço:** texto logo abaixo do mapa.
 
 ---
 
 ## 15. Versão em inglês
 
-- Cada página em português tem uma equivalente em inglês na pasta `en/`. O botão de idioma no menu leva de uma para a outra.
-- Para isso, cada par de páginas aponta uma para a outra no cabeçalho:
-  - página em português: `translation: en/funding/`;
-  - página em inglês: `lang: en` e `translation: funding/`.
-- **Ao mudar o texto de uma página, mude também a outra língua.**
+- `index.md` é a página em português (cabeçalho `translation: en/`) e `en/index.md` a em inglês (`lang: en` e `translation: /`). O botão de idioma no menu leva de uma para a outra.
+- **Ao mudar o texto de uma seção, mude também a outra língua.**
 - **Equipe:** cada pessoa tem um arquivo só, com `bio_en`, `description_en` e o texto em inglês dentro de `<div lang="en" markdown="1">`.
-- **Textos fixos da interface** (subtítulo, botão de idioma, crédito da foto, busca, modo escuro): `_data/strings.yaml`, uma seção `pt-BR:` e outra `en:`.
+- **Expedições e Na mídia:** os campos `_en` nos arquivos de `_data/`.
+- **Textos fixos da interface** (subtítulo, botão de idioma, crédito da foto, modo escuro): `_data/strings.yaml`, uma seção `pt-BR:` e outra `en:`.
 - **Notícias:** podem ficar só em português.
-- **Página nova:** precisa das duas versões, com `translation:` cruzado e `lang: en` na versão em inglês. Se tiver menu, as duas precisam de `nav:`.
 
 ---
 
@@ -738,7 +681,7 @@ O repositório tem rotinas automáticas (pasta `.github/workflows/`, não editar
 
 Para forçar uma atualização das publicações sem editar nada: aba **Actions → On push to main → Run workflow → Run workflow**.
 
-Também são automáticos: a lista de repositórios públicos (Produtos), o negrito dos nomes do laboratório (Produtos), as galerias e capas das expedições, e a ordem das fotos do grupo.
+Também são automáticos: a lista de repositórios públicos, o negrito dos nomes do laboratório nas publicações, as capas e a ordem das expedições, a ordem das notícias e das fotos do grupo.
 
 ---
 
@@ -759,7 +702,7 @@ As regras completas estão em `CONTRIBUTING.md`, no repositório `.github` da or
 7. **Versões e DOI:** ao submeter artigo ou depositar tese, criar um *release* (`v1.0.0`); a integração com o Zenodo gera o DOI.
 8. **Ao sair do laboratório:** o repositório fica na organização, com a autoria registrada.
 
-Os topics de financiamento alimentam o filtro da página Produtos: `?topic=fapesp-2023-12809-0` lista tudo o que foi produzido com o projeto Jovem Pesquisador, para relatórios.
+Os topics de financiamento viram etiquetas na lista de repositórios do site: clicar em `fapesp-2023-12809-0` mostra tudo o que foi produzido com o projeto Jovem Pesquisador, útil para relatórios.
 
 ---
 
@@ -801,19 +744,18 @@ Os topics de financiamento alimentam o filtro da página Produtos: `?topic=fapes
 9. **Colaboradores:** perfis de Anderson Lepeco e Rafael dos Santos Woloski.
 10. **Expedições:** seção na página Pesquisa e páginas para Tulu-Tuloi II, Chapada Diamantina, Lagoa do Cassó e Bioparque Serra Negra.
 11. **Topo e equipe:** foto de Guilherme Ide no topo, com camada escura e crédito no rodapé; fotos dos cartões da equipe corrigidas.
+12. **Página única (dez/2026):** o site virou uma página só em cada língua, no estilo do site do MASTO, com menu de âncoras. Pessoas, notícias e expedições deixaram de ter páginas próprias; expedições e "Na mídia" passaram para `_data/expedicoes.yaml` e `_data/midia.yaml`; o menu, para `_data/menu.yaml`; os endereços antigos redirecionam para as seções.
 
 ---
 
 ## 20. Pendências conhecidas
 
 - **Fotos:**
-  - linhas de pesquisa (`images/pesquisa/`);
-  - destaques da página inicial (hoje com a imagem de exemplo `images/photo.jpg`);
   - membros sem foto;
   - fotos do grupo por ano (`images/grupo/`);
   - imagens das notícias (`images/noticias/`);
-  - fotos das expedições.
-- **Expedições:** textos, períodos e resumos de Chapada Diamantina, Lagoa do Cassó e Bioparque Serra Negra. O Bioparque está sem mapa: preencha `mapa:`.
+  - fotos de capa das expedições (`capa.jpg`).
+- **Expedições:** períodos e resumos de Chapada Diamantina, Lagoa do Cassó e Bioparque Serra Negra em `_data/expedicoes.yaml`.
 - **Coleção:** links do conjunto de dados no GBIF, SiBBr e speciesLink em `_data/colecao.yaml`.
 - **Produtos:** os dois registros sem título do Web of Science (`wosuid:...`), a serem escondidos em `_data/sources.yaml` ou corrigidos no ORCID.
 - **Equipe:**

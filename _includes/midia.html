@@ -1,0 +1,18 @@
+{%- comment -%}
+  Tabela "Na mídia" / "In the media", a partir de _data/midia.yaml.
+{%- endcomment -%}
+{%- assign md_lang = page.lang | default: site.lang -%}
+<div class="midia-tabela">
+<table>
+<thead><tr>{% if md_lang == "en" %}<th>Date</th><th>Outlet</th><th>Country</th><th>Story</th>{% else %}<th>Data</th><th>Veículo</th><th>País</th><th>Matéria</th>{% endif %}</tr></thead>
+<tbody>
+{%- for m in site.data.midia %}
+<tr><td>{{ m.data }}</td><td>{{ m.veiculo }}</td><td>{% if md_lang == "en" %}{{ m.pais_en | default: m.pais }}{% else %}{{ m.pais }}{% endif %}</td><td><a href="{{ m.link }}">{{ m.titulo }}</a></td></tr>
+{%- endfor %}
+</tbody>
+</table>
+</div>
+<style>
+.midia-tabela { overflow-x: auto; }
+.midia-tabela table { font-size: 0.9em; }
+</style>

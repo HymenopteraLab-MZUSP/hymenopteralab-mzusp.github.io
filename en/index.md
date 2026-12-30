@@ -3,88 +3,190 @@ lang: en
 translation: /
 ---
 
-# Hymenoptera Laboratory
+# Hymenoptera Laboratory {#home}
 
-The Hymenoptera Laboratory at the [Museum of Zoology of the University of São Paulo (MZUSP)](https://mz.usp.br/en/laboratorios/hymenoptera-en/) studies the diversity, evolution and distribution of ants, wasps and bees, and cares for the museum's Hymenoptera Collection.
-Here you will find our research lines, team, publications, and the protocols, code and data we produce.
-
-{%
-  include button.html
-  type="github"
-  text="Our repositories"
-  link="HymenopteraLab-MZUSP"
-%}
+The Hymenoptera Laboratory at the [Museum of Zoology of the University of São Paulo (MZUSP)](https://mz.usp.br/en/laboratorios/hymenoptera-en/) studies the diversity, evolution and distribution of ants, wasps and bees, and cares for the museum's Hymenoptera Collection. Everything we produce (protocols, code and data) is open in the [HymenopteraLab-MZUSP](https://github.com/HymenopteraLab-MZUSP) organization on GitHub.
 
 {% include section.html %}
 
-## Highlights
+## Research {#research}
 
-{% capture text %}
+We study how Hymenoptera diversity arose and how it is distributed, combining taxonomy, genomic data and museum collections.
 
-Systematics, phylogenomics and biogeography of Hymenoptera, using genomic data from fresh and museum specimens.
+<div class="blocos" markdown="1">
+<div class="bloco" markdown="1">
+### Phylogenomics and biogeography of Atlantic Forest ants
 
-{%
-  include button.html
-  link="en/research"
-  text="Research lines"
-  icon="fa-solid fa-arrow-right"
-  flip=true
-  style="bare"
-%}
+Diversity and phylogenetic endemism of Atlantic Forest ants with genomic and collection data, in the FAPESP Young Investigator project 2023/12809-0, *Unraveling hidden patterns*.
+</div>
+<div class="bloco" markdown="1">
+### Hymenoptera phylogenomics
 
-{% endcapture %}
+Ultraconserved elements (UCEs) to infer relationships among poorly known wasp lineages and to test the robustness of different inference methods.
+</div>
+<div class="bloco" markdown="1">
+### Ant taxonomy and revisions
 
-{%
-  include feature.html
-  image="images/photo.jpg"
-  link="en/research"
-  title="Research"
-  text=text
-%}
+Taxonomic revisions, species descriptions and identification keys, based on the MZUSP collection and other collections.
+</div>
+<div class="bloco" markdown="1">
+### Museomics
 
-{% capture text %}
+DNA from museum specimens, including old material and type specimens, with protocols that preserve the specimen.
+</div>
+<div class="bloco" markdown="1">
+### Curation of the Hymenoptera Collection
 
-Publications, protocols, analysis pipelines, scripts and data from the lab, all open and versioned on GitHub, with authorship and funding recorded.
+Organization, digitization and conservation of the collection, with open [standard operating procedures](https://github.com/HymenopteraLab-MZUSP/pops-hymenoptera-mzusp) (in Portuguese).
+</div>
+</div>
 
-{%
-  include button.html
-  link="en/projects"
-  text="See our outputs"
-  icon="fa-solid fa-arrow-right"
-  flip=true
-  style="bare"
-%}
+{% include section.html %}
 
-{% endcapture %}
+## Expeditions {#expeditions}
 
-{%
-  include feature.html
-  image="images/photo.jpg"
-  link="en/projects"
-  title="Outputs"
-  flip=true
-  text=text
-%}
+Much of the material we study comes from field expeditions, which also expand the MZUSP Hymenoptera Collection.
 
-{% capture text %}
+{% include expedicoes-lista.html %}
 
-Faculty, postdocs, PhD, MSc and undergraduate students, technical trainees and collaborators.
+{% include section.html %}
 
-{%
-  include button.html
-  link="en/team"
-  text="Meet the team"
-  icon="fa-solid fa-arrow-right"
-  flip=true
-  style="bare"
-%}
+## Collection {#collection}
 
-{% endcapture %}
+The MZUSP Hymenoptera Collection holds wasps, bees and ants, including type material of many species. The dashboard below gives an overview of the holdings.
 
-{%
-  include feature.html
-  image="images/photo.jpg"
-  link="en/team"
-  title="Team"
-  text=text
-%}
+{% include powerbi.html src=site.data.colecao.painel title="MZUSP Hymenoptera Collection dashboard" open="Open the dashboard full screen" %}
+
+**Data.** The records are published in open databases, where they can be searched, downloaded and cited.
+
+{% include colecao-dados.html %}
+
+**How to cite.** Cite the collection as "Hymenoptera Collection, Museu de Zoologia da Universidade de São Paulo (MZUSP)", with the catalog numbers and, when downloading data, the citation and DOI provided by the database.
+
+**Type catalogs.**
+
+{% include colecao-catalogos.html %}
+
+**Visits, loans and specimen shipments.** Arranged by email with the curator ([gpcamacho@usp.br](mailto:gpcamacho@usp.br)), following the collection's [SOPs](https://github.com/HymenopteraLab-MZUSP/pops-hymenoptera-mzusp) (in Portuguese).
+
+{% include section.html %}
+
+## Funding {#funding}
+
+The lab's research is made possible by the grants and fellowships below. FAPESP grant numbers link to each grant's page in the FAPESP Virtual Library.
+
+### Grants led by the lab
+
+| Project | Funder and type | Principal investigators | Grant |
+| --- | --- | --- | --- |
+| Unraveling hidden patterns: exploring the diversity and phylogenetic endemism of Atlantic Forest ants through genomic data | FAPESP — Young Investigator Grant | Gabriela Procópio Camacho | [2023/12809-0](https://bv.fapesp.br/en/auxilios/116201/) |
+| Exploring historical DNA in museums: a museomics center to expand the value of biological collections and promote biodiversity discovery | FAPESP — Multi-user Equipment (EMU) | Luís Fábio Silveira, Joyce Rodrigues do Prado and Gabriela Procópio Camacho | [2022/11560-6](https://bv.fapesp.br/en/auxilios/113159/) |
+| Improving the infrastructure for Hymenoptera curation at MZSP | USP Office of the Provost for Research and Innovation (PRPI-USP) | Gabriela Procópio Camacho | — |
+
+Protocols, code and data linked to the Young Investigator grant are listed under [Publications and outputs](#outputs).
+
+### Fellowships
+
+| Fellow | Project | Type | Grant |
+| --- | --- | --- | --- |
+| Carlos Daniel Assis dos Santos | Revealing evolutionary pathways in fungus-growing ants: a phylogenomic study of the genus *Mycetomoellerius* | FAPESP — PhD | [2024/20819-9](https://bv.fapesp.br/en/bolsas/230748/) |
+| Antônio Moraes Simões | Phylogeny and biogeography of the genus *Priochilus* (Pompilidae) | FAPESP — MSc | [2025/15702-8](https://bv.fapesp.br/en/bolsas/233624/) |
+| Davi Vilaça Carvalho | Ecological niche modelling and diversity patterns of ants in the Atlantic Forest | FAPESP — MSc | [2025/26484-1](https://bv.fapesp.br/en/bolsas/236854/) |
+| Diego Mussolini Matielo | Taxonomic review of the genus *Ectatomma*: morphological and genomic evidence | FAPESP — MSc | [2025/19385-7](https://bv.fapesp.br/en/bolsas/238385/) |
+| Samara Santos | Taxonomic revision of *Alfaria* using integrative methods | FAPESP — MSc | [2023/07490-5](https://bv.fapesp.br/en/bolsas/222449/) |
+| Samara Santos | Taxonomic revision of *Alfaria* using integrative methods | FAPESP — Research Internship Abroad (BEPE) | [2025/03289-9](https://bv.fapesp.br/en/bolsas/229250/) |
+| Henrique Pereira Moleiro | Taxonomic and phylogenomic study of the Brazilian species of *Leurus* (Ichneumonidae) | CAPES — MSc (Social Demand) | — |
+| Gustavo de Oliveira Cordeiro do Rosario | Spatial patterns of ant diversity in the Atlantic Forest | FAPESP — Undergraduate research | [2025/15676-7](https://bv.fapesp.br/en/bolsas/231169/) |
+| Enzo Bodani | Ant fauna inventory of the Serra Negra Bioparque, São Paulo | USP — Unified Scholarship Program (PUB) | — |
+| Samyra Paixão | From specimen to screen: digitization and online access to the MZUSP ant type collection | USP — Unified Scholarship Program (PUB) | — |
+| Gabriela Chagas Silva | Digitization and cataloguing of the MZUSP ant collection | FAPESP — Technical Training | [2025/01154-9](https://bv.fapesp.br/en/bolsas/225283/) |
+| Débora Yumi Kayano | Generation, processing and bioinformatic analysis of DNA from Atlantic Forest ants | FAPESP — Technical Training | [2026/21213-2](https://bv.fapesp.br/en/bolsas/249814/) |
+| Henrique Pereira Moleiro | Generation, processing and bioinformatic analysis of DNA from Atlantic Forest ants | FAPESP — Technical Training | [2025/15215-0](https://bv.fapesp.br/en/bolsas/232573/) |
+| Leonardo de Andrade | Specimen preparation and collection management of ants in the MZUSP Hymenoptera Collection | FAPESP — Technical Training | [2025/20606-8](https://bv.fapesp.br/en/bolsas/235267/) |
+
+### Other projects I take part in
+
+| Project | Principal investigators | Funder and type | Role | Grant |
+| --- | --- | --- | --- | --- |
+| An old sample tells a good story: the evolutionary history of mammals from the Diagonal of Open Vegetation of South America told by biological collections | Joyce Rodrigues do Prado | FAPESP — Young Investigator (BIOTA) | Collaborator | [2022/12632-0](https://bv.fapesp.br/en/auxilios/112232/) |
+| Countering the taxonomic impediment of aculeate wasps: micro- and macroregional visions of the Neotropical fauna | Fernando Noll | FAPESP — Thematic Project | Collaborator | [2019/09215-6](https://bv.fapesp.br/en/auxilios/106049/) |
+| Impacts of urbanization over time on multiple animal taxa in a Neotropical metropolis | Ana Beatriz Navarro and Luís Fábio Silveira | FAPESP — Postdoctoral fellowship | Collaborator | [2025/07291-8](https://bv.fapesp.br/en/bolsas/230555/) |
+| Fire ants in the Brazilian Atlantic Forest: from morphology to impact | Maria Santina Morini | FAPESP — Regular Research Grant | Collaborator | — |
+| INCT Biodiversity Genomics | Eduardo Eizirik | CNPq/SECTICS/CAPES/FAPs — Call no. 46/2024 | Collaborator | — |
+| National Institute of Science and Technology Cerrado Biota (INCT Biota do Cerrado) | — | CNPq — INCT | Collaborator | — |
+| Biodiversity Research Program (PPBio) — Cerrado Biota Network | — | CNPq — PPBio | Collaborator | — |
+| BioGenomes Network — GenoTropics | — | — | Collaborator | — |
+| Networked Science: integrating myrmecological data for biodiversity research and management | — | — | Collaborator | — |
+
+The opinions, hypotheses, conclusions or recommendations expressed in this material are the responsibility of the authors and do not necessarily reflect the views of FAPESP.
+
+{% include section.html %}
+
+## Team {#team}
+
+Researchers, students, technical staff and collaborators of the lab. Interested in joining us as an undergraduate, MSc or PhD student, or postdoc? Write to [gpcamacho@usp.br](mailto:gpcamacho@usp.br).
+
+{% include team-sections.html %}
+
+### Group photos
+
+{% include group-photos.html %}
+
+{% include section.html %}
+
+## Publications and outputs {#publications}
+
+Updated automatically from ORCID, with lab members' names in bold.
+
+{% include list.html data="citations" component="citation" %}
+
+### Protocols, code and data {#outputs}
+
+Public repositories of the [HymenopteraLab-MZUSP](https://github.com/HymenopteraLab-MZUSP) organization, updated automatically. Click a tag to filter.
+
+{% include org-repos.html org="HymenopteraLab-MZUSP" exclude=".github,hymenopteralab-mzusp.github.io" %}
+
+{% include section.html %}
+
+## News {#news}
+
+Defenses, publications, fieldwork and events (most posts are in Portuguese). Follow the lab on Instagram at [@hymenopteralab](https://www.instagram.com/hymenopteralab/).
+
+{% include noticias-lista.html %}
+
+<details class="na-midia" id="in-the-media" markdown="1">
+<summary>In the media: press coverage of the lab</summary>
+
+{% include midia.html %}
+
+</details>
+
+{% include section.html %}
+
+## Contact {#contact}
+
+<div class="contato-cols" markdown="1">
+<div markdown="1">
+For visits to the collection, loans, sending material or joining the lab, write to [gpcamacho@usp.br](mailto:gpcamacho@usp.br).
+
+**Hymenoptera Laboratory**<br>
+Museum of Zoology, University of São Paulo (MZUSP)<br>
+Avenida Nazaré, 481 — Ipiranga<br>
+04263-000 São Paulo, SP, Brazil
+
+Shipments of material to the collection follow [POP-HYM-01](https://github.com/HymenopteraLab-MZUSP/pops-hymenoptera-mzusp) (in Portuguese). Please agree on the shipment by email first.
+</div>
+<div markdown="1">
+{% include map.html query="Museu de Zoologia da USP, Avenida Nazaré, 481, Ipiranga, São Paulo" title="Location of the Museum of Zoology, USP" %}
+</div>
+</div>
+
+<style>
+  [id] { scroll-margin-top: 90px; }
+  .blocos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 20px; margin: 20px 0; }
+  .bloco { border: 1px solid var(--light-gray, #ddd); border-radius: var(--rounded, 10px); padding: 16px 20px; background: var(--background, transparent); }
+  .bloco h3 { margin: 0 0 8px; font-size: 1.15rem; }
+  .bloco p { margin: 0; }
+  .contato-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 30px; align-items: start; }
+  details.na-midia summary { cursor: pointer; font-weight: var(--semi-bold); margin: 10px 0; }
+</style>

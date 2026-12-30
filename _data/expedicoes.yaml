@@ -1,0 +1,45 @@
+# Expedições de campo (seção Expedições, nas versões PT e EN).
+# Cada expedição é um bloco. Foto de capa: images/expedicoes/<fotos>/capa.jpg
+# (sem capa.jpg, usa a primeira foto da pasta; sem fotos, uma imagem neutra).
+# ano_mes (AAAA-MM) só serve para ordenar: as mais recentes aparecem primeiro.
+
+- fotos: tulu-tuloi-ii
+  ano_mes: 2026-08
+  titulo: Expedição Tulu-Tuloi II
+  titulo_en: Tulu-Tuloi II Expedition
+  local: Serra do Aracá, Amazonas
+  local_en: Serra do Aracá, Amazonas, Brazil
+  periodo: agosto de 2026
+  periodo_en: August 2026
+  resumo: Uma equipe de 16 pesquisadores subiu ao topo da Serra do Aracá, no norte do Amazonas, para coletar formigas e outros insetos nos tepuis. O material será depositado no MZUSP.
+  resumo_en: A team of 16 researchers climbed to the summit of Serra do Aracá, in northern Amazonas, to collect ants and other insects on the tepuis. The material will be deposited at MZUSP.
+- fotos: chapada-diamantina
+  ano_mes: ''
+  titulo: Expedição à Chapada Diamantina
+  titulo_en: Chapada Diamantina Expedition
+  local: Chapada Diamantina, Bahia
+  local_en: Chapada Diamantina, Bahia, Brazil
+  periodo: ''
+  periodo_en: ''
+  resumo: ''
+  resumo_en: ''
+- fotos: lagoa-do-casso
+  ano_mes: ''
+  titulo: Expedição à Lagoa do Cassó
+  titulo_en: Lagoa do Cassó Expedition
+  local: Lagoa do Cassó, Maranhão
+  local_en: Lagoa do Cassó, Maranhão, Brazil
+  periodo: ''
+  periodo_en: ''
+  resumo: ''
+  resumo_en: ''
+- fotos: bioparque-serra-negra
+  ano_mes: ''
+  titulo: Expedição ao Bioparque Serra Negra
+  titulo_en: Bioparque Serra Negra Expedition
+  local: Bioparque Serra Negra
+  local_en: Bioparque Serra Negra, Brazil
+  periodo: ''
+  periodo_en: ''
+  resumo: ''
+  resumo_en: ''
